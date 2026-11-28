@@ -1,1377 +1,1197 @@
 {
-  "id": "flipperFlopJa",
-  "name": "Flipper-Flop",
-  "series": "fever",
-  "language": "ja",
-  "group": "Flipper-Flop",
+  "id" : "flipperFlopJa",
+  "name" : "Flipper-Flop",
+  "series" : "fever",
+  "language" : "ja",
+  "group" : "Flipper-Flop",
   "gameOrder" : 317,
-  "objects": [
-    {
-      "type": "cue",
-      "id": "*/hoi1",
-      "name": "hoi - 1",
-      "deprecatedIDs": [
-        "flipperFlopJa/appreciation6"
-      ],
-      "subtext": "",
-      "duration": 1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/hoi2",
-      "name": "hoi - 2",
-      "deprecatedIDs": [
-        "flipperFlopJa/appreciation7"
-      ],
-      "subtext": "",
-      "duration": 1.0,
-      "earliness": 0.031
-    },
-    {
-      "type": "cue",
-      "id": "*/hoi3",
-      "name": "hoi - 3",
-      "deprecatedIDs": [
-        "flipperFlopJa/appreciation8"
-      ],
-      "subtext": "",
-      "duration": 1.0,
-      "earliness": 0.031
-    },
-    {
-      "type": "cue",
-      "id": "*/appreciation1",
-      "name": "appreciation - sure",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0,
-      "earliness": 0.0415
-    },
-    {
-      "type": "cue",
-      "id": "*/appreciation2",
-      "name": "appreciation - yes",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0,
-      "earliness": 0.032
-    },
-    {
-      "type": "cue",
-      "id": "*/appreciation3",
-      "name": "appreciation - souda",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0,
-      "earliness": 0.094
-    },
-    {
-      "type": "cue",
-      "id": "*/appreciation4",
-      "name": "appreciation - sho",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0,
-      "earliness": 0.0415
-    },
-    {
-      "type": "cue",
-      "id": "*/appreciation5",
-      "name": "appreciation - issho",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0,
-      "earliness": 0.0415
-    },
-    {
-      "type": "cue",
-      "id": "*/attention1",
-      "name": "zuttoi hajime - 1",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 0.5,
-      "earliness": 0.031
-    },
-    {
-      "type": "cue",
-      "id": "*/attention2",
-      "name": "zuttoi hajime - 2",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.5
-    },
-    {
-      "type": "cue",
-      "id": "*/attention3",
-      "name": "zuttoi hajime - 3",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 0.25
-    },
-    {
-      "type": "cue",
-      "id": "*/attention4",
-      "name": "zuttoi hajime - 4",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 0.25
-    },
-    {
-      "type": "cue",
-      "id": "*/attention5",
-      "name": "zuttoi hajime - 5",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 0.5
-    },
-    {
-      "type": "cue",
-      "id": "*/attention6",
-      "name": "zuttoi hajime - 6",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/cowbell",
-      "name": "cowbell",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/ding",
-      "name": "ding",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 0.5
-    },
-    {
-      "type": "cue",
-      "id": "*/flip1",
-      "name": "flip - 1",
-      "deprecatedIDs": [
-        "flipperFlopJa/flip"
-      ],
-      "subtext": "",
-      "duration": 1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/flip2",
-      "name": "flip - 2",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/flipB1",
-      "name": "flip - back - 1",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/flipB2",
-      "name": "flip - back - 2",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/flipperRollCountPractice",
-      "name": "roll count - practice",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 0.5
-    },
-    {
-      "type": "cue",
-      "id": "*/flipperRollCount1",
-      "name": "roll count - 1",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 0.5,
-      "earliness": 0.021
-    },
-    {
-      "type": "cue",
-      "id": "*/flipperRollCount2",
-      "name": "roll count - 2",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 0.5,
-      "earliness": 0.0625
-    },
-    {
-      "type": "cue",
-      "id": "*/flipperRollCount3",
-      "name": "roll count - 3",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 0.5,
-      "earliness": 0.0415
-    },
-    {
-      "type": "cue",
-      "id": "*/flipperRollCount4",
-      "name": "roll count - 4",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 0.5
-    },
-    {
-      "type": "cue",
-      "id": "*/flipperRollCount5",
-      "name": "roll count - 5",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 0.5
-    },
-    {
-      "type": "cue",
-      "id": "*/flipperRollCount6",
-      "name": "roll count - 6",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 0.5,
-      "earliness": 0.0415
-    },
-    {
-      "type": "cue",
-      "id": "*/flipperRollCount7",
-      "name": "roll count - 7",
-      "deprecatedIDs": [
-        "flipperFlopJa/flipperRollCount7A"
-      ],
-      "subtext": "",
-      "duration": 0.25,
-      "earliness": 0.021
-    },
-    {
-      "type": "cue",
-      "id": "*/flipperRollCount8",
-      "name": "roll count - 8",
-      "deprecatedIDs": [
-        "flipperFlopJa/flipperRollCount8A"
-      ],
-      "subtext": "",
-      "duration": 0.25,
-      "earliness": 0.021
-    },
-    {
-      "type": "cue",
-      "id": "*/flipperRollCount9",
-      "name": "roll count - 9",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 0.5
-    },
-    {
-      "type": "cue",
-      "id": "*/flipperRollCount10",
-      "name": "roll count - 10",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 0.5,
-      "earliness": 0.021
-    },
-    {
-      "type": "cue",
-      "id": "*/flipperRollCountA",
-      "name": "gororin - 1",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 0.25
-    },
-    {
-      "type": "cue",
-      "id": "*/flipperRollCountB",
-      "name": "gororin - 2",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 0.25
-    },
-    {
-      "type": "cue",
-      "id": "*/flipperRollCountC",
-      "name": "gororin - 3",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/rollL",
-      "name": "roll - left",
-      "deprecatedIDs": [
-        "flipperFlopJa/roll1",
-        "flipperFlopJa/roll3"
-      ],
-      "subtext": "",
-      "duration": 1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/rollR",
-      "name": "roll - right",
-      "deprecatedIDs": [
-        "flipperFlopJa/roll2",
-        "flipperFlopJa/roll4"
-      ],
-      "subtext": "",
-      "duration": 1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/rollCount1",
-      "name": "roll count - 1A",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0,
-      "earliness": 0.01505
-    },
-    {
-      "type": "cue",
-      "id": "*/rollCount1B",
-      "name": "roll count - 1B",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/rollCount1C",
-      "name": "roll count - 1C",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0,
-      "earliness": 0.031
-    },
-    {
-      "type": "cue",
-      "id": "*/rollCount2",
-      "name": "roll count - 2A",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0,
-      "earliness": 0.021
-    },
-    {
-      "type": "cue",
-      "id": "*/rollCount2B",
-      "name": "roll count - 2B",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0,
-      "earliness": 0.01505
-    },
-    {
-      "type": "cue",
-      "id": "*/rollCount2C",
-      "name": "roll count - 2C",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0,
-      "earliness": 0.01505
-    },
-    {
-      "type": "cue",
-      "id": "*/rollCount3",
-      "name": "roll count - 3A",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0,
-      "earliness": 0.01505
-    },
-    {
-      "type": "cue",
-      "id": "*/rollCount3B",
-      "name": "roll count - 3B",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0,
-      "earliness": 0.094
-    },
-    {
-      "type": "cue",
-      "id": "*/rollCount4",
-      "name": "roll count - 4A",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0,
-      "earliness": 0.01505
-    },
-    {
-      "type": "cue",
-      "id": "*/rollCount4B",
-      "name": "roll count - 4B",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0,
-      "earliness": 0.1095
-    },
-    {
-      "type": "cue",
-      "id": "*/thatsit1",
-      "name": "owari - 1",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 0.5,
-      "earliness": 0.0415
-    },
-    {
-      "type": "cue",
-      "id": "*/thatsit2",
-      "name": "owari - 2",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 0.5
-    },
-    {
-      "type": "pattern",
-      "id": "*_zuttoiHajime",
-      "name": "attention... company!",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/cowbell",
-          "beat": 0.0,
-          "duration": 1.0,
-          "track": 1
-        },
-        {
-          "id": "*/attention1",
-          "beat": 0.0,
-          "duration": 0.5
-        },
-        {
-          "id": "*/attention2",
-          "beat": 0.5,
-          "duration": 1.5
-        },
-        {
-          "id": "*/cowbell",
-          "beat": 1.0,
-          "duration": 1.0,
-          "track": 1
-        },
-        {
-          "id": "*/attention3",
-          "beat": 2.0,
-          "duration": 0.25
-        },
-        {
-          "id": "*/cowbell",
-          "beat": 2.0,
-          "duration": 1.0,
-          "track": 1
-        },
-        {
-          "id": "*/attention4",
-          "beat": 2.25,
-          "duration": 0.25
-        },
-        {
-          "id": "*/attention5",
-          "beat": 2.5,
-          "duration": 0.5
-        },
-        {
-          "id": "*/attention6",
-          "beat": 3.0,
-          "duration": 1.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_zuttoiHajimeNoCowbell",
-      "name": "attention... company! (no cowbells)",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/attention1",
-          "beat": 0.0,
-          "duration": 0.5
-        },
-        {
-          "id": "*/attention2",
-          "beat": 0.5,
-          "duration": 1.5
-        },
-        {
-          "id": "*/attention3",
-          "beat": 2.0,
-          "duration": 0.25
-        },
-        {
-          "id": "*/attention4",
-          "beat": 2.25,
-          "duration": 0.25
-        },
-        {
-          "id": "*/attention5",
-          "beat": 2.5,
-          "duration": 0.5
-        },
-        {
-          "id": "*/attention6",
-          "beat": 3.0,
-          "duration": 1.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_zuttoiHajimeRemix5",
-      "name": "attention... company! (Remix 5)",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/attention1",
-          "beat": 0.0,
-          "duration": 0.5
-        },
-        {
-          "id": "*/attention2",
-          "beat": 0.5,
-          "duration": 1.5
-        },
-        {
-          "id": "*/attention3",
-          "beat": 2.0,
-          "duration": 0.25
-        },
-        {
-          "id": "*/attention4",
-          "beat": 2.25,
-          "duration": 0.25
-        },
-        {
-          "id": "*/attention5",
-          "beat": 2.5,
-          "duration": 0.5
-        },
-        {
-          "id": "*/attention6",
-          "beat": 2.0,
-          "duration": 1.0,
-          "track": 1
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "keepTheBeat",
-      "id": "*_flippingA",
-      "name": "flipping",
-      "deprecatedIDs": [],
-      "defaultDuration": 2.0,
-      "cues": [
-        {
-          "id": "*/flip1",
-          "beat": 0.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/flip2",
-          "beat": 1.0,
-          "duration": 1.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "keepTheBeat",
-      "id": "*_flippingB",
-      "name": "flipping - back",
-      "deprecatedIDs": [],
-      "defaultDuration": 2.0,
-      "cues": [
-        {
-          "id": "*/flipB1",
-          "beat": 0.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/flipB2",
-          "beat": 1.0,
-          "duration": 1.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_triple",
-      "name": "triple",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/ding",
-          "beat": 0.0
-        },
-        {
-          "id": "*/ding",
-          "beat": 0.5
-        },
-        {
-          "id": "*/ding",
-          "beat": 1.0
-        },
-        {
-          "id": "*/flip1",
-          "beat": 2.0,
-          "duration": 0.5
-        },
-        {
-          "id": "*/flip2",
-          "beat": 2.5,
-          "duration": 0.5
-        },
-        {
-          "id": "*/flip1",
-          "beat": 3.0,
-          "duration": 0.5
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_tripleBack",
-      "name": "triple - back",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/ding",
-          "beat": 0.0
-        },
-        {
-          "id": "*/ding",
-          "beat": 0.5
-        },
-        {
-          "id": "*/ding",
-          "beat": 1.0
-        },
-        {
-          "id": "*/flipB1",
-          "beat": 2.0,
-          "duration": 0.5
-        },
-        {
-          "id": "*/flipB2",
-          "beat": 2.5,
-          "duration": 0.5
-        },
-        {
-          "id": "*/flipB1",
-          "beat": 3.0,
-          "duration": 0.5
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "keepTheBeat",
-      "id": "*_rollLR",
-      "name": "rolling - starting left",
-      "deprecatedIDs": [],
-      "defaultDuration": 2.0,
-      "cues": [
-        {
-          "id": "*/rollL",
-          "beat": 0.0
-        },
-        {
-          "id": "*/rollR",
-          "beat": 1.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "keepTheBeat",
-      "id": "*_rollRL",
-      "name": "rolling - starting right",
-      "deprecatedIDs": [],
-      "defaultDuration": 2.0,
-      "cues": [
-        {
-          "id": "*/rollR",
-          "beat": 0.0
-        },
-        {
-          "id": "*/rollL",
-          "beat": 1.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_nowFlipperRoll",
-      "name": "now flipper roll!",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/flipperRollCountPractice",
-          "beat": 0.0,
-          "duration": 0.5
-        },
-        {
-          "id": "*/flipperRollCountA",
-          "beat": 0.5,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountB",
-          "beat": 0.75,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountC",
-          "beat": 1.0,
-          "duration": 1.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_oneFlipperRoll",
-      "name": "one flipper roll!",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/flipperRollCount1",
-          "beat": 0.0,
-          "duration": 0.5
-        },
-        {
-          "id": "*/flipperRollCountA",
-          "beat": 0.5,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountB",
-          "beat": 0.75,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountC",
-          "beat": 1.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount1",
-          "beat": 2.0,
-          "duration": 1.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_twoFlipperRolls",
-      "name": "two flipper rolls!",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/flipperRollCount2",
-          "beat": 0.0,
-          "duration": 0.5
-        },
-        {
-          "id": "*/flipperRollCountA",
-          "beat": 0.5,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountB",
-          "beat": 0.75,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountC",
-          "beat": 1.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount1",
-          "beat": 2.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount2",
-          "beat": 3.0,
-          "duration": 1.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_threeFlipperRolls",
-      "name": "three flipper rolls!",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/flipperRollCount3",
-          "beat": 0.0,
-          "duration": 0.5
-        },
-        {
-          "id": "*/flipperRollCountA",
-          "beat": 0.5,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountB",
-          "beat": 0.75,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountC",
-          "beat": 1.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount1",
-          "beat": 2.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount2",
-          "beat": 3.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount3",
-          "beat": 4.0,
-          "duration": 1.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_fourFlipperRolls",
-      "name": "four flipper rolls!",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/flipperRollCount4",
-          "beat": 0.0,
-          "duration": 0.5
-        },
-        {
-          "id": "*/flipperRollCountA",
-          "beat": 0.5,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountB",
-          "beat": 0.75,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountC",
-          "beat": 1.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount1",
-          "beat": 2.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount2",
-          "beat": 3.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount3",
-          "beat": 4.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount4",
-          "beat": 5.0,
-          "duration": 1.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_fiveFlipperRolls",
-      "name": "five flipper rolls!",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/flipperRollCount5",
-          "beat": 0.0,
-          "duration": 0.5
-        },
-        {
-          "id": "*/flipperRollCountA",
-          "beat": 0.5,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountB",
-          "beat": 0.75,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountC",
-          "beat": 1.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount1",
-          "beat": 2.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount2",
-          "beat": 3.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount3",
-          "beat": 4.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount4",
-          "beat": 5.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount1B",
-          "beat": 6.0,
-          "duration": 1.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_sixFlipperRolls",
-      "name": "six flipper rolls!",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/flipperRollCount6",
-          "beat": 0.0,
-          "duration": 0.5
-        },
-        {
-          "id": "*/flipperRollCountA",
-          "beat": 0.5,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountB",
-          "beat": 0.75,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountC",
-          "beat": 1.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount1",
-          "beat": 2.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount2",
-          "beat": 3.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount3",
-          "beat": 4.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount4",
-          "beat": 5.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount1B",
-          "beat": 6.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount2B",
-          "beat": 7.0,
-          "duration": 1.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_sevenFlipperRolls",
-      "name": "seven flipper rolls!",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/flipperRollCount7",
-          "beat": 0.0,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountA",
-          "beat": 0.5,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountB",
-          "beat": 0.75,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountC",
-          "beat": 1.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount1",
-          "beat": 2.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount2",
-          "beat": 3.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount3",
-          "beat": 4.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount4",
-          "beat": 5.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount1B",
-          "beat": 6.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount2B",
-          "beat": 7.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount3B",
-          "beat": 8.0,
-          "duration": 1.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_eightFlipperRolls",
-      "name": "eight flipper rolls!",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/flipperRollCount8",
-          "beat": 0.0,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountA",
-          "beat": 0.5,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountB",
-          "beat": 0.75,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountC",
-          "beat": 1.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount1",
-          "beat": 2.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount2",
-          "beat": 3.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount3",
-          "beat": 4.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount4",
-          "beat": 5.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount1B",
-          "beat": 6.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount2B",
-          "beat": 7.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount3B",
-          "beat": 8.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount4B",
-          "beat": 9.0,
-          "duration": 1.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_nineFlipperRolls",
-      "name": "nine flipper rolls!",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/flipperRollCount9",
-          "beat": 0.0,
-          "duration": 0.5
-        },
-        {
-          "id": "*/flipperRollCountA",
-          "beat": 0.5,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountB",
-          "beat": 0.75,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountC",
-          "beat": 1.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount1",
-          "beat": 2.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount2",
-          "beat": 3.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount3",
-          "beat": 4.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount4",
-          "beat": 5.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount1B",
-          "beat": 6.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount2B",
-          "beat": 7.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount3B",
-          "beat": 8.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount4B",
-          "beat": 9.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount1C",
-          "beat": 10.0,
-          "duration": 1.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_tenFlipperRolls",
-      "name": "ten flipper rolls!",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/flipperRollCount10",
-          "beat": 0.0,
-          "duration": 0.5
-        },
-        {
-          "id": "*/flipperRollCountA",
-          "beat": 0.5,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountB",
-          "beat": 0.75,
-          "duration": 0.25
-        },
-        {
-          "id": "*/flipperRollCountC",
-          "beat": 1.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount1",
-          "beat": 2.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount2",
-          "beat": 3.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount3",
-          "beat": 4.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount4",
-          "beat": 5.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount1B",
-          "beat": 6.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount2B",
-          "beat": 7.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount3B",
-          "beat": 8.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount4B",
-          "beat": 9.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount1C",
-          "beat": 10.0,
-          "duration": 1.0
-        },
-        {
-          "id": "*/rollCount2C",
-          "beat": 11.0,
-          "duration": 1.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "randomCue",
-      "id": "*_randomAppreciation",
-      "name": "random appreciation",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/appreciation1"
-        },
-        {
-          "id": "*/appreciation2"
-        },
-        {
-          "id": "*/appreciation3"
-        },
-        {
-          "id": "*/appreciation4"
-        },
-        {
-          "id": "*/appreciation5"
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_thatsit",
-      "name": "that's it!",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/thatsit1",
-          "beat": 0.0
-        },
-        {
-          "id": "*/thatsit2",
-          "beat": 0.5
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_nowThatsit",
-      "name": "now that's it!",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/flipperRollCountPractice",
-          "beat": 0.0
-        },
-        {
-          "id": "*/thatsit1",
-          "beat": 0.5
-        },
-        {
-          "id": "*/thatsit2",
-          "beat": 1.0
-        }
-      ],
-      "subtext": ""
-    }
-  ]
+  "cuesAtBottom" : false,
+  "objects" : [ {
+    "type" : "pattern",
+    "id" : "*_attention",
+    "name" : "attention... company!",
+    "deprecatedIDs" : [ "flipperFlopJa_zuttoiHajime" ],
+    "cues" : [ {
+      "id" : "*_sentaiHajime",
+      "beat" : 0.0
+    }, {
+      "id" : "*/attention/cowbell",
+      "beat" : 0.0,
+      "track" : 1
+    }, {
+      "id" : "*/attention/cowbell",
+      "beat" : 1.0,
+      "track" : 1
+    }, {
+      "id" : "*/attention/cowbell",
+      "beat" : 2.0,
+      "track" : 1
+    }, {
+      "id" : "*/attention/cowbell",
+      "beat" : 3.0,
+      "track" : 1
+    }, {
+      "id" : "*/attention/seals",
+      "beat" : 3.0
+    } ]
+  }, {
+    "type" : "pattern",
+    "id" : "*_attentionNoCowbell",
+    "name" : "attention... company! (no cowbells)",
+    "deprecatedIDs" : [ "flipperFlopJa_zuttoiHajimeNoCowbell" ],
+    "cues" : [ {
+      "id" : "*_sentaiHajime",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/attention/seals",
+      "beat" : 3.0
+    } ]
+  }, {
+    "type" : "pattern",
+    "id" : "*_attentionRemix5",
+    "name" : "attention... company! (Remix 5)",
+    "deprecatedIDs" : [ "flipperFlopJa_zuttoiHajimeRemix5" ],
+    "cues" : [ {
+      "id" : "*_sentaiHajime",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/attention/seals",
+      "beat" : 2.0,
+      "track" : 1
+    } ]
+  }, {
+    "type" : "keepTheBeat",
+    "id" : "*_flipping",
+    "name" : "flipping",
+    "deprecatedIDs" : [ "flipperFlopJa_flippingA" ],
+    "defaultDuration" : 2.0,
+    "cues" : [ {
+      "id" : "*/flipping/flipR",
+      "beat" : 0.0,
+      "duration" : 1.0
+    }, {
+      "id" : "*/flipping/flipL",
+      "beat" : 1.0,
+      "duration" : 1.0
+    } ]
+  }, {
+    "type" : "keepTheBeat",
+    "id" : "*_flippingBack",
+    "name" : "flipping - back",
+    "deprecatedIDs" : [ "flipperFlopJa_flippingB" ],
+    "defaultDuration" : 2.0,
+    "cues" : [ {
+      "id" : "*/flipping/flipRBack",
+      "beat" : 0.0,
+      "duration" : 1.0
+    }, {
+      "id" : "*/flipping/flipLBack",
+      "beat" : 1.0,
+      "duration" : 1.0
+    } ]
+  }, {
+    "type" : "pattern",
+    "id" : "*_triple",
+    "name" : "triple flip",
+    "deprecatedIDs" : [ ],
+    "cues" : [ {
+      "id" : "*/flipping/tripleFlipCue",
+      "beat" : 0.0
+    }, {
+      "id" : "*/flipping/tripleFlipCue",
+      "beat" : 0.5
+    }, {
+      "id" : "*/flipping/tripleFlipCue",
+      "beat" : 1.0
+    }, {
+      "id" : "*/flipping/flipR",
+      "beat" : 2.0
+    }, {
+      "id" : "*/flipping/flipL",
+      "beat" : 2.5
+    }, {
+      "id" : "*/flipping/flipR",
+      "beat" : 3.0
+    } ]
+  }, {
+    "type" : "pattern",
+    "id" : "*_tripleBack",
+    "name" : "triple flip - back",
+    "deprecatedIDs" : [ ],
+    "cues" : [ {
+      "id" : "*/flipping/tripleFlipCue",
+      "beat" : 0.0
+    }, {
+      "id" : "*/flipping/tripleFlipCue",
+      "beat" : 0.5
+    }, {
+      "id" : "*/flipping/tripleFlipCue",
+      "beat" : 1.0
+    }, {
+      "id" : "*/flipping/flipRBack",
+      "beat" : 2.0
+    }, {
+      "id" : "*/flipping/flipLBack",
+      "beat" : 2.5
+    }, {
+      "id" : "*/flipping/flipRBack",
+      "beat" : 3.0
+    } ]
+  }, {
+    "type" : "keepTheBeat",
+    "id" : "*_rollLR",
+    "name" : "rolling - starting left",
+    "deprecatedIDs" : [ ],
+    "defaultDuration" : 2.0,
+    "cues" : [ {
+      "id" : "*/rolling/rolling/rollL",
+      "beat" : 0.0
+    }, {
+      "id" : "*/rolling/rolling/rollR",
+      "beat" : 1.0
+    } ]
+  }, {
+    "type" : "keepTheBeat",
+    "id" : "*_rollRL",
+    "name" : "rolling - starting right",
+    "deprecatedIDs" : [ ],
+    "defaultDuration" : 2.0,
+    "cues" : [ {
+      "id" : "*/rolling/rolling/rollR",
+      "beat" : 0.0
+    }, {
+      "id" : "*/rolling/rolling/rollL",
+      "beat" : 1.0
+    } ]
+  }, {
+    "type" : "pattern",
+    "id" : "*_nowFlipperRoll",
+    "name" : "now flipper roll!",
+    "deprecatedIDs" : [ ],
+    "cues" : [ {
+      "id" : "*/rolling/cue/hai",
+      "beat" : 0.0
+    }, {
+      "id" : "*_flipperRollCueGororin",
+      "beat" : 0.5
+    }, {
+      "id" : "*_rollingCount1",
+      "beat" : 2.0
+    } ]
+  }, {
+    "type" : "pattern",
+    "id" : "*_1flipperRoll",
+    "name" : "1 flipper roll!",
+    "deprecatedIDs" : [ "flipperFlopJa_oneFlipperRoll" ],
+    "cues" : [ {
+      "id" : "*/rolling/cue/one",
+      "beat" : 0.0
+    }, {
+      "id" : "*_flipperRollCueGororin",
+      "beat" : 0.5
+    }, {
+      "id" : "*_rollingCount1",
+      "beat" : 2.0
+    } ]
+  }, {
+    "type" : "pattern",
+    "id" : "*_1flipperRollThats",
+    "name" : "1 flipper roll! (owari!)",
+    "deprecatedIDs" : [ ],
+    "cues" : [ {
+      "id" : "*/rolling/cue/one",
+      "beat" : 0.0
+    }, {
+      "id" : "*_flipperRollCueGororin",
+      "beat" : 0.5
+    }, {
+      "id" : "*/appreciation/owari",
+      "beat" : 1.5,
+      "track" : 1
+    }, {
+      "id" : "*/rolling/rolling/count/seals/count1",
+      "beat" : 2.0
+    } ]
+  }, {
+    "type" : "pattern",
+    "id" : "*_2flipperRolls",
+    "name" : "2 flipper rolls!",
+    "deprecatedIDs" : [ "flipperFlopJa_twoFlipperRolls" ],
+    "cues" : [ {
+      "id" : "*/rolling/cue/two",
+      "beat" : 0.0
+    }, {
+      "id" : "*_flipperRollCueGororin",
+      "beat" : 0.5
+    }, {
+      "id" : "*_rollingCount1",
+      "beat" : 2.0
+    }, {
+      "id" : "*_rollingCount2",
+      "beat" : 3.0
+    } ]
+  }, {
+    "type" : "pattern",
+    "id" : "*_2flipperRollsThats",
+    "name" : "2 flipper rolls! (hai owari!)",
+    "deprecatedIDs" : [ ],
+    "cues" : [ {
+      "id" : "*/rolling/cue/two",
+      "beat" : 0.0
+    }, {
+      "id" : "*_flipperRollCueGororin",
+      "beat" : 0.5
+    }, {
+      "id" : "*_nowThatsit",
+      "beat" : 2.0,
+      "track" : 1
+    }, {
+      "id" : "*/rolling/rolling/count/seals/count1",
+      "beat" : 2.0
+    }, {
+      "id" : "*/rolling/rolling/count/seals/count2",
+      "beat" : 3.0
+    } ]
+  }, {
+    "type" : "pattern",
+    "id" : "*_3flipperRolls",
+    "name" : "3 flipper rolls!",
+    "deprecatedIDs" : [ "flipperFlopJa_threeFlipperRolls" ],
+    "cues" : [ {
+      "id" : "*/rolling/cue/san",
+      "beat" : 0.0
+    }, {
+      "id" : "*_flipperRollCueGororin",
+      "beat" : 0.5
+    }, {
+      "id" : "*_rollingCount1",
+      "beat" : 2.0
+    }, {
+      "id" : "*_rollingCount2",
+      "beat" : 3.0
+    }, {
+      "id" : "*_rollingCount3",
+      "beat" : 4.0
+    } ]
+  }, {
+    "type" : "pattern",
+    "id" : "*_4flipperRolls",
+    "name" : "4 flipper rolls!",
+    "deprecatedIDs" : [ "flipperFlopJa_fourFlipperRolls" ],
+    "cues" : [ {
+      "id" : "*/rolling/cue/yon",
+      "beat" : 0.0
+    }, {
+      "id" : "*_flipperRollCueGororin",
+      "beat" : 0.5
+    }, {
+      "id" : "*_rollingCount1",
+      "beat" : 2.0
+    }, {
+      "id" : "*_rollingCount2",
+      "beat" : 3.0
+    }, {
+      "id" : "*_rollingCount3",
+      "beat" : 4.0
+    }, {
+      "id" : "*_rollingCount4",
+      "beat" : 5.0
+    } ]
+  }, {
+    "type" : "pattern",
+    "id" : "*_4flipperRollsThats",
+    "name" : "4 flipper rolls! (hai owari!)",
+    "deprecatedIDs" : [ ],
+    "cues" : [ {
+      "id" : "*/rolling/cue/yon",
+      "beat" : 0.0
+    }, {
+      "id" : "*_flipperRollCueGororin",
+      "beat" : 0.5
+    }, {
+      "id" : "*_rollingCount1",
+      "beat" : 2.0
+    }, {
+      "id" : "*_rollingCount2",
+      "beat" : 3.0
+    }, {
+      "id" : "*_nowThatsit",
+      "beat" : 4.0,
+      "track" : 1
+    }, {
+      "id" : "*/rolling/rolling/count/seals/count3",
+      "beat" : 4.0
+    }, {
+      "id" : "*/rolling/rolling/count/seals/count4",
+      "beat" : 5.0
+    } ]
+  }, {
+    "type" : "multiCue",
+    "id" : "*_5flipperRolls",
+    "name" : "5 flipper rolls!",
+    "deprecatedIDs" : [ "flipperFlopJa_fiveFlipperRolls" ],
+    "stretchable" : true,
+    "cues" : [ {
+      "id" : "*/rolling/cue/go",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*_flipperRollCueGororin",
+      "beat" : 0.5
+    }, {
+      "id" : "*_rollingCount1",
+      "beat" : 2.0
+    }, {
+      "id" : "*_rollingCount2",
+      "beat" : 3.0
+    }, {
+      "id" : "*_rollingCount3",
+      "beat" : 4.0
+    }, {
+      "id" : "*_rollingCount4",
+      "beat" : 5.0
+    }, {
+      "id" : "*_rollingCount5",
+      "beat" : 6.0
+    }, {
+      "id" : "*/rolling/rolling/count/captainTuck/hoi1",
+      "beat" : 7.0
+    }, {
+      "id" : "*/rolling/rolling/count/captainTuck/hoi2",
+      "beat" : 8.0
+    }, {
+      "id" : "*/rolling/rolling/count/captainTuck/hoi3",
+      "beat" : 9.0
+    } ],
+    "duration" : 10.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "shouldCrop" : true,
+    "minLength" : 7.0,
+    "maxLength" : 10.0
+  }, {
+    "type" : "multiCue",
+    "id" : "*_6flipperRolls",
+    "name" : "6 flipper rolls!",
+    "deprecatedIDs" : [ "flipperFlopJa_sixFlipperRolls" ],
+    "stretchable" : true,
+    "cues" : [ {
+      "id" : "*/rolling/cue/roku",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*_flipperRollCueGororin",
+      "beat" : 0.5
+    }, {
+      "id" : "*_rollingCount1",
+      "beat" : 2.0
+    }, {
+      "id" : "*_rollingCount2",
+      "beat" : 3.0
+    }, {
+      "id" : "*_rollingCount3",
+      "beat" : 4.0
+    }, {
+      "id" : "*_rollingCount4",
+      "beat" : 5.0
+    }, {
+      "id" : "*_rollingCount5",
+      "beat" : 6.0
+    }, {
+      "id" : "*_rollingCount6",
+      "beat" : 7.0
+    }, {
+      "id" : "*/rolling/rolling/count/captainTuck/hoi2",
+      "beat" : 8.0
+    }, {
+      "id" : "*/rolling/rolling/count/captainTuck/hoi3",
+      "beat" : 9.0
+    } ],
+    "duration" : 10.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "shouldCrop" : true,
+    "minLength" : 8.0,
+    "maxLength" : 10.0
+  }, {
+    "type" : "multiCue",
+    "id" : "*_7flipperRolls",
+    "name" : "7 flipper rolls!",
+    "deprecatedIDs" : [ "flipperFlopJa_sevenFlipperRolls" ],
+    "stretchable" : true,
+    "cues" : [ {
+      "id" : "*/rolling/cue/nana",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*_flipperRollCueGororin",
+      "beat" : 0.5
+    }, {
+      "id" : "*_rollingCount1",
+      "beat" : 2.0
+    }, {
+      "id" : "*_rollingCount2",
+      "beat" : 3.0
+    }, {
+      "id" : "*_rollingCount3",
+      "beat" : 4.0
+    }, {
+      "id" : "*_rollingCount4",
+      "beat" : 5.0
+    }, {
+      "id" : "*_rollingCount5",
+      "beat" : 6.0
+    }, {
+      "id" : "*_rollingCount6",
+      "beat" : 7.0
+    }, {
+      "id" : "*_rollingCount7",
+      "beat" : 8.0
+    }, {
+      "id" : "*/rolling/rolling/count/captainTuck/hoi3",
+      "beat" : 9.0
+    } ],
+    "duration" : 10.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "shouldCrop" : true,
+    "minLength" : 9.0,
+    "maxLength" : 10.0
+  }, {
+    "type" : "pattern",
+    "id" : "*_8flipperRolls",
+    "name" : "8 flipper rolls!",
+    "deprecatedIDs" : [ "flipperFlopJa_eightFlipperRolls" ],
+    "cues" : [ {
+      "id" : "*/rolling/cue/hat",
+      "beat" : 0.0
+    }, {
+      "id" : "*/rolling/cue/chi",
+      "beat" : 0.25
+    }, {
+      "id" : "*_flipperRollCueGororin",
+      "beat" : 0.5
+    }, {
+      "id" : "*_rollingCount1",
+      "beat" : 2.0
+    }, {
+      "id" : "*_rollingCount2",
+      "beat" : 3.0
+    }, {
+      "id" : "*_rollingCount3",
+      "beat" : 4.0
+    }, {
+      "id" : "*_rollingCount4",
+      "beat" : 5.0
+    }, {
+      "id" : "*_rollingCount5",
+      "beat" : 6.0
+    }, {
+      "id" : "*_rollingCount6",
+      "beat" : 7.0
+    }, {
+      "id" : "*_rollingCount7",
+      "beat" : 8.0
+    }, {
+      "id" : "*_rollingCount8",
+      "beat" : 9.0
+    } ]
+  }, {
+    "type" : "multiCue",
+    "id" : "*_9flipperRolls",
+    "name" : "9 flipper rolls!",
+    "deprecatedIDs" : [ "flipperFlopJa_nineFlipperRolls" ],
+    "stretchable" : true,
+    "cues" : [ {
+      "id" : "*/rolling/cue/kyuu",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*_flipperRollCueGororin",
+      "beat" : 0.5
+    }, {
+      "id" : "*_rollingCount1",
+      "beat" : 2.0
+    }, {
+      "id" : "*_rollingCount2",
+      "beat" : 3.0
+    }, {
+      "id" : "*_rollingCount3",
+      "beat" : 4.0
+    }, {
+      "id" : "*_rollingCount4",
+      "beat" : 5.0
+    }, {
+      "id" : "*_rollingCount5",
+      "beat" : 6.0
+    }, {
+      "id" : "*_rollingCount6",
+      "beat" : 7.0
+    }, {
+      "id" : "*_rollingCount7",
+      "beat" : 8.0
+    }, {
+      "id" : "*_rollingCount8",
+      "beat" : 9.0
+    }, {
+      "id" : "*_rollingCount9",
+      "beat" : 10.0
+    }, {
+      "id" : "*/rolling/rolling/count/captainTuck/hoi3",
+      "beat" : 11.0
+    } ],
+    "duration" : 12.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "shouldCrop" : true,
+    "minLength" : 11.0,
+    "maxLength" : 12.0
+  }, {
+    "type" : "pattern",
+    "id" : "*_10flipperRolls",
+    "name" : "10 flipper rolls!",
+    "deprecatedIDs" : [ "flipperFlopJa_tenFlipperRolls" ],
+    "cues" : [ {
+      "id" : "*/rolling/cue/ten",
+      "beat" : 0.0
+    }, {
+      "id" : "*_flipperRollCueGororin",
+      "beat" : 0.5
+    }, {
+      "id" : "*_rollingCount1",
+      "beat" : 2.0
+    }, {
+      "id" : "*_rollingCount2",
+      "beat" : 3.0
+    }, {
+      "id" : "*_rollingCount3",
+      "beat" : 4.0
+    }, {
+      "id" : "*_rollingCount4",
+      "beat" : 5.0
+    }, {
+      "id" : "*_rollingCount5",
+      "beat" : 6.0
+    }, {
+      "id" : "*_rollingCount6",
+      "beat" : 7.0
+    }, {
+      "id" : "*_rollingCount7",
+      "beat" : 8.0
+    }, {
+      "id" : "*_rollingCount8",
+      "beat" : 9.0
+    }, {
+      "id" : "*_rollingCount9",
+      "beat" : 10.0
+    }, {
+      "id" : "*_rollingCount10",
+      "beat" : 11.0
+    } ]
+  }, {
+    "type" : "randomCue",
+    "id" : "*_randomAppreciation",
+    "name" : "random appreciation",
+    "deprecatedIDs" : [ ],
+    "stretchable" : false,
+    "cues" : [ {
+      "id" : "*/appreciation/yosi",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/appreciation/iizo",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/appreciation/sou",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/appreciation/souda",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/appreciation/shaa",
+      "beat" : 1.4E-45
+    } ]
+  }, {
+    "type" : "cue",
+    "id" : "*/appreciation/yosi",
+    "name" : "appreciation - yosi!",
+    "deprecatedIDs" : [ "flipperFlopJa/appreciation2" ],
+    "duration" : 1.0,
+    "earliness" : 0.03125
+  }, {
+    "type" : "cue",
+    "id" : "*/appreciation/iizo",
+    "name" : "appreciation - iizo",
+    "deprecatedIDs" : [ "flipperFlopJa/appreciation5" ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/appreciation/sou",
+    "name" : "appreciation - sou!",
+    "deprecatedIDs" : [ "flipperFlopJa/appreciation4" ],
+    "duration" : 1.0,
+    "earliness" : 0.104166664
+  }, {
+    "type" : "cue",
+    "id" : "*/appreciation/souda",
+    "name" : "appreciation - souda",
+    "deprecatedIDs" : [ "flipperFlopJa/appreciation3" ],
+    "duration" : 1.0,
+    "earliness" : 0.104166664
+  }, {
+    "type" : "cue",
+    "id" : "*/appreciation/shaa",
+    "name" : "appreciation - shaa!",
+    "deprecatedIDs" : [ "flipperFlopJa/appreciation1" ],
+    "duration" : 1.0,
+    "earliness" : 0.104166664
+  }, {
+    "type" : "cue",
+    "id" : "*/appreciation/owari",
+    "name" : "owari!",
+    "deprecatedIDs" : [ "flipperFlopJa/thatsit1", "flipperFlopJa_thatsit" ],
+    "duration" : 0.5,
+    "earliness" : 0.020833334
+  }, {
+    "type" : "pattern",
+    "id" : "*_nowThatsit",
+    "name" : "hai owari!",
+    "deprecatedIDs" : [ ],
+    "cues" : [ {
+      "id" : "*/rolling/cue/hai",
+      "beat" : 0.0
+    }, {
+      "id" : "*/appreciation/owari",
+      "beat" : 0.5
+    } ]
+  }, {
+    "type" : "cue",
+    "id" : "*/attention/cowbell",
+    "name" : "cowbell",
+    "deprecatedIDs" : [ "flipperFlopJa/cowbell" ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/attention/sen",
+    "name" : "attention... company! - sen-",
+    "deprecatedIDs" : [ "flipperFlopJa/attention1" ],
+    "duration" : 0.25,
+    "earliness" : 0.041666668
+  }, {
+    "type" : "cue",
+    "id" : "*/attention/tai",
+    "name" : "attention... company! - -tai...",
+    "deprecatedIDs" : [ "flipperFlopJa/attention2" ],
+    "duration" : 0.5
+  }, {
+    "type" : "cue",
+    "id" : "*/attention/ha",
+    "name" : "attention... company! - ha-",
+    "deprecatedIDs" : [ "flipperFlopJa/attention3" ],
+    "duration" : 1.5,
+    "earliness" : 0.041666668
+  }, {
+    "type" : "cue",
+    "id" : "*/attention/ji",
+    "name" : "attention... company! - -ji-",
+    "deprecatedIDs" : [ "flipperFlopJa/attention4" ],
+    "duration" : 0.25,
+    "earliness" : 0.0625
+  }, {
+    "type" : "cue",
+    "id" : "*/attention/me",
+    "name" : "attention... company! - -me!",
+    "deprecatedIDs" : [ "flipperFlopJa/attention5" ],
+    "duration" : 0.125,
+    "earliness" : 0.072916664
+  }, {
+    "type" : "cue",
+    "id" : "*/attention/seals",
+    "name" : "attention... company! - seals",
+    "deprecatedIDs" : [ "flipperFlopJa/attention6" ],
+    "duration" : 1.0
+  }, {
+    "type" : "pattern",
+    "id" : "*_sentaiHajime",
+    "name" : "sentai... hajime!",
+    "deprecatedIDs" : [ ],
+    "cues" : [ {
+      "id" : "*/attention/sen",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/attention/tai",
+      "beat" : 0.5
+    }, {
+      "id" : "*/attention/ha",
+      "beat" : 2.0
+    }, {
+      "id" : "*/attention/ji",
+      "beat" : 2.25
+    }, {
+      "id" : "*/attention/me",
+      "beat" : 2.5
+    } ]
+  }, {
+    "type" : "cue",
+    "id" : "*/flipping/tripleFlipCue",
+    "name" : "triple flip - cue",
+    "deprecatedIDs" : [ "flipperFlopJa/ding" ],
+    "duration" : 0.5
+  }, {
+    "type" : "cue",
+    "id" : "*/flipping/flipR",
+    "name" : "flip - right",
+    "deprecatedIDs" : [ "flipperFlopJa/flip", "flipperFlopJa/flip1" ],
+    "duration" : 0.5
+  }, {
+    "type" : "cue",
+    "id" : "*/flipping/flipL",
+    "name" : "flip - left",
+    "deprecatedIDs" : [ "flipperFlopJa/flip2" ],
+    "duration" : 0.5
+  }, {
+    "type" : "cue",
+    "id" : "*/flipping/flipRBack",
+    "name" : "flip - back - right",
+    "deprecatedIDs" : [ "flipperFlopJa/flipB1" ],
+    "duration" : 0.5
+  }, {
+    "type" : "cue",
+    "id" : "*/flipping/flipLBack",
+    "name" : "flip - back - left",
+    "deprecatedIDs" : [ "flipperFlopJa/flipB2" ],
+    "duration" : 0.5
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/rolling/rollL",
+    "name" : "roll - left",
+    "deprecatedIDs" : [ "flipperFlopJa/rollL", "flipperFlopJa/roll1", "flipperFlopJa/roll3" ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/rolling/rollR",
+    "name" : "roll - right",
+    "deprecatedIDs" : [ "flipperFlopJa/rollR", "flipperFlopJa/roll2", "flipperFlopJa/roll4" ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/cue/hai",
+    "name" : "flipper roll - cue - hai",
+    "deprecatedIDs" : [ "flipperFlopJa/flipperRollCountPractice" ],
+    "duration" : 0.25,
+    "earliness" : 0.03125
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/cue/one",
+    "name" : "flipper roll - cue - one",
+    "deprecatedIDs" : [ "flipperFlopJa/flipperRollCount1" ],
+    "duration" : 0.25,
+    "earliness" : 0.020833334
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/cue/two",
+    "name" : "flipper roll - cue - two",
+    "deprecatedIDs" : [ "flipperFlopJa/flipperRollCount2" ],
+    "duration" : 0.25,
+    "earliness" : 0.041666668
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/cue/san",
+    "name" : "flipper roll - cue - san",
+    "deprecatedIDs" : [ "flipperFlopJa/flipperRollCount3" ],
+    "duration" : 0.25,
+    "earliness" : 0.0625
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/cue/yon",
+    "name" : "flipper roll - cue - yon",
+    "deprecatedIDs" : [ "flipperFlopJa/flipperRollCount4" ],
+    "duration" : 0.25,
+    "earliness" : 0.03125
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/cue/go",
+    "name" : "flipper roll - cue - go",
+    "deprecatedIDs" : [ "flipperFlopJa/flipperRollCount5" ],
+    "duration" : 0.25
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/cue/roku",
+    "name" : "flipper roll - cue - roku",
+    "deprecatedIDs" : [ "flipperFlopJa/flipperRollCount6" ],
+    "duration" : 0.25,
+    "earliness" : 0.0625
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/cue/nana",
+    "name" : "flipper roll - cue - nana",
+    "deprecatedIDs" : [ "flipperFlopJa/flipperRollCount7", "flipperFlopJa/flipperRollCount7A" ],
+    "duration" : 0.25,
+    "earliness" : 0.052083332
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/cue/hat",
+    "name" : "flipper roll - cue - hatchi - hat-",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.25,
+    "earliness" : 0.0625
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/cue/chi",
+    "name" : "flipper roll - cue - hatchi - -chi",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.25
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/cue/kyuu",
+    "name" : "flipper roll - cue - kyuu",
+    "deprecatedIDs" : [ "flipperFlopJa/flipperRollCount9" ],
+    "duration" : 0.25
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/cue/ten",
+    "name" : "flipper roll - cue - ten",
+    "deprecatedIDs" : [ "flipperFlopJa/flipperRollCount10" ],
+    "duration" : 0.25
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/cue/goro",
+    "name" : "flipper roll - cue - goro-",
+    "deprecatedIDs" : [ "flipperFlopJa/flipperRollCountA" ],
+    "duration" : 0.25
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/cue/rin",
+    "name" : "flipper roll - cue - --rin!",
+    "deprecatedIDs" : [ "flipperFlopJa/flipperRollCountC" ],
+    "duration" : 0.25,
+    "earliness" : 0.020833334
+  }, {
+    "type" : "pattern",
+    "id" : "*_flipperRollCueGororin",
+    "name" : "flipper roll - cue - gororin!",
+    "deprecatedIDs" : [ ],
+    "cues" : [ {
+      "id" : "*/rolling/cue/goro",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/rolling/cue/rin",
+      "beat" : 0.5
+    } ]
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/rolling/count/captainTuck/hoi1",
+    "name" : "hoi - 1",
+    "deprecatedIDs" : [ "flipperFlopJa/hoi1", "flipperFlopJa/appreciation6" ],
+    "duration" : 1.0,
+    "earliness" : 0.03125
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/rolling/count/captainTuck/hoi2",
+    "name" : "hoi - 2",
+    "deprecatedIDs" : [ "flipperFlopJa/hoi2", "flipperFlopJa/appreciation7" ],
+    "duration" : 1.0,
+    "earliness" : 0.041666668
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/rolling/count/captainTuck/hoi3",
+    "name" : "hoi - 3",
+    "deprecatedIDs" : [ "flipperFlopJa/hoi3", "flipperFlopJa/appreciation8" ],
+    "duration" : 1.0,
+    "earliness" : 0.041666668
+  }, {
+    "type" : "multiCue",
+    "id" : "*_rollingCount1",
+    "name" : "rolling - count - 1",
+    "deprecatedIDs" : [ "flipperFlopJa/rollCount1" ],
+    "cues" : [ {
+      "id" : "*/rolling/rolling/count/captainTuck/oneA",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/rolling/rolling/count/seals/count1",
+      "beat" : 1.4E-45,
+      "track" : 1
+    } ],
+    "duration" : 1.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "multiCue",
+    "id" : "*_rollingCount2",
+    "name" : "rolling - count - 2",
+    "deprecatedIDs" : [ "flipperFlopJa/rollCount2" ],
+    "cues" : [ {
+      "id" : "*/rolling/rolling/count/captainTuck/twoA",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/rolling/rolling/count/seals/count2",
+      "beat" : 1.4E-45,
+      "track" : 1
+    } ],
+    "duration" : 1.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "multiCue",
+    "id" : "*_rollingCount3",
+    "name" : "rolling - count - 3",
+    "deprecatedIDs" : [ "flipperFlopJa/rollCount3" ],
+    "cues" : [ {
+      "id" : "*/rolling/rolling/count/captainTuck/threeA",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/rolling/rolling/count/seals/count3",
+      "beat" : 1.4E-45,
+      "track" : 1
+    } ],
+    "duration" : 1.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "multiCue",
+    "id" : "*_rollingCount4",
+    "name" : "rolling - count - 4",
+    "deprecatedIDs" : [ "flipperFlopJa/rollCount4" ],
+    "cues" : [ {
+      "id" : "*/rolling/rolling/count/captainTuck/fourA",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/rolling/rolling/count/seals/count4",
+      "beat" : 1.4E-45,
+      "track" : 1
+    } ],
+    "duration" : 1.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "multiCue",
+    "id" : "*_rollingCount5",
+    "name" : "rolling - count - 5",
+    "deprecatedIDs" : [ "flipperFlopJa/rollCount1B" ],
+    "cues" : [ {
+      "id" : "*/rolling/rolling/count/captainTuck/oneB",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/rolling/rolling/count/seals/count5",
+      "beat" : 1.4E-45,
+      "track" : 1
+    } ],
+    "duration" : 1.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "multiCue",
+    "id" : "*_rollingCount6",
+    "name" : "rolling - count - 6",
+    "deprecatedIDs" : [ "flipperFlopJa/rollCount2B" ],
+    "cues" : [ {
+      "id" : "*/rolling/rolling/count/captainTuck/twoB",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/rolling/rolling/count/seals/count6",
+      "beat" : 1.4E-45,
+      "track" : 1
+    } ],
+    "duration" : 1.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "multiCue",
+    "id" : "*_rollingCount7",
+    "name" : "rolling - count - 7",
+    "deprecatedIDs" : [ "flipperFlopJa/rollCount3B" ],
+    "cues" : [ {
+      "id" : "*/rolling/rolling/count/captainTuck/threeB",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/rolling/rolling/count/seals/count7",
+      "beat" : 1.4E-45,
+      "track" : 1
+    } ],
+    "duration" : 1.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "multiCue",
+    "id" : "*_rollingCount8",
+    "name" : "rolling - count - 8",
+    "deprecatedIDs" : [ "flipperFlopJa/rollCount4B" ],
+    "cues" : [ {
+      "id" : "*/rolling/rolling/count/captainTuck/fourB",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/rolling/rolling/count/seals/count8",
+      "beat" : 1.4E-45,
+      "track" : 1
+    } ],
+    "duration" : 1.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "multiCue",
+    "id" : "*_rollingCount9",
+    "name" : "rolling - count - 9",
+    "deprecatedIDs" : [ "flipperFlopJa/rollCount1C" ],
+    "cues" : [ {
+      "id" : "*/rolling/rolling/count/captainTuck/oneB",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/rolling/rolling/count/seals/count9",
+      "beat" : 1.4E-45,
+      "track" : 1
+    } ],
+    "duration" : 1.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "multiCue",
+    "id" : "*_rollingCount10",
+    "name" : "rolling - count - 10",
+    "deprecatedIDs" : [ "flipperFlopJa/rollCount2C" ],
+    "cues" : [ {
+      "id" : "*/rolling/rolling/count/captainTuck/twoB",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/rolling/rolling/count/seals/count10",
+      "beat" : 1.4E-45,
+      "track" : 1
+    } ],
+    "duration" : 1.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/rolling/count/captainTuck/oneA",
+    "name" : "rolling - count - captain tuck - one - A",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "earliness" : 0.041666668
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/rolling/count/captainTuck/oneB",
+    "name" : "rolling - count - captain tuck - one - B",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "earliness" : 0.020833334
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/rolling/count/captainTuck/twoA",
+    "name" : "rolling - count - captain tuck - two - A",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "earliness" : 0.020833334
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/rolling/count/captainTuck/twoB",
+    "name" : "rolling - count - captain tuck - two - B",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "earliness" : 0.020833334
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/rolling/count/captainTuck/threeA",
+    "name" : "rolling - count - captain tuck - three - A",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "earliness" : 0.052083332
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/rolling/count/captainTuck/threeB",
+    "name" : "rolling - count - captain tuck - three - B",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "earliness" : 0.104166664
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/rolling/count/captainTuck/fourA",
+    "name" : "rolling - count - captain tuck - four - A",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "earliness" : 0.041666668
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/rolling/count/captainTuck/fourB",
+    "name" : "rolling - count - captain tuck - four - B",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "earliness" : 0.125
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/rolling/count/seals/count1",
+    "name" : "rolling - count - seals - 1",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/rolling/count/seals/count2",
+    "name" : "rolling - count - seals - 2",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/rolling/count/seals/count3",
+    "name" : "rolling - count - seals - 3",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/rolling/count/seals/count4",
+    "name" : "rolling - count - seals - 4",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/rolling/count/seals/count5",
+    "name" : "rolling - count - seals - 5",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/rolling/count/seals/count6",
+    "name" : "rolling - count - seals - 6",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/rolling/count/seals/count7",
+    "name" : "rolling - count - seals - 7",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/rolling/count/seals/count8",
+    "name" : "rolling - count - seals - 8",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/rolling/count/seals/count9",
+    "name" : "rolling - count - seals - 9",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/rolling/rolling/count/seals/count10",
+    "name" : "rolling - count - seals - 10",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0
+  }, {
+    "type" : "pattern",
+    "id" : "*_flipperRollCueHatchi",
+    "name" : "flipper roll - cue - hatchi",
+    "deprecatedIDs" : [ "flipperFlopJa/flipperRollCount8", "flipperFlopJa/flipperRollCount8A" ],
+    "cues" : [ {
+      "id" : "*/rolling/cue/hat",
+      "beat" : 0.0
+    }, {
+      "id" : "*/rolling/cue/chi",
+      "beat" : 0.25
+    } ],
+    "cuePickerBehavior" : "hide"
+  } ]
 }
