@@ -1,257 +1,213 @@
 {
-  "id": "lockstepRemix",
-  "name": "Lockstep (DS Remixes)",
-  "series": "ds",
+  "id" : "lockstepRemix",
+  "name" : "Lockstep (DS Remixes)",
+  "series" : "ds",
+  "group" : "Lockstep (DS)",
   "gameOrder" : 221,
-  "group": "Lockstep (DS)",
-  "objects": [
-    {
-      "type": "cue",
-      "id": "*/switch1",
-      "name": "start - hai",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0,
-      "earliness": 0.012,
-      "loopEnd": -1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/onbeatHit",
-      "name": "onbeat - hit",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/offbeatHit",
-      "name": "offbeat - hit",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/onbeatStepHigh",
-      "name": "onbeat - 1",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0,
-      "introSound": "*/onbeatHit",
-      "loopEnd": -1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/onbeatStepLow",
-      "name": "onbeat - 2",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0,
-      "introSound": "*/onbeatHit",
-      "loopEnd": -1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/offbeatStepHigh",
-      "name": "offbeat - 1",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0,
-      "introSound": "*/offbeatHit",
-      "loopEnd": -1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/offbeatStepLow",
-      "name": "offbeat - 2",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0,
-      "introSound": "*/offbeatHit",
-      "loopEnd": -1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/switch2",
-      "name": "switch - hahai - 1",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 0.5,
-      "earliness": 0.005,
-      "loopEnd": -1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/switch3",
-      "name": "switch - hahai - 2",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0,
-      "loopEnd": -1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/switch4",
-      "name": "switch - ho",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 0.5,
-      "earliness": 0.015,
-      "loopEnd": -1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/switch5",
-      "name": "switch - nha - 1",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 0.5,
-      "loopEnd": -1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/switch6",
-      "name": "switch - nha - 2",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 0.5,
-      "earliness": 0.016,
-      "loopEnd": -1.0
-    },
-    {
-      "type": "keepTheBeat",
-      "id": "*_onbeat",
-      "name": "onbeat march",
-      "deprecatedIDs": [],
-      "defaultDuration": 3.5,
-      "cues": [
-        {
-          "id": "*/onbeatStepHigh",
-          "beat": 0.0
-        },
-        {
-          "id": "*/onbeatStepLow",
-          "beat": 1.0
-        },
-        {
-          "id": "*/onbeatStepHigh",
-          "beat": 2.0
-        },
-        {
-          "id": "*/onbeatStepLow",
-          "beat": 3.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "keepTheBeat",
-      "id": "*_offbeat",
-      "name": "offbeat march",
-      "deprecatedIDs": [],
-      "defaultDuration": 4.5,
-      "cues": [
-        {
-          "id": "*/offbeatStepLow",
-          "beat": 0.0
-        },
-        {
-          "id": "*/offbeatStepHigh",
-          "beat": 1.0
-        },
-        {
-          "id": "*/offbeatStepLow",
-          "beat": 2.0
-        },
-        {
-          "id": "*/offbeatStepHigh",
-          "beat": 3.0
-        },
-        {
-          "id": "*/offbeatStepLow",
-          "beat": 4.0
-        },
-        {
-          "id": "*/offbeatStepHigh",
-          "beat": 5.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_onToOff",
-      "name": "switch to offbeat",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/switch1",
-          "beat": 0.0
-        },
-        {
-          "id": "*/switch1",
-          "beat": 1.0
-        },
-        {
-          "id": "*/switch1",
-          "beat": 2.0
-        },
-        {
-          "id": "*/switch2",
-          "beat": 3.0
-        },
-        {
-          "id": "*/switch3",
-          "beat": 3.5
-        },
-        {
-          "id": "*/switch4",
-          "beat": 4.5
-        },
-        {
-          "id": "*/switch4",
-          "beat": 5.5
-        },
-        {
-          "id": "*/switch4",
-          "beat": 6.5
-        },
-        {
-          "id": "*/switch4",
-          "beat": 7.5
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_offToOn",
-      "name": "switch to onbeat",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/switch5",
-          "beat": 0.0
-        },
-        {
-          "id": "*/switch6",
-          "beat": 0.5
-        },
-        {
-          "id": "*/switch5",
-          "beat": 1.0
-        },
-        {
-          "id": "*/switch6",
-          "beat": 1.5
-        },
-        {
-          "id": "*/switch1",
-          "beat": 2.0
-        }
-      ],
-      "subtext": ""
-    }
-  ]
+  "objects" : [ {
+    "type" : "cue",
+    "id" : "*/switch1",
+    "name" : "start - hai",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "earliness" : 0.012,
+    "loopEnd" : -1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/onbeatHit",
+    "name" : "onbeat - hit",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/offbeatHit",
+    "name" : "offbeat - hit",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/onbeatStepHigh",
+    "name" : "onbeat - 1",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "introSound" : "*/onbeatHit",
+    "loopEnd" : -1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/onbeatStepLow",
+    "name" : "onbeat - 2",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "introSound" : "*/onbeatHit",
+    "loopEnd" : -1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/offbeatStepHigh",
+    "name" : "offbeat - 1",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "introSound" : "*/offbeatHit",
+    "loopEnd" : -1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/offbeatStepLow",
+    "name" : "offbeat - 2",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "introSound" : "*/offbeatHit",
+    "loopEnd" : -1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/switch2",
+    "name" : "switch - hahai - 1",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5,
+    "earliness" : 0.005,
+    "loopEnd" : -1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/switch3",
+    "name" : "switch - hahai - 2",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "loopEnd" : -1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/switch4",
+    "name" : "switch - ho",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5,
+    "earliness" : 0.015,
+    "loopEnd" : -1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/switch5",
+    "name" : "switch - nha - 1",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5,
+    "loopEnd" : -1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/switch6",
+    "name" : "switch - nha - 2",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5,
+    "earliness" : 0.016,
+    "loopEnd" : -1.0
+  }, {
+    "type" : "keepTheBeat",
+    "id" : "*_onbeat",
+    "name" : "onbeat march",
+    "deprecatedIDs" : [ ],
+    "defaultDuration" : 3.5,
+    "cues" : [ {
+      "id" : "*/onbeatStepHigh",
+      "beat" : 0.0
+    }, {
+      "id" : "*/onbeatStepLow",
+      "beat" : 1.0
+    }, {
+      "id" : "*/onbeatStepHigh",
+      "beat" : 2.0
+    }, {
+      "id" : "*/onbeatStepLow",
+      "beat" : 3.0
+    } ]
+  }, {
+    "type" : "keepTheBeat",
+    "id" : "*_offbeat",
+    "name" : "offbeat march",
+    "deprecatedIDs" : [ ],
+    "defaultDuration" : 4.5,
+    "cues" : [ {
+      "id" : "*/offbeatStepLow",
+      "beat" : 0.0
+    }, {
+      "id" : "*/offbeatStepHigh",
+      "beat" : 1.0
+    }, {
+      "id" : "*/offbeatStepLow",
+      "beat" : 2.0
+    }, {
+      "id" : "*/offbeatStepHigh",
+      "beat" : 3.0
+    }, {
+      "id" : "*/offbeatStepLow",
+      "beat" : 4.0
+    }, {
+      "id" : "*/offbeatStepHigh",
+      "beat" : 5.0
+    } ]
+  }, {
+    "type" : "multiCue",
+    "id" : "*_onToOff",
+    "name" : "switch to offbeat",
+    "deprecatedIDs" : [ ],
+    "stretchable" : true,
+    "cues" : [ {
+      "id" : "*/switch1",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/switch1",
+      "beat" : 1.0
+    }, {
+      "id" : "*/switch1",
+      "beat" : 2.0
+    }, {
+      "id" : "*/switch2",
+      "beat" : 3.0
+    }, {
+      "id" : "*/switch3",
+      "beat" : 3.5
+    }, {
+      "id" : "*/switch4",
+      "beat" : 4.5,
+      "duration" : 1.0
+    }, {
+      "id" : "*/switch4",
+      "beat" : 5.5,
+      "duration" : 1.0
+    }, {
+      "id" : "*/switch4",
+      "beat" : 6.5,
+      "duration" : 1.0
+    }, {
+      "id" : "*/switch4",
+      "beat" : 7.5
+    } ],
+    "duration" : 8.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "shouldCrop" : true,
+    "minLength" : 4.0,
+    "maxLength" : 8.0
+  }, {
+    "type" : "multiCue",
+    "id" : "*_offToOn",
+    "name" : "switch to onbeat",
+    "deprecatedIDs" : [ ],
+    "stretchable" : true,
+    "cues" : [ {
+      "id" : "*/switch5",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/switch6",
+      "beat" : 0.5
+    }, {
+      "id" : "*/switch5",
+      "beat" : 1.0
+    }, {
+      "id" : "*/switch6",
+      "beat" : 1.5
+    }, {
+      "id" : "*/switch1",
+      "beat" : 2.0
+    } ],
+    "duration" : 3.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "shouldCrop" : true,
+    "minLength" : 2.0,
+    "maxLength" : 3.0
+  } ]
 }
