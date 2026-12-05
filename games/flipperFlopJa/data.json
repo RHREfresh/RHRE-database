@@ -670,20 +670,20 @@
     "id" : "*/attention/sen",
     "name" : "attention... company! - sen-",
     "deprecatedIDs" : [ "flipperFlopJa/attention1" ],
-    "duration" : 0.25,
+    "duration" : 0.5,
     "earliness" : 0.041666668
   }, {
     "type" : "cue",
     "id" : "*/attention/tai",
     "name" : "attention... company! - -tai...",
     "deprecatedIDs" : [ "flipperFlopJa/attention2" ],
-    "duration" : 0.5
+    "duration" : 1.5
   }, {
     "type" : "cue",
     "id" : "*/attention/ha",
     "name" : "attention... company! - ha-",
     "deprecatedIDs" : [ "flipperFlopJa/attention3" ],
-    "duration" : 1.5,
+    "duration" : 0.25,
     "earliness" : 0.041666668
   }, {
     "type" : "cue",
@@ -697,7 +697,7 @@
     "id" : "*/attention/me",
     "name" : "attention... company! - -me!",
     "deprecatedIDs" : [ "flipperFlopJa/attention5" ],
-    "duration" : 0.125,
+    "duration" : 0.5,
     "earliness" : 0.072916664
   }, {
     "type" : "cue",
