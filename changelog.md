@@ -2,6 +2,8 @@
 - All sounds related to the double and triple high-fives have had their durations adjusted to make their associated patterns look cleaner
 - The "double high-five" pattern is now 0.5 beats longer to line up to when the next normal high-five should be
 - The "triple high-five" pattern is now 1 beat longer to line up to when the next normal high-five should be
+- The "count-in" and "stop" patterns have been renamed to "one, two, three!" and "three, two, one!" respectively
+- Some patterns have been reordered for better organization
 
 # v154
 
