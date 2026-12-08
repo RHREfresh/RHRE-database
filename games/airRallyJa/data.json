@@ -674,397 +674,155 @@
       ],
       "subtext": "",
       "duration": 0.5
-    },
-    {
-      "type": "pattern",
-      "id": "*_countIn2",
-      "name": "count in - 2 beats - close",
-      "deprecatedIDs": [
-        "airRallyMegamixJa_countIn2"
-      ],
-      "cues": [
-        {
-          "id": "*/countIn3",
-          "beat": 0.0
-        },
-        {
-          "id": "*/countIn4",
-          "beat": 1.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_countIn2Far",
-      "name": "count in - 2 beats - far",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/countIn3Far",
-          "beat": 0.0
-        },
-        {
-          "id": "*/countIn4Far",
-          "beat": 1.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_countIn2Farther",
-      "name": "count in - 2 beats - farther",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/countIn3Farther",
-          "beat": 0.0
-        },
-        {
-          "id": "*/countIn4Farther",
-          "beat": 1.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_countIn2Farthest",
-      "name": "count in - 2 beats - farthest",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/countIn3Farthest",
-          "beat": 0.0
-        },
-        {
-          "id": "*/countIn4Farthest",
-          "beat": 1.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_countIn4",
-      "name": "count in - 4 beats - close",
-      "deprecatedIDs": [
-        "airRallyMegamixJa_countIn4"
-      ],
-      "cues": [
-        {
-          "id": "*/countIn1",
-          "beat": 0.0
-        },
-        {
-          "id": "*/countIn2",
-          "beat": 1.0
-        },
-        {
-          "id": "*/countIn3",
-          "beat": 2.0
-        },
-        {
-          "id": "*/countIn4",
-          "beat": 3.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_countIn4Far",
-      "name": "count in - 4 beats - far",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/countIn1Far",
-          "beat": 0.0
-        },
-        {
-          "id": "*/countIn2Far",
-          "beat": 1.0
-        },
-        {
-          "id": "*/countIn3Far",
-          "beat": 2.0
-        },
-        {
-          "id": "*/countIn4Far",
-          "beat": 3.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_countIn4Farther",
-      "name": "count in - 4 beats - farther",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/countIn1Farther",
-          "beat": 0.0
-        },
-        {
-          "id": "*/countIn2Farther",
-          "beat": 1.0
-        },
-        {
-          "id": "*/countIn3Farther",
-          "beat": 2.0
-        },
-        {
-          "id": "*/countIn4Farther",
-          "beat": 3.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_countIn4Farthest",
-      "name": "count in - 4 beats - farthest",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/countIn1Farthest",
-          "beat": 0.0
-        },
-        {
-          "id": "*/countIn2Farthest",
-          "beat": 1.0
-        },
-        {
-          "id": "*/countIn3Farthest",
-          "beat": 2.0
-        },
-        {
-          "id": "*/countIn4Farthest",
-          "beat": 3.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_countIn8",
-      "name": "count in - 8 beats - close",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/countIn1",
-          "beat": 0.0
-        },
-        {
-          "id": "*/countIn2",
-          "beat": 2.0
-        },
-        {
-          "id": "*/countIn1",
-          "beat": 4.0
-        },
-        {
-          "id": "*/countIn2",
-          "beat": 5.0
-        },
-        {
-          "id": "*/countIn3",
-          "beat": 6.0
-        },
-        {
-          "id": "*/countIn4",
-          "beat": 7.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_countIn8Far",
-      "name": "count in - 8 beats - far",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/countIn1Far",
-          "beat": 0.0
-        },
-        {
-          "id": "*/countIn2Far",
-          "beat": 2.0
-        },
-        {
-          "id": "*/countIn1Far",
-          "beat": 4.0
-        },
-        {
-          "id": "*/countIn2Far",
-          "beat": 5.0
-        },
-        {
-          "id": "*/countIn3Far",
-          "beat": 6.0
-        },
-        {
-          "id": "*/countIn4Far",
-          "beat": 7.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_countIn8Farther",
-      "name": "count in - 8 beats - farther",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/countIn1Farther",
-          "beat": 0.0
-        },
-        {
-          "id": "*/countIn2Farther",
-          "beat": 2.0
-        },
-        {
-          "id": "*/countIn1Farther",
-          "beat": 4.0
-        },
-        {
-          "id": "*/countIn2Farther",
-          "beat": 5.0
-        },
-        {
-          "id": "*/countIn3Farther",
-          "beat": 6.0
-        },
-        {
-          "id": "*/countIn4Farther",
-          "beat": 7.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_countIn8Farthest",
-      "name": "count in - 8 beats - farthest",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/countIn1Farthest",
-          "beat": 0.0
-        },
-        {
-          "id": "*/countIn2Farthest",
-          "beat": 2.0
-        },
-        {
-          "id": "*/countIn1Farthest",
-          "beat": 4.0
-        },
-        {
-          "id": "*/countIn2Farthest",
-          "beat": 5.0
-        },
-        {
-          "id": "*/countIn3Farthest",
-          "beat": 6.0
-        },
-        {
-          "id": "*/countIn4Farthest",
-          "beat": 7.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_countIn3",
-      "name": "count in - ba bum bum bum - close",
-      "deprecatedIDs": [
-        "airRallyMegamixJa_countIn3"
-      ],
-      "cues": [
-        {
-          "id": "*/countIn2",
-          "beat": 0.0
-        },
-        {
-          "id": "*/countIn3",
-          "beat": 1.0
-        },
-        {
-          "id": "*/countIn4",
-          "beat": 2.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_countIn3Far",
-      "name": "count in - ba bum bum bum - far",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/countIn2Far",
-          "beat": 0.0
-        },
-        {
-          "id": "*/countIn3Far",
-          "beat": 1.0
-        },
-        {
-          "id": "*/countIn4Far",
-          "beat": 2.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_countIn3Farther",
-      "name": "count in - ba bum bum bum - farther",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/countIn2Farther",
-          "beat": 0.0
-        },
-        {
-          "id": "*/countIn3Farther",
-          "beat": 1.0
-        },
-        {
-          "id": "*/countIn4Farther",
-          "beat": 2.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_countIn3Farthest",
-      "name": "count in - ba bum bum bum - farthest",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/countIn2Farthest",
-          "beat": 0.0
-        },
-        {
-          "id": "*/countIn3Farthest",
-          "beat": 1.0
-        },
-        {
-          "id": "*/countIn4Farthest",
-          "beat": 2.0
-        }
-      ],
-      "subtext": ""
-    },
+    },{
+    "type" : "multiCue",
+    "id" : "*_countIn",
+    "name" : "count in - close",
+    "deprecatedIDs" : [ "airRallyJa_countIn2", "airRallyJa_countIn4", "airRallyJa_countIn8", "airRallyJa_countIn3" ],
+    "stretchable" : true,
+    "cues" : [ {
+      "id" : "*/countIn1",
+      "beat" : -5.0,
+      "stretchBehavior" : "move"
+    }, {
+      "id" : "*/countIn2",
+      "beat" : -3.0,
+      "stretchBehavior" : "move"
+    }, {
+      "id" : "*/countIn1",
+      "beat" : -1.0,
+      "stretchBehavior" : "move"
+    }, {
+      "id" : "*/countIn2",
+      "beat" : 0.0,
+      "stretchBehavior" : "move"
+    }, {
+      "id" : "*/countIn3",
+      "beat" : 1.0,
+      "stretchBehavior" : "move"
+    }, {
+      "id" : "*/countIn4",
+      "beat" : 2.0,
+      "stretchBehavior" : "move"
+    } ],
+    "duration" : 3.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "shouldCrop" : true,
+    "minLength" : 2.0,
+    "maxLength" : 8.0
+  }, {
+    "type" : "multiCue",
+    "id" : "*_countInFar",
+    "name" : "count in - far",
+    "deprecatedIDs" : [ "airRallyJa_countIn2Far", "airRallyJa_countIn4Far", "airRallyJa_countIn8Far", "airRallyJa_countIn3Far" ],
+    "stretchable" : true,
+    "cues" : [ {
+      "id" : "*/countIn1Far",
+      "beat" : -5.0,
+      "stretchBehavior" : "move"
+    }, {
+      "id" : "*/countIn2Far",
+      "beat" : -3.0,
+      "stretchBehavior" : "move"
+    }, {
+      "id" : "*/countIn1Far",
+      "beat" : -1.0,
+      "stretchBehavior" : "move"
+    }, {
+      "id" : "*/countIn2Far",
+      "beat" : 0.0,
+      "stretchBehavior" : "move"
+    }, {
+      "id" : "*/countIn3Far",
+      "beat" : 1.0,
+      "stretchBehavior" : "move"
+    }, {
+      "id" : "*/countIn4Far",
+      "beat" : 2.0,
+      "stretchBehavior" : "move"
+    } ],
+    "duration" : 3.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "shouldCrop" : true,
+    "minLength" : 2.0,
+    "maxLength" : 8.0
+  }, {
+    "type" : "multiCue",
+    "id" : "*_countInFarther",
+    "name" : "count in - farther",
+    "deprecatedIDs" : [ "airRallyJa_countIn2Farther", "airRallyJa_countIn4Farther", "airRallyJa_countIn8Farther", "airRallyJa_countIn3Farther" ],
+    "stretchable" : true,
+    "cues" : [ {
+      "id" : "*/countIn1Farther",
+      "beat" : -5.0,
+      "stretchBehavior" : "move"
+    }, {
+      "id" : "*/countIn2Farther",
+      "beat" : -3.0,
+      "stretchBehavior" : "move"
+    }, {
+      "id" : "*/countIn1Farther",
+      "beat" : -1.0,
+      "stretchBehavior" : "move"
+    }, {
+      "id" : "*/countIn2Farther",
+      "beat" : 0.0,
+      "stretchBehavior" : "move"
+    }, {
+      "id" : "*/countIn3Farther",
+      "beat" : 1.0,
+      "stretchBehavior" : "move"
+    }, {
+      "id" : "*/countIn4Farther",
+      "beat" : 2.0,
+      "stretchBehavior" : "move"
+    } ],
+    "duration" : 3.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "shouldCrop" : true,
+    "minLength" : 2.0,
+    "maxLength" : 8.0
+  }, {
+    "type" : "multiCue",
+    "id" : "*_countInFarthest",
+    "name" : "count in - farthest",
+    "deprecatedIDs" : [ "airRallyJa_countIn2Farthest", "airRallyJa_countIn4Farthest", "airRallyJa_countIn8Farthest", "airRallyJa_countIn3Farthest" ],
+    "stretchable" : true,
+    "cues" : [ {
+      "id" : "*/countIn1Farthest",
+      "beat" : -5.0,
+      "stretchBehavior" : "move"
+    }, {
+      "id" : "*/countIn2Farthest",
+      "beat" : -3.0,
+      "stretchBehavior" : "move"
+    }, {
+      "id" : "*/countIn1Farthest",
+      "beat" : -1.0,
+      "stretchBehavior" : "move"
+    }, {
+      "id" : "*/countIn2Farthest",
+      "beat" : 0.0,
+      "stretchBehavior" : "move"
+    }, {
+      "id" : "*/countIn3Farthest",
+      "beat" : 1.0,
+      "stretchBehavior" : "move"
+    }, {
+      "id" : "*/countIn4Farthest",
+      "beat" : 2.0,
+      "stretchBehavior" : "move"
+    } ],
+    "duration" : 3.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "shouldCrop" : true,
+    "minLength" : 2.0,
+    "maxLength" : 8.0
+    }, 
     {
       "type": "keepTheBeat",
       "id": "*_rally_Close",
