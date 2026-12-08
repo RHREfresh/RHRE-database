@@ -23,8 +23,7 @@
     }, {
       "id" : "*/greenSneezeStandalone3",
       "beat" : 3.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_greenSneezePrepare",
@@ -36,8 +35,7 @@
     }, {
       "id" : "*/greenSneezePrepare2",
       "beat" : 1.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_greenSneezeStandalone",
@@ -50,10 +48,9 @@
       "id" : "*/greenSneezeStandalone2",
       "beat" : 0.75
     }, {
-      "id" : "*/greenSneezeStandalone3",
+      "id" : "*_greenSneezeStandalone3",
       "beat" : 1.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_redSneeze",
@@ -69,10 +66,9 @@
       "id" : "*/redSneezeStandalone1",
       "beat" : 2.0
     }, {
-      "id" : "*/redSneezeStandalone2",
+      "id" : "*_redSneezeStandalone2",
       "beat" : 2.5
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_redSneezePrepare",
@@ -95,10 +91,9 @@
       "id" : "*/redSneezeStandalone1",
       "beat" : 0.0
     }, {
-      "id" : "*/redSneezeStandalone2",
+      "id" : "*_redSneezeStandalone2",
       "beat" : 0.5
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_greenSneezeFast",
@@ -117,10 +112,9 @@
       "id" : "*/greenSneezeStandalone2",
       "beat" : 2.75
     }, {
-      "id" : "*/greenSneezeStandalone3",
+      "id" : "*_greenSneezeStandalone3",
       "beat" : 3.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_greenSneezeFastPrepare",
@@ -132,8 +126,7 @@
     }, {
       "id" : "*/greenSneezeFastPrepare2",
       "beat" : 1.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_greenSneezeFastStandalone",
@@ -146,10 +139,9 @@
       "id" : "*/greenSneezeStandalone2",
       "beat" : 0.75
     }, {
-      "id" : "*/greenSneezeStandalone3",
+      "id" : "*_greenSneezeStandalone3",
       "beat" : 1.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_redSneezeFast",
@@ -165,7 +157,7 @@
       "id" : "*/redSneezeFastStandalone1",
       "beat" : 2.0
     }, {
-      "id" : "*/redSneezeFastStandalone2",
+      "id" : "*_redSneezeFastStandalone2",
       "beat" : 2.5
     } ],
     "subtext" : "[#BFBFBF](unused)[]"
@@ -191,7 +183,7 @@
       "id" : "*/redSneezeFastStandalone1",
       "beat" : 0.0
     }, {
-      "id" : "*/redSneezeFastStandalone2",
+      "id" : "*_redSneezeFastStandalone2",
       "beat" : 0.5
     } ],
     "subtext" : "[#BFBFBF](unused)[]"
@@ -213,8 +205,7 @@
     }, {
       "id" : "*/railroadCrossing",
       "beat" : 3.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_greenSneezePractice",
@@ -245,14 +236,13 @@
       "id" : "*/greenSneezeStandalone2",
       "beat" : 2.75
     }, {
-      "id" : "*/greenSneezeStandalone3",
+      "id" : "*_greenSneezeStandalone3",
       "beat" : 3.0
     }, {
       "id" : "*/guideNow",
       "beat" : 3.0,
       "track" : 1
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_greenSneezeStandalonePractice",
@@ -269,14 +259,13 @@
       "id" : "*/greenSneezeStandalone2",
       "beat" : 0.75
     }, {
-      "id" : "*/greenSneezeStandalone3",
+      "id" : "*_greenSneezeStandalone3",
       "beat" : 1.0
     }, {
       "id" : "*/guideNow",
       "beat" : 1.0,
       "track" : 1
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_redSneezePractice",
@@ -304,41 +293,36 @@
       "beat" : 2.0,
       "track" : 1
     }, {
-      "id" : "*/redSneezeStandalone2",
+      "id" : "*_redSneezeStandalone2",
       "beat" : 2.5
     }, {
       "id" : "*/guideNow",
       "beat" : 2.5,
       "track" : 1
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "cue",
     "id" : "*/guideWait1",
     "name" : "guide - wait... - 1",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/guideWait2",
     "name" : "guide - wait... - 2",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/guideNow",
     "name" : "guide - now!",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/greenSneezePrepare1",
     "name" : "green sneeze - prepare - 1",
     "deprecatedIDs" : [ "sneezyMoon/slow1a" ],
-    "subtext" : "",
     "duration" : 1.0,
     "earliness" : 0.07
   }, {
@@ -346,7 +330,6 @@
     "id" : "*/greenSneezePrepare2",
     "name" : "green sneeze - prepare - 2",
     "deprecatedIDs" : [ "sneezyMoon/slow2a" ],
-    "subtext" : "",
     "duration" : 1.0,
     "earliness" : 0.061
   }, {
@@ -354,7 +337,6 @@
     "id" : "*/greenSneezeStandalone1",
     "name" : "green sneeze - standalone - 1",
     "deprecatedIDs" : [ "sneezyMoon/slow3a" ],
-    "subtext" : "",
     "duration" : 0.75,
     "earliness" : 0.067
   }, {
@@ -362,25 +344,29 @@
     "id" : "*/greenSneezeStandalone2",
     "name" : "green sneeze - standalone - 2",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 0.25,
-    "loops" : true,
-    "loopStart" : 1.4,
-    "loopEnd" : 1.5
+    "stopAtEnd" : true
   }, {
-    "type" : "cue",
-    "id" : "*/greenSneezeStandalone3",
+    "type" : "multiCue",
+    "id" : "*_greenSneezeStandalone3",
     "name" : "green sneeze - standalone - 3",
-    "deprecatedIDs" : [ "sneezyMoon/slowchu" ],
-    "subtext" : "",
+    "deprecatedIDs" : [ "sneezyMoon/greenSneezeStandalone3", "sneezyMoon/slowchu" ],
+    "cues" : [ {
+      "id" : "*/greenSneezeStandalone3NoDash",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/dash",
+      "beat" : 1.4E-45,
+      "track" : 1
+    } ],
     "duration" : 1.0,
-    "earliness" : 0.066
+    "height" : 1.0,
+    "minLength" : 0.125
   }, {
     "type" : "cue",
     "id" : "*/greenSneezeFastPrepare1",
     "name" : "green sneeze - high tempo - prepare - 1",
     "deprecatedIDs" : [ "sneezyMoon/slow1b" ],
-    "subtext" : "",
     "duration" : 1.0,
     "earliness" : 0.044
   }, {
@@ -388,7 +374,6 @@
     "id" : "*/greenSneezeFastPrepare2",
     "name" : "green sneeze - high tempo - prepare - 2",
     "deprecatedIDs" : [ "sneezyMoon/slow2b" ],
-    "subtext" : "",
     "duration" : 1.0,
     "earliness" : 0.067
   }, {
@@ -396,7 +381,6 @@
     "id" : "*/greenSneezeFastStandalone1",
     "name" : "green sneeze - high tempo - standalone - 1",
     "deprecatedIDs" : [ "sneezyMoon/slow3b" ],
-    "subtext" : "",
     "duration" : 0.75,
     "earliness" : 0.043
   }, {
@@ -404,7 +388,6 @@
     "id" : "*/redSneezePrepare1",
     "name" : "red sneeze - prepare - 1",
     "deprecatedIDs" : [ "sneezyMoon/fast1" ],
-    "subtext" : "",
     "duration" : 1.0,
     "earliness" : 0.097
   }, {
@@ -412,7 +395,6 @@
     "id" : "*/redSneezePrepare2",
     "name" : "red sneeze - prepare - 2",
     "deprecatedIDs" : [ "sneezyMoon/fast2a" ],
-    "subtext" : "",
     "duration" : 1.0,
     "earliness" : 0.053
   }, {
@@ -420,23 +402,29 @@
     "id" : "*/redSneezeStandalone1",
     "name" : "red sneeze - standalone - 1",
     "deprecatedIDs" : [ "sneezyMoon/fast3a" ],
-    "subtext" : "",
     "duration" : 0.5,
     "earliness" : 0.058
   }, {
-    "type" : "cue",
-    "id" : "*/redSneezeStandalone2",
+    "type" : "multiCue",
+    "id" : "*_redSneezeStandalone2",
     "name" : "red sneeze - standalone - 2",
-    "deprecatedIDs" : [ "sneezyMoon/fastchua" ],
-    "subtext" : "",
+    "deprecatedIDs" : [ "sneezyMoon/redSneezeStandalone2", "sneezyMoon/fastchua" ],
+    "cues" : [ {
+      "id" : "*/redSneezeStandalone2NoDash",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/dash",
+      "beat" : 1.4E-45,
+      "track" : 1
+    } ],
     "duration" : 0.5,
-    "earliness" : 0.031
+    "height" : 1.0,
+    "minLength" : 0.125
   }, {
     "type" : "cue",
     "id" : "*/redSneezeFastPrepare1",
     "name" : "red sneeze - high tempo - prepare - 1",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 1.0,
     "earliness" : 0.097
   }, {
@@ -444,7 +432,6 @@
     "id" : "*/redSneezeFastPrepare2",
     "name" : "red sneeze - high tempo - prepare - 2",
     "deprecatedIDs" : [ "sneezyMoon/fast2b" ],
-    "subtext" : "",
     "duration" : 1.0,
     "earliness" : 0.053
   }, {
@@ -452,23 +439,60 @@
     "id" : "*/redSneezeFastStandalone1",
     "name" : "red sneeze - high tempo - standalone - 1",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 0.5,
     "earliness" : 0.058
   }, {
-    "type" : "cue",
-    "id" : "*/redSneezeFastStandalone2",
+    "type" : "multiCue",
+    "id" : "*_redSneezeFastStandalone2",
     "name" : "red sneeze - high tempo - standalone - 2",
-    "deprecatedIDs" : [ "sneezyMoon/fastchub" ],
-    "subtext" : "",
+    "deprecatedIDs" : [ "sneezyMoon/redSneezeFastStandalone2", "sneezyMoon/fastchub" ],
+    "cues" : [ {
+      "id" : "*/redSneezeFastStandalone2NoDash",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/dash",
+      "beat" : 1.4E-45,
+      "track" : 1
+    } ],
     "duration" : 0.5,
-    "earliness" : 0.031
+    "height" : 1.0,
+    "minLength" : 0.125
   }, {
     "type" : "cue",
     "id" : "*/railroadCrossing",
     "name" : "railroad crossing",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/greenSneezeStandalone3NoDash",
+    "name" : "green sneeze - standalone - 3 - no dash",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "earliness" : 0.066
+  }, {
+    "type" : "cue",
+    "id" : "*/redSneezeStandalone2NoDash",
+    "name" : "red sneeze - standalone - 2 - no dash",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5,
+    "earliness" : 0.031
+  }, {
+    "type" : "cue",
+    "id" : "*/redSneezeFastStandalone2NoDash",
+    "name" : "red sneeze - high tempo - standalone - 2",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5,
+    "earliness" : 0.031
+  }, {
+    "type" : "cue",
+    "id" : "*/dash",
+    "name" : "dash",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ ],
     "duration" : 1.0
   } ]
 }
