@@ -1,3 +1,12 @@
+### High-Five Fever
+- All sounds related to the double and triple high-fives have had their durations adjusted to make their associated patterns look cleaner
+- The "double high-five" pattern is now 0.5 beats longer to line up to when the next normal high-five should be
+- The "triple high-five" pattern is now 1 beat longer to line up to when the next normal high-five should be
+- The "count-in" and "stop" patterns have been renamed to "one, two, three!" and "three, two, one!" respectively
+- Some patterns have been reordered for better organization
+
+# v154
+
 ### Blue Birds (DS) (English)
 - Earliness has been applied to the following sounds:
   - peck your beak - your
@@ -7,6 +16,23 @@
 
 ### Glee Club (3DS) (All Versions)
 - Fixed improperly set loop points on the "sing" sound
+
+### Crab Snacks
+- Some patterns have been reordered for better organization
+- Added "(no hole)" variants of the following patterns:
+  - macaron
+  - mangosteen
+  - fava bean
+  - fava bean (Remix 16)
+  - mangosteen (practice)
+
+### Hop, Stop N Roll
+- Added variants of the "rolling!" patterns with hopping sounds included
+  - This is for parity with Frog Hop (3DS)
+  - The already existing patterns have been renamed to have "(no hops)" included - the new patterns having the names that these patterns used to have
+
+### Soccer Dreams
+- Adjusted earliness on "basic kick - throw - 2"
 
 # v153
 
