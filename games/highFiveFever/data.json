@@ -221,7 +221,8 @@
       "duration" : 0.667
     }, {
       "id" : "*/doublehighfive2",
-      "beat" : 2.0
+      "beat" : 2.0,
+      "duration" : 1.333
     } ]
   }, {
     "type" : "pattern",
