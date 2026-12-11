@@ -31,6 +31,7 @@
     }, {
       "id" : "*/tweezers",
       "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
       "track" : 1
     } ],
     "duration" : 0.25,
@@ -57,9 +58,11 @@
     }, {
       "id" : "*/tweezers",
       "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
       "track" : 1
     }, {
       "id" : "*/curlyPluck",
+      "hideWhenInternal" : true,
       "beat" : 0.5
     } ],
     "duration" : 0.5,
