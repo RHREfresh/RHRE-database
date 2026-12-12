@@ -3,155 +3,174 @@
   "name" : "A for Effort",
   "series" : "groove",
   "gameOrder" : 522,
+  "cuesAtBottom" : false,
   "objects" : [ {
     "type" : "pattern",
     "id" : "*_tea",
     "name" : "tea",
     "deprecatedIDs" : [ ],
     "cues" : [ {
-      "id" : "*/letterspawn",
-      "beat" : 1.4E-45
+      "id" : "*/letterType",
+      "beat" : 1.4E-45,
+      "duration" : 0.5
     }, {
-      "id" : "*/letterspawn",
-      "beat" : 0.5
+      "id" : "*/letterType",
+      "beat" : 0.5,
+      "duration" : 0.5
     }, {
-      "id" : "*/aspawn",
-      "beat" : 1.0
+      "id" : "*_aType",
+      "beat" : 1.0,
+      "duration" : 1.0
     }, {
-      "id" : "*/move",
-      "beat" : 2.0
+      "id" : "*/letterMove",
+      "beat" : 2.0,
+      "duration" : 0.75
     }, {
-      "id" : "*/move",
-      "beat" : 2.75
+      "id" : "*/letterMove",
+      "beat" : 2.75,
+      "duration" : 0.75
     }, {
-      "id" : "*/hit",
+      "id" : "*_aHit",
       "beat" : 3.5
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_soda",
     "name" : "soda",
     "deprecatedIDs" : [ ],
     "cues" : [ {
-      "id" : "*/letterspawn",
-      "beat" : 1.4E-45
+      "id" : "*/letterType",
+      "beat" : 1.4E-45,
+      "duration" : 0.333
     }, {
-      "id" : "*/letterspawn",
-      "beat" : 0.333
+      "id" : "*/letterType",
+      "beat" : 0.333,
+      "duration" : 0.333
     }, {
-      "id" : "*/letterspawn",
-      "beat" : 0.667
+      "id" : "*/letterType",
+      "beat" : 0.667,
+      "duration" : 0.333
     }, {
-      "id" : "*/aspawn",
-      "beat" : 1.0
+      "id" : "*_aType",
+      "beat" : 1.0,
+      "duration" : 1.0
     }, {
-      "id" : "*/move",
-      "beat" : 2.0
+      "id" : "*/letterMove",
+      "beat" : 2.0,
+      "duration" : 0.333
     }, {
-      "id" : "*/move",
-      "beat" : 2.333
+      "id" : "*/letterMove",
+      "beat" : 2.333,
+      "duration" : 0.333
     }, {
-      "id" : "*/move",
-      "beat" : 2.667
+      "id" : "*/letterMove",
+      "beat" : 2.667,
+      "duration" : 0.333
     }, {
-      "id" : "*/hit",
+      "id" : "*_aHit",
       "beat" : 3.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_cocoa",
     "name" : "cocoa",
     "deprecatedIDs" : [ ],
     "cues" : [ {
-      "id" : "*/letterspawn",
+      "id" : "*/letterType",
       "beat" : 1.4E-45
     }, {
-      "id" : "*/letterspawn",
+      "id" : "*/letterType",
       "beat" : 0.25
     }, {
-      "id" : "*/letterspawn",
+      "id" : "*/letterType",
       "beat" : 0.5
     }, {
-      "id" : "*/letterspawn",
+      "id" : "*/letterType",
       "beat" : 0.75
     }, {
-      "id" : "*/aspawn",
-      "beat" : 1.0
+      "id" : "*_aType",
+      "beat" : 1.0,
+      "duration" : 0.5
     }, {
-      "id" : "*/move",
+      "id" : "*/letterMove",
       "beat" : 1.5
     }, {
-      "id" : "*/move",
+      "id" : "*/letterMove",
       "beat" : 2.0
     }, {
-      "id" : "*/move",
+      "id" : "*/letterMove",
       "beat" : 2.5
     }, {
-      "id" : "*/move",
+      "id" : "*/letterMove",
       "beat" : 3.0
     }, {
-      "id" : "*/hitlong",
+      "id" : "*_aHitLong",
       "beat" : 3.5
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_aaa",
     "name" : "aaa",
     "deprecatedIDs" : [ ],
     "cues" : [ {
-      "id" : "*/aspawn",
-      "beat" : 0.0
+      "id" : "*_aType",
+      "beat" : 0.0,
+      "duration" : 0.5
     }, {
-      "id" : "*/aspawn",
-      "beat" : 0.5
+      "id" : "*_aType",
+      "beat" : 0.5,
+      "duration" : 0.5
     }, {
-      "id" : "*/aspawn",
-      "beat" : 1.0
+      "id" : "*_aType",
+      "beat" : 1.0,
+      "duration" : 1.0
     }, {
-      "id" : "*/hit",
-      "beat" : 2.0
+      "id" : "*_aHit",
+      "beat" : 2.0,
+      "duration" : 0.75
     }, {
-      "id" : "*/hit",
-      "beat" : 2.75
+      "id" : "*_aHit",
+      "beat" : 2.75,
+      "duration" : 0.75
     }, {
-      "id" : "*/hit",
+      "id" : "*_aHit",
       "beat" : 3.5
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_aaaa",
     "name" : "aaaa",
     "deprecatedIDs" : [ ],
     "cues" : [ {
-      "id" : "*/aspawn",
-      "beat" : 1.4E-45
+      "id" : "*_aType",
+      "beat" : 1.4E-45,
+      "duration" : 0.333
     }, {
-      "id" : "*/aspawn",
-      "beat" : 0.333
+      "id" : "*_aType",
+      "beat" : 0.333,
+      "duration" : 0.333
     }, {
-      "id" : "*/aspawn",
-      "beat" : 0.667
+      "id" : "*_aType",
+      "beat" : 0.667,
+      "duration" : 0.333
     }, {
-      "id" : "*/aspawn",
-      "beat" : 1.0
+      "id" : "*_aType",
+      "beat" : 1.0,
+      "duration" : 1.0
     }, {
-      "id" : "*/hit",
+      "id" : "*_aHit",
       "beat" : 2.0,
       "duration" : 0.333
     }, {
-      "id" : "*/hit",
+      "id" : "*_aHit",
       "beat" : 2.333,
       "duration" : 0.333
     }, {
-      "id" : "*/hit",
+      "id" : "*_aHit",
       "beat" : 2.667,
       "duration" : 0.333
     }, {
-      "id" : "*/hit",
+      "id" : "*_aHit",
       "beat" : 3.0
     } ],
     "subtext" : "[#BFBFBF](possible in-game)[]"
@@ -161,76 +180,146 @@
     "name" : "aaaaa",
     "deprecatedIDs" : [ ],
     "cues" : [ {
-      "id" : "*/aspawn",
+      "id" : "*_aType",
       "beat" : 0.0
     }, {
-      "id" : "*/aspawn",
+      "id" : "*_aType",
       "beat" : 0.25
     }, {
-      "id" : "*/aspawn",
+      "id" : "*_aType",
       "beat" : 0.5
     }, {
-      "id" : "*/aspawn",
+      "id" : "*_aType",
       "beat" : 0.75
     }, {
-      "id" : "*/aspawn",
-      "beat" : 1.0
+      "id" : "*_aType",
+      "beat" : 1.0,
+      "duration" : 0.5
     }, {
-      "id" : "*/hit",
+      "id" : "*_aHit",
       "beat" : 1.5
     }, {
-      "id" : "*/hit",
+      "id" : "*_aHit",
       "beat" : 2.0
     }, {
-      "id" : "*/hit",
+      "id" : "*_aHit",
       "beat" : 2.5
     }, {
-      "id" : "*/hit",
+      "id" : "*_aHit",
       "beat" : 3.0
     }, {
-      "id" : "*/hitlong",
+      "id" : "*_aHitLong",
       "beat" : 3.5
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "cue",
-    "id" : "*/letterspawn",
-    "name" : "letter - spawn",
-    "deprecatedIDs" : [ ],
-    "subtext" : "",
+    "id" : "*/letterType",
+    "name" : "letter - type",
+    "deprecatedIDs" : [ "aForEffort/letterspawn" ],
     "duration" : 0.25,
     "earliness" : 0.021
   }, {
-    "type" : "cue",
-    "id" : "*/move",
-    "name" : "letter - move",
-    "deprecatedIDs" : [ ],
-    "subtext" : "",
+    "type" : "multiCue",
+    "id" : "*_aType",
+    "name" : "a - type",
+    "deprecatedIDs" : [ "aForEffort/aspawn" ],
+    "cues" : [ {
+      "id" : "*/aType",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/aTypeVoice",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : 1
+    } ],
     "duration" : 0.25,
-    "earliness" : 0.017
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
   }, {
     "type" : "cue",
-    "id" : "*/aspawn",
-    "name" : "a - spawn",
-    "deprecatedIDs" : [ "aForEffort/a" ],
-    "subtext" : "",
+    "id" : "*/letterMove",
+    "name" : "letter - move",
+    "deprecatedIDs" : [ "aForEffort/move" ],
+    "duration" : 0.5,
+    "earliness" : 0.017
+  }, {
+    "type" : "multiCue",
+    "id" : "*_aHit",
+    "name" : "a - hit",
+    "deprecatedIDs" : [ "aForEffort/hit" ],
+    "cues" : [ {
+      "id" : "*/aHitVoice",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/aHit",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : 1
+    }, {
+      "id" : "*/letterMove",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : 2
+    } ],
+    "duration" : 0.5,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "multiCue",
+    "id" : "*_aHitLong",
+    "name" : "a - hit - long",
+    "deprecatedIDs" : [ "aForEffort/hitlong", "aForEffort/ahit2" ],
+    "cues" : [ {
+      "id" : "*/aHitVoiceLong",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/aHit",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : 1
+    }, {
+      "id" : "*/letterMove",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : 2
+    } ],
+    "duration" : 0.5,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "cue",
+    "id" : "*/aType",
+    "name" : "a - type",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.25
+  }, {
+    "type" : "cue",
+    "id" : "*/aTypeVoice",
+    "name" : "a - type - voice",
+    "deprecatedIDs" : [ ],
     "duration" : 0.25,
     "earliness" : 0.014
   }, {
     "type" : "cue",
-    "id" : "*/hit",
+    "id" : "*/aHit",
     "name" : "a - hit",
-    "deprecatedIDs" : [ "aForEffort/ahit" ],
-    "subtext" : "",
+    "deprecatedIDs" : [ ],
     "duration" : 0.5,
     "earliness" : 0.017
   }, {
     "type" : "cue",
-    "id" : "*/hitlong",
-    "name" : "a - hit - long",
-    "deprecatedIDs" : [ "aForEffort/ahit2" ],
-    "subtext" : "",
-    "duration" : 0.5,
-    "earliness" : 0.017
+    "id" : "*/aHitVoice",
+    "name" : "a - hit - voice",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5
+  }, {
+    "type" : "cue",
+    "id" : "*/aHitVoiceLong",
+    "name" : "a - hit - voice - long",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5
   } ]
 }
