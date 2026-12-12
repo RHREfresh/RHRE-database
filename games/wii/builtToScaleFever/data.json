@@ -1,258 +1,185 @@
 {
-  "id": "builtToScaleFever",
-  "name": "Built to Scale (Wii/3DS)",
-  "series": "fever",
+  "id" : "builtToScaleFever",
+  "name" : "Built to Scale (Wii/3DS)",
+  "series" : "fever",
   "gameOrder" : 309,
-  "objects": [
-    {
-      "type": "cue",
-      "id": "*/right",
-      "name": "rightmost",
-      "deprecatedIDs": [
-        "builtToScaleFever/1"
-      ],
-      "subtext": "",
-      "duration": 1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/middleRight",
-      "name": "middle-right (player)",
-      "deprecatedIDs": [
-        "builtToScaleFever/2"
-      ],
-      "subtext": "",
-      "duration": 1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/middleLeft",
-      "name": "middle-left",
-      "deprecatedIDs": [
-        "builtToScaleFever/3"
-      ],
-      "subtext": "",
-      "duration": 1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/left",
-      "name": "leftmost",
-      "deprecatedIDs": [
-        "builtToScaleFever/4"
-      ],
-      "subtext": "",
-      "duration": 1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/prepare",
-      "name": "prepare",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 2.0,
-      "baseBpm": 98.0
-    },
-    {
-      "type": "cue",
-      "id": "*/playerRetract",
-      "name": "middle-right retracts",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0
-    },
-    {
-      "type": "cue",
-      "id": "*/shoot",
-      "name": "shoot",
-      "deprecatedIDs": [],
-      "subtext": "",
-      "duration": 1.0
-    },
-    {
-      "type": "pattern",
-      "id": "*_8bounces",
-      "name": "8 bounces",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*_bouncingRight",
-          "beat": 1.4E-45,
-          "duration": 7.0
-        },
-        {
-          "id": "*_prepareShoot",
-          "beat": 5.0,
-          "track": 1
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_5bounces",
-      "name": "5 bounces",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*_bouncingLeft",
-          "beat": 0.0,
-          "duration": 4.0
-        },
-        {
-          "id": "*_prepareShoot",
-          "beat": 2.0,
-          "track": 1
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_3bounces",
-      "name": "3 bounces",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*_bouncingLeft",
-          "beat": 0.0,
-          "duration": 2.0
-        },
-        {
-          "id": "*_prepareShoot",
-          "beat": 0.0,
-          "track": 1
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_6bounces",
-      "name": "6 bounces ",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*_bouncingRight",
-          "beat": 0.0,
-          "duration": 5.0
-        },
-        {
-          "id": "*_prepareShoot",
-          "beat": 3.0,
-          "track": 1
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_15bounces",
-      "name": "15 bounces",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*_bouncingLeft",
-          "beat": 0.0,
-          "duration": 14.0
-        },
-        {
-          "id": "*_prepareShoot",
-          "beat": 12.0,
-          "track": 1
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "keepTheBeat",
-      "id": "*_bouncingLeft",
-      "name": "endless bouncing (starting on left)",
-      "deprecatedIDs": [],
-      "defaultDuration": 4.0,
-      "cues": [
-        {
-          "id": "*/left",
-          "beat": 0.0
-        },
-        {
-          "id": "*/middleLeft",
-          "beat": 1.0
-        },
-        {
-          "id": "*/middleRight",
-          "beat": 2.0
-        },
-        {
-          "id": "*/right",
-          "beat": 3.0
-        },
-        {
-          "id": "*/middleRight",
-          "beat": 4.0
-        },
-        {
-          "id": "*/middleLeft",
-          "beat": 5.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "keepTheBeat",
-      "id": "*_bouncingRight",
-      "name": "endless bouncing (starting on right)",
-      "deprecatedIDs": [],
-      "defaultDuration": 4.0,
-      "cues": [
-        {
-          "id": "*/right",
-          "beat": 0.0
-        },
-        {
-          "id": "*/middleRight",
-          "beat": 1.0
-        },
-        {
-          "id": "*/middleLeft",
-          "beat": 2.0
-        },
-        {
-          "id": "*/left",
-          "beat": 3.0
-        },
-        {
-          "id": "*/middleLeft",
-          "beat": 4.0
-        },
-        {
-          "id": "*/middleRight",
-          "beat": 5.0
-        }
-      ],
-      "subtext": ""
-    },
-    {
-      "type": "pattern",
-      "id": "*_prepareShoot",
-      "name": "prepare and shoot",
-      "deprecatedIDs": [],
-      "cues": [
-        {
-          "id": "*/prepare",
-          "beat": 0.0,
-          "track": 1
-        },
-        {
-          "id": "*/playerRetract",
-          "beat": 1.0
-        },
-        {
-          "id": "*/shoot",
-          "beat": 2.0
-        }
-      ],
-      "subtext": ""
-    }
-  ]
+  "objects" : [ {
+    "type" : "cue",
+    "id" : "*/right",
+    "name" : "rightmost",
+    "deprecatedIDs" : [ "builtToScaleFever/1" ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/middleRight",
+    "name" : "middle-right (player)",
+    "deprecatedIDs" : [ "builtToScaleFever/2" ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/middleLeft",
+    "name" : "middle-left",
+    "deprecatedIDs" : [ "builtToScaleFever/3" ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/left",
+    "name" : "leftmost",
+    "deprecatedIDs" : [ "builtToScaleFever/4" ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/prepare",
+    "name" : "prepare",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "baseBpm" : 98.0
+  }, {
+    "type" : "cue",
+    "id" : "*/playerRetract",
+    "name" : "middle-right retracts",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/shoot",
+    "name" : "shoot",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0
+  }, {
+    "type" : "pattern",
+    "id" : "*_8bounces",
+    "name" : "8 bounces",
+    "deprecatedIDs" : [ ],
+    "cues" : [ {
+      "id" : "*_bouncingRight",
+      "beat" : 1.4E-45,
+      "duration" : 7.0
+    }, {
+      "id" : "*_prepareShoot",
+      "beat" : 5.0,
+      "track" : 1
+    } ]
+  }, {
+    "type" : "pattern",
+    "id" : "*_5bounces",
+    "name" : "5 bounces",
+    "deprecatedIDs" : [ ],
+    "cues" : [ {
+      "id" : "*_bouncingLeft",
+      "beat" : 0.0,
+      "duration" : 4.0
+    }, {
+      "id" : "*_prepareShoot",
+      "beat" : 2.0,
+      "track" : 1
+    } ]
+  }, {
+    "type" : "pattern",
+    "id" : "*_3bounces",
+    "name" : "3 bounces",
+    "deprecatedIDs" : [ ],
+    "cues" : [ {
+      "id" : "*_bouncingLeft",
+      "beat" : 0.0,
+      "duration" : 2.0
+    }, {
+      "id" : "*_prepareShoot",
+      "beat" : 0.0,
+      "track" : 1
+    } ]
+  }, {
+    "type" : "pattern",
+    "id" : "*_6bounces",
+    "name" : "6 bounces ",
+    "deprecatedIDs" : [ ],
+    "cues" : [ {
+      "id" : "*_bouncingRight",
+      "beat" : 0.0,
+      "duration" : 5.0
+    }, {
+      "id" : "*_prepareShoot",
+      "beat" : 3.0,
+      "track" : 1
+    } ]
+  }, {
+    "type" : "pattern",
+    "id" : "*_15bounces",
+    "name" : "15 bounces",
+    "deprecatedIDs" : [ ],
+    "cues" : [ {
+      "id" : "*_bouncingLeft",
+      "beat" : 0.0,
+      "duration" : 14.0
+    }, {
+      "id" : "*_prepareShoot",
+      "beat" : 12.0,
+      "track" : 1
+    } ]
+  }, {
+    "type" : "keepTheBeat",
+    "id" : "*_bouncingLeft",
+    "name" : "endless bouncing (starting on left)",
+    "deprecatedIDs" : [ ],
+    "defaultDuration" : 4.0,
+    "cues" : [ {
+      "id" : "*/left",
+      "beat" : 0.0
+    }, {
+      "id" : "*/middleLeft",
+      "beat" : 1.0
+    }, {
+      "id" : "*/middleRight",
+      "beat" : 2.0
+    }, {
+      "id" : "*/right",
+      "beat" : 3.0
+    }, {
+      "id" : "*/middleRight",
+      "beat" : 4.0
+    }, {
+      "id" : "*/middleLeft",
+      "beat" : 5.0
+    } ]
+  }, {
+    "type" : "keepTheBeat",
+    "id" : "*_bouncingRight",
+    "name" : "endless bouncing (starting on right)",
+    "deprecatedIDs" : [ ],
+    "defaultDuration" : 4.0,
+    "cues" : [ {
+      "id" : "*/right",
+      "beat" : 0.0
+    }, {
+      "id" : "*/middleRight",
+      "beat" : 1.0
+    }, {
+      "id" : "*/middleLeft",
+      "beat" : 2.0
+    }, {
+      "id" : "*/left",
+      "beat" : 3.0
+    }, {
+      "id" : "*/middleLeft",
+      "beat" : 4.0
+    }, {
+      "id" : "*/middleRight",
+      "beat" : 5.0
+    } ]
+  }, {
+    "type" : "pattern",
+    "id" : "*_prepareShoot",
+    "name" : "prepare and shoot",
+    "deprecatedIDs" : [ ],
+    "cues" : [ {
+      "id" : "*/prepare",
+      "beat" : 0.0
+    }, {
+      "id" : "*/playerRetract",
+      "beat" : 1.0
+    }, {
+      "id" : "*/shoot",
+      "beat" : 2.0
+    } ]
+  } ]
 }
