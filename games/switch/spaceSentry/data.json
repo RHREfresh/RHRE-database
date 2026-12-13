@@ -3,113 +3,8 @@
   "name" : "Space Sentry",
   "series" : "groove",
   "gameOrder" : 526,
+  "cuesAtBottom" : false,
   "objects" : [ {
-    "type" : "cue",
-    "id" : "*/normal1",
-    "name" : "normal meteorite - 1",
-    "deprecatedIDs" : [ ],
-    "subtext" : "",
-    "duration" : 1.0
-  }, {
-    "type" : "cue",
-    "id" : "*/normal2",
-    "name" : "normal meteorite - 2",
-    "deprecatedIDs" : [ ],
-    "subtext" : "",
-    "duration" : 1.0,
-    "earliness" : 0.01
-  }, {
-    "type" : "cue",
-    "id" : "*/normal3",
-    "name" : "normal meteorite - 3",
-    "deprecatedIDs" : [ ],
-    "subtext" : "",
-    "duration" : 1.0
-  }, {
-    "type" : "cue",
-    "id" : "*/normal4",
-    "name" : "normal meteorite - 4",
-    "deprecatedIDs" : [ ],
-    "subtext" : "",
-    "duration" : 1.0
-  }, {
-    "type" : "cue",
-    "id" : "*/near1",
-    "name" : "near meteorite - 1",
-    "deprecatedIDs" : [ ],
-    "subtext" : "",
-    "duration" : 0.5
-  }, {
-    "type" : "cue",
-    "id" : "*/near2",
-    "name" : "near meteorite - 2",
-    "deprecatedIDs" : [ ],
-    "subtext" : "",
-    "duration" : 0.5
-  }, {
-    "type" : "cue",
-    "id" : "*/near3",
-    "name" : "near meteorite - 3",
-    "deprecatedIDs" : [ ],
-    "subtext" : "",
-    "duration" : 1.0
-  }, {
-    "type" : "cue",
-    "id" : "*/near4",
-    "name" : "near meteorite - 4",
-    "deprecatedIDs" : [ ],
-    "subtext" : "",
-    "duration" : 0.5
-  }, {
-    "type" : "cue",
-    "id" : "*/near5",
-    "name" : "near meteorite - 5",
-    "deprecatedIDs" : [ ],
-    "subtext" : "",
-    "duration" : 1.0
-  }, {
-    "type" : "cue",
-    "id" : "*/far1",
-    "name" : "far meteorite - 1",
-    "deprecatedIDs" : [ ],
-    "subtext" : "",
-    "duration" : 0.5
-  }, {
-    "type" : "cue",
-    "id" : "*/far2",
-    "name" : "far meteorite - 2",
-    "deprecatedIDs" : [ ],
-    "subtext" : "",
-    "duration" : 0.25
-  }, {
-    "type" : "cue",
-    "id" : "*/far3",
-    "name" : "far meteorite - 3",
-    "deprecatedIDs" : [ ],
-    "subtext" : "",
-    "duration" : 0.25
-  }, {
-    "type" : "cue",
-    "id" : "*/far4",
-    "name" : "far meteorite - 4",
-    "deprecatedIDs" : [ ],
-    "subtext" : "",
-    "duration" : 0.5
-  }, {
-    "type" : "cue",
-    "id" : "*/far5",
-    "name" : "far meteorite - 5",
-    "deprecatedIDs" : [ ],
-    "subtext" : "",
-    "duration" : 1.5
-  }, {
-    "type" : "cue",
-    "id" : "*/far6",
-    "name" : "far meteorite - 6",
-    "deprecatedIDs" : [ ],
-    "subtext" : "",
-    "duration" : 1.0
-  }, {
     "type" : "pattern",
     "id" : "*_normal",
     "name" : "normal meteorite",
@@ -121,15 +16,12 @@
       "id" : "*/normal2",
       "beat" : 1.0
     }, {
-      "id" : "*/normal3",
-      "beat" : 2.0,
-      "volume" : 100
+      "id" : "*_normalThrow",
+      "beat" : 2.0
     }, {
-      "id" : "*/normal4",
-      "beat" : 3.0,
-      "volume" : 100
-    } ],
-    "subtext" : ""
+      "id" : "*_normalHit",
+      "beat" : 3.0
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_near",
@@ -145,15 +37,12 @@
       "id" : "*/near3",
       "beat" : 1.0
     }, {
-      "id" : "*/near4",
-      "beat" : 2.5,
-      "volume" : 100
+      "id" : "*_nearThrow",
+      "beat" : 2.5
     }, {
-      "id" : "*/near5",
-      "beat" : 3.0,
-      "volume" : 100
-    } ],
-    "subtext" : ""
+      "id" : "*_nearHit",
+      "beat" : 3.0
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_far",
@@ -172,14 +61,240 @@
       "id" : "*/far4",
       "beat" : 1.0
     }, {
-      "id" : "*/far5",
-      "beat" : 1.5,
-      "volume" : 100
+      "id" : "*_farThrow",
+      "beat" : 1.5
     }, {
-      "id" : "*/far6",
-      "beat" : 3.0,
-      "volume" : 100
+      "id" : "*_farHit",
+      "beat" : 3.0
+    } ]
+  }, {
+    "type" : "cue",
+    "id" : "*/normal1",
+    "name" : "normal meteorite - 1",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "earliness" : 0.005,
+    "randomPitchLowCents" : -83,
+    "randomPitchHighCents" : -4
+  }, {
+    "type" : "cue",
+    "id" : "*/normal2",
+    "name" : "normal meteorite - 2",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "earliness" : 0.022
+  }, {
+    "type" : "multiCue",
+    "id" : "*_normalThrow",
+    "name" : "normal meteorite - throw boomerang",
+    "deprecatedIDs" : [ "spaceSentry/normal3" ],
+    "cues" : [ {
+      "id" : "*/normalThrowVoice",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/throw",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : -1
     } ],
-    "subtext" : ""
+    "duration" : 1.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "multiCue",
+    "id" : "*_normalHit",
+    "name" : "normal meteorite - explode",
+    "deprecatedIDs" : [ "spaceSentry/normal4" ],
+    "cues" : [ {
+      "id" : "*/normalHitVoice",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/meteorExplode",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : -1
+    } ],
+    "duration" : 1.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "cue",
+    "id" : "*/near1",
+    "name" : "near meteorite - 1",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5,
+    "earliness" : 0.012,
+    "randomPitchHighCents" : 79
+  }, {
+    "type" : "cue",
+    "id" : "*/near2",
+    "name" : "near meteorite - 2",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5,
+    "earliness" : 0.012,
+    "randomPitchHighCents" : 79
+  }, {
+    "type" : "cue",
+    "id" : "*/near3",
+    "name" : "near meteorite - 3",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "earliness" : 0.028,
+    "randomPitchHighCents" : 79
+  }, {
+    "type" : "multiCue",
+    "id" : "*_nearThrow",
+    "name" : "near meteorite - throw boomerang",
+    "deprecatedIDs" : [ "spaceSentry/near4" ],
+    "cues" : [ {
+      "id" : "*/nearThrowVoice",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/throw",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : -1
+    } ],
+    "duration" : 0.5,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "multiCue",
+    "id" : "*_nearHit",
+    "name" : "near meteorite - explode",
+    "deprecatedIDs" : [ "spaceSentry/near5" ],
+    "cues" : [ {
+      "id" : "*/nearHitVoice",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/meteorExplode",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : -1
+    } ],
+    "duration" : 1.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "cue",
+    "id" : "*/far1",
+    "name" : "far meteorite - 1",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5,
+    "earliness" : 0.022,
+    "randomPitchHighCents" : 79
+  }, {
+    "type" : "cue",
+    "id" : "*/far2",
+    "name" : "far meteorite - 2",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.25,
+    "earliness" : 0.022
+  }, {
+    "type" : "cue",
+    "id" : "*/far3",
+    "name" : "far meteorite - 3",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.25,
+    "earliness" : 0.022
+  }, {
+    "type" : "cue",
+    "id" : "*/far4",
+    "name" : "far meteorite - 4",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5,
+    "earliness" : 0.022,
+    "randomPitchHighCents" : 79
+  }, {
+    "type" : "multiCue",
+    "id" : "*_farThrow",
+    "name" : "far meteorite - throw boomerang",
+    "deprecatedIDs" : [ "spaceSentry/far5" ],
+    "cues" : [ {
+      "id" : "*/farThrowVoice",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/throw",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : -1
+    } ],
+    "duration" : 1.5,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "multiCue",
+    "id" : "*_farHit",
+    "name" : "far meteorite - explode",
+    "deprecatedIDs" : [ "spaceSentry/far6" ],
+    "cues" : [ {
+      "id" : "*/farHitVoice",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/meteorExplode",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : -1
+    } ],
+    "duration" : 1.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "cue",
+    "id" : "*/normalThrowVoice",
+    "name" : "normal meteorite - throw boomerang - voice",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/normalHitVoice",
+    "name" : "normal meteorite - explode - voice",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "randomPitchHighCents" : 79
+  }, {
+    "type" : "cue",
+    "id" : "*/nearThrowVoice",
+    "name" : "near meteorite - throw boomerang - voice",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5
+  }, {
+    "type" : "cue",
+    "id" : "*/nearHitVoice",
+    "name" : "near meteorite - explode - voice",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "randomPitchHighCents" : 79
+  }, {
+    "type" : "cue",
+    "id" : "*/farThrowVoice",
+    "name" : "far meteorite - throw boomerang - voice",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.5
+  }, {
+    "type" : "cue",
+    "id" : "*/farHitVoice",
+    "name" : "far meteorite - explode - voice",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "randomPitchHighCents" : 79
+  }, {
+    "type" : "cue",
+    "id" : "*/throw",
+    "name" : "throw boomerang",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5
+  }, {
+    "type" : "cue",
+    "id" : "*/meteorExplode",
+    "name" : "meteorite - explode",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0
   } ]
 }
