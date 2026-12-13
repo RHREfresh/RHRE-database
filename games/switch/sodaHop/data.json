@@ -8,119 +8,107 @@
     "id" : "*/moai",
     "name" : "moai - blast off",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 1.0
   }, {
     "type" : "cue",
     "id" : "*/countJump1",
     "name" : "jump,  jump! - 1",
     "deprecatedIDs" : [ "sodaHop/jumpv1" ],
-    "subtext" : "",
     "duration" : 1.0,
-    "earliness" : 0.042
+    "earliness" : 0.036
   }, {
     "type" : "cue",
     "id" : "*/countJump2",
     "name" : "jump,  jump! - 2",
     "deprecatedIDs" : [ "sodaHop/jumpv2" ],
-    "subtext" : "",
     "duration" : 1.0,
-    "earliness" : 0.041
+    "earliness" : 0.033
   }, {
     "type" : "cue",
     "id" : "*/countStop1",
     "name" : "stop - three",
     "deprecatedIDs" : [ "sodaHop/stopv1" ],
-    "subtext" : "",
     "duration" : 1.0,
-    "earliness" : 0.066
+    "earliness" : 0.062
   }, {
     "type" : "cue",
     "id" : "*/countStop2",
     "name" : "stop - two",
     "deprecatedIDs" : [ "sodaHop/stopv2" ],
-    "subtext" : "",
     "duration" : 1.0,
-    "earliness" : 0.049
+    "earliness" : 0.045
   }, {
     "type" : "cue",
     "id" : "*/countStop3",
     "name" : "stop - one",
     "deprecatedIDs" : [ "sodaHop/stopv3" ],
-    "subtext" : "",
     "duration" : 1.0,
-    "earliness" : 0.062
+    "earliness" : 0.064
   }, {
     "type" : "cue",
     "id" : "*/countStop4",
     "name" : "stop - stop!",
     "deprecatedIDs" : [ "sodaHop/stopv4" ],
-    "subtext" : "",
     "duration" : 1.0,
-    "earliness" : 0.11
+    "earliness" : 0.102
   }, {
     "type" : "cue",
     "id" : "*/jump",
     "name" : "jump - jump",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/jumpRope",
     "name" : "jump - rope",
     "deprecatedIDs" : [ "sodaHop/ropeground" ],
-    "subtext" : "",
     "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/jumpLand",
     "name" : "jump - land",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/jumpSwitch1",
     "name" : "double-under - jump - 1",
     "deprecatedIDs" : [ "sodaHop/offbeatjump1" ],
-    "subtext" : "",
     "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/jumpSwitch2",
     "name" : "double-under - jump - 2",
     "deprecatedIDs" : [ "sodaHop/offbeatjump2" ],
-    "subtext" : "",
     "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/countSwitch1",
     "name" : "double-under - voice - ding",
     "deprecatedIDs" : [ "sodaHop/beatchange1" ],
-    "subtext" : "",
-    "duration" : 1.0
+    "duration" : 1.0,
+    "earliness" : 0.02
   }, {
     "type" : "cue",
     "id" : "*/countSwitch2",
     "name" : "double-under - voice - dong",
     "deprecatedIDs" : [ "sodaHop/beatchange2" ],
-    "subtext" : "",
-    "duration" : 1.0
+    "duration" : 1.0,
+    "earliness" : 0.01
   }, {
     "type" : "cue",
     "id" : "*/countSwitch3",
     "name" : "double-under - voice - da",
     "deprecatedIDs" : [ "sodaHop/beatchange3" ],
-    "subtext" : "",
-    "duration" : 0.5
+    "duration" : 0.5,
+    "earliness" : 0.01
   }, {
     "type" : "cue",
     "id" : "*/countSwitch4",
     "name" : "double-under - voice - dan",
     "deprecatedIDs" : [ "sodaHop/beatchange4" ],
-    "subtext" : "",
-    "duration" : 1.0
+    "duration" : 1.0,
+    "earliness" : 0.009
   }, {
     "type" : "pattern",
     "id" : "*_countJump",
@@ -132,8 +120,7 @@
     }, {
       "id" : "*/countJump2",
       "beat" : 1.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_countStop",
@@ -151,8 +138,7 @@
     }, {
       "id" : "*/countStop4",
       "beat" : 3.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "keepTheBeat",
     "id" : "*_jumping",
@@ -203,8 +189,7 @@
     }, {
       "id" : "*/jumpLand",
       "beat" : 3.5
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_jumpSwitch",
@@ -229,8 +214,7 @@
     }, {
       "id" : "*/jumpLand",
       "beat" : 1.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_countSwitch",
@@ -248,7 +232,6 @@
     }, {
       "id" : "*/countSwitch4",
       "beat" : 2.5
-    } ],
-    "subtext" : ""
+    } ]
   } ]
 }
