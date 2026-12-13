@@ -56,9 +56,6 @@
       "beat" : 0.5
     }, {
       "id" : "*/far3",
-      "beat" : 0.75
-    }, {
-      "id" : "*/far4",
       "beat" : 1.0
     }, {
       "id" : "*_farThrow",
@@ -192,20 +189,14 @@
     "id" : "*/far2",
     "name" : "far meteorite - 2",
     "deprecatedIDs" : [ ],
-    "duration" : 0.25,
-    "earliness" : 0.022
+    "duration" : 0.5,
+    "earliness" : 0.022,
+    "randomPitchHighCents" : 79
   }, {
     "type" : "cue",
     "id" : "*/far3",
     "name" : "far meteorite - 3",
-    "deprecatedIDs" : [ ],
-    "duration" : 0.25,
-    "earliness" : 0.022
-  }, {
-    "type" : "cue",
-    "id" : "*/far4",
-    "name" : "far meteorite - 4",
-    "deprecatedIDs" : [ ],
+    "deprecatedIDs" : [ "spaceSentry/far4" ],
     "duration" : 0.5,
     "earliness" : 0.022,
     "randomPitchHighCents" : 79
