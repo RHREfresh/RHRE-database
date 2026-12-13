@@ -8,7 +8,6 @@
     "id" : "*/virus",
     "name" : "appear",
     "deprecatedIDs" : [ "sickBeats/appear1", "sickBeats/appear2", "sickBeats/appear3", "sickBeats_randomAppear", "sickBeats/appear" ],
-    "subtext" : "",
     "duration" : 1.0,
     "randomPitchLowCents" : -251,
     "randomPitchHighCents" : 141
@@ -17,21 +16,18 @@
     "id" : "*/resist",
     "name" : "damage",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 1.0
   }, {
     "type" : "cue",
     "id" : "*/stab",
     "name" : "kill",
     "deprecatedIDs" : [ "sickBeats/stab1", "sickBeats/stab2", "sickBeats_randomStab" ],
-    "subtext" : "",
-    "duration" : 1.0
+    "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/whoosh",
     "name" : "dash",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 0.1875
   }, {
     "type" : "pattern",
@@ -44,8 +40,7 @@
     }, {
       "id" : "*/stab",
       "beat" : 1.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_blueVirusPos1",
@@ -54,17 +49,14 @@
     "cues" : [ {
       "id" : "*/whoosh",
       "beat" : 0.0,
-      "duration" : 0.1875
+      "duration" : 0.5
     }, {
       "id" : "*/virus",
-      "beat" : 2.0,
-      "duration" : 1.0
+      "beat" : 2.0
     }, {
       "id" : "*/stab",
-      "beat" : 3.0,
-      "duration" : 1.0
-    } ],
-    "subtext" : ""
+      "beat" : 3.0
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_blueVirusPos2",
@@ -72,22 +64,18 @@
     "deprecatedIDs" : [ ],
     "cues" : [ {
       "id" : "*/whoosh",
-      "beat" : 0.0,
-      "duration" : 0.1875
+      "beat" : -0.1875
     }, {
       "id" : "*/whoosh",
-      "beat" : 0.1875,
-      "duration" : 0.1875
+      "beat" : 0.0,
+      "duration" : 0.5
     }, {
       "id" : "*/virus",
-      "beat" : 2.1875,
-      "duration" : 1.0
+      "beat" : 2.0
     }, {
       "id" : "*/stab",
-      "beat" : 3.1875,
-      "duration" : 1.0
-    } ],
-    "subtext" : ""
+      "beat" : 3.0
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_blueVirusPos3",
@@ -95,21 +83,21 @@
     "deprecatedIDs" : [ "sickBeats_quickBlueVirus" ],
     "cues" : [ {
       "id" : "*/whoosh",
-      "beat" : 0.0
+      "beat" : -0.375
     }, {
       "id" : "*/whoosh",
-      "beat" : 0.1875
+      "beat" : -0.1875
     }, {
       "id" : "*/whoosh",
-      "beat" : 0.375
+      "beat" : 0.0,
+      "duration" : 0.5
     }, {
       "id" : "*/virus",
-      "beat" : 2.375
+      "beat" : 2.0
     }, {
       "id" : "*/stab",
-      "beat" : 3.375
-    } ],
-    "subtext" : ""
+      "beat" : 3.0
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_pinkVirusStart",
@@ -127,8 +115,7 @@
     }, {
       "id" : "*/stab",
       "beat" : 3.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_pinkVirusPos1",
@@ -137,25 +124,20 @@
     "cues" : [ {
       "id" : "*/whoosh",
       "beat" : 0.0,
-      "duration" : 0.1875
+      "duration" : 0.5
     }, {
       "id" : "*/virus",
-      "beat" : 2.0,
-      "duration" : 0.99999994
+      "beat" : 2.0
     }, {
       "id" : "*/resist",
-      "beat" : 3.0,
-      "duration" : 0.99999994
+      "beat" : 3.0
     }, {
-      "id" : "*/appear",
-      "beat" : 4.0,
-      "duration" : 0.99999994
+      "id" : "*/virus",
+      "beat" : 4.0
     }, {
       "id" : "*/stab",
-      "beat" : 5.0,
-      "duration" : 0.99999994
-    } ],
-    "subtext" : ""
+      "beat" : 5.0
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_pinkVirusPos2",
@@ -163,24 +145,24 @@
     "deprecatedIDs" : [ "sickBeats_quickPinkVirus" ],
     "cues" : [ {
       "id" : "*/whoosh",
-      "beat" : 0.0
+      "beat" : -0.1875
     }, {
       "id" : "*/whoosh",
-      "beat" : 0.1875
+      "beat" : 0.0,
+      "duration" : 0.5
     }, {
       "id" : "*/virus",
-      "beat" : 2.1875
+      "beat" : 2.0
     }, {
       "id" : "*/resist",
-      "beat" : 3.1875
+      "beat" : 3.0
     }, {
       "id" : "*/virus",
-      "beat" : 4.1875
+      "beat" : 4.0
     }, {
       "id" : "*/stab",
-      "beat" : 5.1875
-    } ],
-    "subtext" : ""
+      "beat" : 5.0
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_blackVirusStart",
@@ -204,8 +186,7 @@
     }, {
       "id" : "*/stab",
       "beat" : 5.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_blackVirusPos1",
@@ -213,7 +194,8 @@
     "deprecatedIDs" : [ "sickBeats_quickBlackVirus" ],
     "cues" : [ {
       "id" : "*/whoosh",
-      "beat" : 0.0
+      "beat" : 0.0,
+      "duration" : 0.5
     }, {
       "id" : "*/virus",
       "beat" : 2.0
@@ -232,7 +214,6 @@
     }, {
       "id" : "*/stab",
       "beat" : 7.0
-    } ],
-    "subtext" : ""
+    } ]
   } ]
 }
