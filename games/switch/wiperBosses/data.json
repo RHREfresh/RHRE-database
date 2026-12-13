@@ -3,63 +3,8 @@
   "name" : "Wiper Bosses",
   "series" : "groove",
   "gameOrder" : 519,
+  "cuesAtBottom" : false,
   "objects" : [ {
-    "type" : "cue",
-    "id" : "*/beepPink",
-    "name" : "[#E89CC1]ms. pink[] - beep",
-    "deprecatedIDs" : [ "wiperBosses/pinksign" ],
-    "subtext" : "",
-    "duration" : 1.0
-  }, {
-    "type" : "cue",
-    "id" : "*/jumpPink",
-    "name" : "[#E89CC1]ms. pink[] - jump",
-    "deprecatedIDs" : [ "wiperBosses/pinkjump" ],
-    "subtext" : "",
-    "duration" : 0.5
-  }, {
-    "type" : "cue",
-    "id" : "*/beepBlue",
-    "name" : "[#89CED7]mr. blue[] - beep",
-    "deprecatedIDs" : [ "wiperBosses/bluesign" ],
-    "subtext" : "",
-    "duration" : 1.0
-  }, {
-    "type" : "cue",
-    "id" : "*/jumpBlue",
-    "name" : "[#89CED7]mr. blue[] - jump",
-    "deprecatedIDs" : [ "wiperBosses/bluejump" ],
-    "subtext" : "",
-    "duration" : 0.5
-  }, {
-    "type" : "cue",
-    "id" : "*/beepBoth",
-    "name" : "both - beep",
-    "deprecatedIDs" : [ "wiperBosses/bothsign" ],
-    "subtext" : "",
-    "duration" : 1.0
-  }, {
-    "type" : "cue",
-    "id" : "*/jumpBoth",
-    "name" : "both - jump",
-    "deprecatedIDs" : [ ],
-    "subtext" : "",
-    "duration" : 0.5
-  }, {
-    "type" : "cue",
-    "id" : "*/beepAlternate1",
-    "name" : "both - alternating beep - 1",
-    "deprecatedIDs" : [ "wiperBosses/alternatesign1" ],
-    "subtext" : "",
-    "duration" : 1.0
-  }, {
-    "type" : "cue",
-    "id" : "*/beepAlternate2",
-    "name" : "both - alternating beep - 2",
-    "deprecatedIDs" : [ "wiperBosses/alternatesign2" ],
-    "subtext" : "",
-    "duration" : 1.0
-  }, {
     "type" : "pattern",
     "id" : "*_pinkSlow",
     "name" : "[#E89CC1]ms. pink[] - slow jumps",
@@ -76,8 +21,7 @@
     }, {
       "id" : "*/jumpPink",
       "beat" : 6.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_pinkFast",
@@ -95,8 +39,7 @@
     }, {
       "id" : "*/jumpPink",
       "beat" : 3.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_blueSlow",
@@ -114,8 +57,7 @@
     }, {
       "id" : "*/jumpBlue",
       "beat" : 6.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_blueFast",
@@ -133,8 +75,7 @@
     }, {
       "id" : "*/jumpBlue",
       "beat" : 3.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_bothSlow",
@@ -147,13 +88,12 @@
       "id" : "*/beepBoth",
       "beat" : 2.0
     }, {
-      "id" : "*/jumpBoth",
+      "id" : "*_jumpBoth",
       "beat" : 4.0
     }, {
-      "id" : "*/jumpBoth",
+      "id" : "*_jumpBoth",
       "beat" : 6.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_bothFast",
@@ -166,13 +106,12 @@
       "id" : "*/beepBoth",
       "beat" : 1.0
     }, {
-      "id" : "*/jumpBoth",
+      "id" : "*_jumpBoth",
       "beat" : 2.0
     }, {
-      "id" : "*/jumpBoth",
+      "id" : "*_jumpBoth",
       "beat" : 3.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_bothAlternate",
@@ -202,7 +141,69 @@
     }, {
       "id" : "*/jumpBlue",
       "beat" : 7.0
+    } ]
+  }, {
+    "type" : "cue",
+    "id" : "*/beepPink",
+    "name" : "[#E89CC1]ms. pink[] - beep",
+    "deprecatedIDs" : [ "wiperBosses/pinksign" ],
+    "duration" : 1.0,
+    "earliness" : 0.007
+  }, {
+    "type" : "cue",
+    "id" : "*/jumpPink",
+    "name" : "[#E89CC1]ms. pink[] - jump",
+    "deprecatedIDs" : [ "wiperBosses/pinkjump" ],
+    "duration" : 0.5
+  }, {
+    "type" : "cue",
+    "id" : "*/beepBlue",
+    "name" : "[#89CED7]mr. blue[] - beep",
+    "deprecatedIDs" : [ "wiperBosses/bluesign" ],
+    "duration" : 1.0,
+    "earliness" : 0.01
+  }, {
+    "type" : "cue",
+    "id" : "*/jumpBlue",
+    "name" : "[#89CED7]mr. blue[] - jump",
+    "deprecatedIDs" : [ "wiperBosses/bluejump" ],
+    "duration" : 0.5
+  }, {
+    "type" : "cue",
+    "id" : "*/beepBoth",
+    "name" : "both - beep",
+    "deprecatedIDs" : [ "wiperBosses/bothsign" ],
+    "duration" : 1.0,
+    "earliness" : 0.002
+  }, {
+    "type" : "multiCue",
+    "id" : "*_jumpBoth",
+    "name" : "both - jump",
+    "deprecatedIDs" : [ "*/jumpBoth" ],
+    "cues" : [ {
+      "id" : "*/jumpPink",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/jumpBlue",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : 1
     } ],
-    "subtext" : ""
+    "duration" : 0.5,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "cue",
+    "id" : "*/beepAlternate1",
+    "name" : "both - alternating beep - 1",
+    "deprecatedIDs" : [ "wiperBosses/alternatesign1" ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/beepAlternate2",
+    "name" : "both - alternating beep - 2",
+    "deprecatedIDs" : [ "wiperBosses/alternatesign2" ],
+    "duration" : 1.0
   } ]
 }
