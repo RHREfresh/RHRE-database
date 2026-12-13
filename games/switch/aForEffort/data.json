@@ -217,7 +217,7 @@
     "name" : "letter - type",
     "deprecatedIDs" : [ "aForEffort/letterspawn" ],
     "duration" : 0.25,
-    "earliness" : 0.021
+    "earliness" : 0.012
   }, {
     "type" : "multiCue",
     "id" : "*_aType",
@@ -242,7 +242,7 @@
     "name" : "letter - move",
     "deprecatedIDs" : [ "aForEffort/move" ],
     "duration" : 0.5,
-    "earliness" : 0.017
+    "earliness" : 0.011
   }, {
     "type" : "multiCue",
     "id" : "*_aHit",
@@ -301,25 +301,29 @@
     "name" : "a - type - voice",
     "deprecatedIDs" : [ ],
     "duration" : 0.25,
-    "earliness" : 0.014
+    "earliness" : 0.015,
+    "randomPitchHighCents" : 79
   }, {
     "type" : "cue",
     "id" : "*/aHit",
     "name" : "a - hit",
     "deprecatedIDs" : [ ],
-    "duration" : 0.5,
-    "earliness" : 0.017
+    "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/aHitVoice",
     "name" : "a - hit - voice",
     "deprecatedIDs" : [ ],
-    "duration" : 0.5
+    "duration" : 0.5,
+    "earliness" : 0.015,
+    "randomPitchHighCents" : 79
   }, {
     "type" : "cue",
     "id" : "*/aHitVoiceLong",
     "name" : "a - hit - voice - long",
     "deprecatedIDs" : [ ],
-    "duration" : 0.5
+    "duration" : 0.5,
+    "earliness" : 0.011,
+    "randomPitchHighCents" : 79
   } ]
 }
