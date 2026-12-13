@@ -62,7 +62,7 @@
   }, {
     "type" : "keepTheBeat",
     "id" : "*_flipping",
-    "name" : "flipping",
+    "name" : "flipping - starting right",
     "deprecatedIDs" : [ ],
     "defaultDuration" : 2.0,
     "cues" : [ {
@@ -71,13 +71,28 @@
       "duration" : 1.0
     }, {
       "id" : "*/flipping/flipL",
+      "beat" : 1.0,
+      "duration" : 1.0
+    } ]
+  }, {
+    "type" : "keepTheBeat",
+    "id" : "*_flippingInv",
+    "name" : "flipping - starting left",
+    "deprecatedIDs" : [ ],
+    "defaultDuration" : 2.0,
+    "cues" : [ {
+      "id" : "*/flipping/flipL",
+      "beat" : 0.0,
+      "duration" : 1.0
+    }, {
+      "id" : "*/flipping/flipR",
       "beat" : 1.0,
       "duration" : 1.0
     } ]
   }, {
     "type" : "keepTheBeat",
     "id" : "*_flippingBack",
-    "name" : "flipping - back",
+    "name" : "flipping - back - starting right",
     "deprecatedIDs" : [ ],
     "defaultDuration" : 2.0,
     "cues" : [ {
@@ -90,9 +105,24 @@
       "duration" : 1.0
     } ]
   }, {
+    "type" : "keepTheBeat",
+    "id" : "*_flippingBackInv",
+    "name" : "flipping - back - starting left",
+    "deprecatedIDs" : [ ],
+    "defaultDuration" : 2.0,
+    "cues" : [ {
+      "id" : "*/flipping/flipLBack",
+      "beat" : 0.0,
+      "duration" : 1.0
+    }, {
+      "id" : "*/flipping/flipRBack",
+      "beat" : 1.0,
+      "duration" : 1.0
+    } ]
+  }, {
     "type" : "pattern",
     "id" : "*_triple",
-    "name" : "triple flip",
+    "name" : "triple flip - starting right",
     "deprecatedIDs" : [ ],
     "cues" : [ {
       "id" : "*/flipping/tripleFlipCue",
@@ -115,8 +145,32 @@
     } ]
   }, {
     "type" : "pattern",
+    "id" : "*_tripleInv",
+    "name" : "triple flip - starting left",
+    "deprecatedIDs" : [ ],
+    "cues" : [ {
+      "id" : "*/flipping/tripleFlipCue",
+      "beat" : 0.0
+    }, {
+      "id" : "*/flipping/tripleFlipCue",
+      "beat" : 0.5
+    }, {
+      "id" : "*/flipping/tripleFlipCue",
+      "beat" : 1.0
+    }, {
+      "id" : "*/flipping/flipL",
+      "beat" : 2.0
+    }, {
+      "id" : "*/flipping/flipR",
+      "beat" : 2.5
+    }, {
+      "id" : "*/flipping/flipL",
+      "beat" : 3.0
+    } ]
+  }, {
+    "type" : "pattern",
     "id" : "*_tripleBack",
-    "name" : "triple flip - back",
+    "name" : "triple flip - back - starting right",
     "deprecatedIDs" : [ ],
     "cues" : [ {
       "id" : "*/flipping/tripleFlipCue",
@@ -138,17 +192,28 @@
       "beat" : 3.0
     } ]
   }, {
-    "type" : "keepTheBeat",
-    "id" : "*_rollLR",
-    "name" : "rolling - starting left",
+    "type" : "pattern",
+    "id" : "*_tripleBackInv",
+    "name" : "triple flip - back - starting left",
     "deprecatedIDs" : [ ],
-    "defaultDuration" : 2.0,
     "cues" : [ {
-      "id" : "*/rolling/rolling/rollL",
+      "id" : "*/flipping/tripleFlipCue",
       "beat" : 0.0
     }, {
-      "id" : "*/rolling/rolling/rollR",
+      "id" : "*/flipping/tripleFlipCue",
+      "beat" : 0.5
+    }, {
+      "id" : "*/flipping/tripleFlipCue",
       "beat" : 1.0
+    }, {
+      "id" : "*/flipping/flipLBack",
+      "beat" : 2.0
+    }, {
+      "id" : "*/flipping/flipRBack",
+      "beat" : 2.5
+    }, {
+      "id" : "*/flipping/flipLBack",
+      "beat" : 3.0
     } ]
   }, {
     "type" : "keepTheBeat",
@@ -161,6 +226,19 @@
       "beat" : 0.0
     }, {
       "id" : "*/rolling/rolling/rollL",
+      "beat" : 1.0
+    } ]
+  }, {
+    "type" : "keepTheBeat",
+    "id" : "*_rollLR",
+    "name" : "rolling - starting left",
+    "deprecatedIDs" : [ ],
+    "defaultDuration" : 2.0,
+    "cues" : [ {
+      "id" : "*/rolling/rolling/rollL",
+      "beat" : 0.0
+    }, {
+      "id" : "*/rolling/rolling/rollR",
       "beat" : 1.0
     } ]
   }, {
@@ -761,56 +839,56 @@
     "id" : "*/rolling/cue/ja",
     "name" : "flipper roll - cue - ja",
     "deprecatedIDs" : [ "flipperFlopKo/countNow" ],
-    "duration" : 0.25,
+    "duration" : 0.5,
     "earliness" : 0.020833334
   }, {
     "type" : "cue",
     "id" : "*/rolling/cue/hana",
     "name" : "flipper roll - cue - hana",
     "deprecatedIDs" : [ "flipperFlopKo/countOne" ],
-    "duration" : 0.25,
+    "duration" : 0.5,
     "earliness" : 0.020833334
   }, {
     "type" : "cue",
     "id" : "*/rolling/cue/dul",
     "name" : "flipper roll - cue - dul",
     "deprecatedIDs" : [ "flipperFlopKo/countTwo" ],
-    "duration" : 0.25,
+    "duration" : 0.5,
     "earliness" : 0.020833334
   }, {
     "type" : "cue",
     "id" : "*/rolling/cue/set",
     "name" : "flipper roll - cue - set",
     "deprecatedIDs" : [ "flipperFlopKo/countThree" ],
-    "duration" : 0.25,
+    "duration" : 0.5,
     "earliness" : 0.0625
   }, {
     "type" : "cue",
     "id" : "*/rolling/cue/net",
     "name" : "flipper roll - cue - net",
     "deprecatedIDs" : [ "flipperFlopKo/countfour" ],
-    "duration" : 0.25,
+    "duration" : 0.5,
     "earliness" : 0.052083332
   }, {
     "type" : "cue",
     "id" : "*/rolling/cue/daseot",
     "name" : "flipper roll - cue - daseot",
     "deprecatedIDs" : [ "flipperFlopKo/countFive" ],
-    "duration" : 0.25,
+    "duration" : 0.5,
     "earliness" : 0.020833334
   }, {
     "type" : "cue",
     "id" : "*/rolling/cue/yeoseot",
     "name" : "flipper roll - cue - yeoseot",
     "deprecatedIDs" : [ "flipperFlopKo/countSix" ],
-    "duration" : 0.25,
+    "duration" : 0.5,
     "earliness" : 0.03125
   }, {
     "type" : "cue",
     "id" : "*/rolling/cue/ilgop",
     "name" : "flipper roll - cue - ilgop",
     "deprecatedIDs" : [ "flipperFlopKo/countSeven" ],
-    "duration" : 0.25,
+    "duration" : 0.5,
     "earliness" : 0.020833334
   }, {
     "type" : "cue",
@@ -831,28 +909,28 @@
     "id" : "*/rolling/cue/ahop",
     "name" : "flipper roll - cue - ahop",
     "deprecatedIDs" : [ "flipperFlopKo/countNine" ],
-    "duration" : 0.25,
+    "duration" : 0.5,
     "earliness" : 0.020833334
   }, {
     "type" : "cue",
     "id" : "*/rolling/cue/yeol",
     "name" : "flipper roll - cue - yeol",
     "deprecatedIDs" : [ "flipperFlopKo/countTen" ],
-    "duration" : 0.25,
+    "duration" : 0.5,
     "earliness" : 0.03125
   }, {
     "type" : "cue",
     "id" : "*/rolling/cue/guleu",
     "name" : "flipper roll - cue - guleu-",
     "deprecatedIDs" : [ "flipperFlopKo/countA" ],
-    "duration" : 0.25,
+    "duration" : 0.5,
     "earliness" : 0.010416667
   }, {
     "type" : "cue",
     "id" : "*/rolling/cue/gi",
     "name" : "flipper roll - cue - --gi!",
     "deprecatedIDs" : [ "flipperFlopKo/countC" ],
-    "duration" : 0.25,
+    "duration" : 1.0,
     "earliness" : 0.010416667
   }, {
     "type" : "pattern",
@@ -898,6 +976,7 @@
     }, {
       "id" : "*/rolling/rolling/count/seals/count1",
       "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
       "track" : 1
     } ],
     "duration" : 1.0,
@@ -915,6 +994,7 @@
     }, {
       "id" : "*/rolling/rolling/count/seals/count2",
       "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
       "track" : 1
     } ],
     "duration" : 1.0,
@@ -932,6 +1012,7 @@
     }, {
       "id" : "*/rolling/rolling/count/seals/count3",
       "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
       "track" : 1
     } ],
     "duration" : 1.0,
@@ -949,6 +1030,7 @@
     }, {
       "id" : "*/rolling/rolling/count/seals/count4",
       "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
       "track" : 1
     } ],
     "duration" : 1.0,
@@ -966,6 +1048,7 @@
     }, {
       "id" : "*/rolling/rolling/count/seals/count5",
       "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
       "track" : 1
     } ],
     "duration" : 1.0,
@@ -983,6 +1066,7 @@
     }, {
       "id" : "*/rolling/rolling/count/seals/count6",
       "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
       "track" : 1
     } ],
     "duration" : 1.0,
@@ -1000,6 +1084,7 @@
     }, {
       "id" : "*/rolling/rolling/count/seals/count7",
       "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
       "track" : 1
     } ],
     "duration" : 1.0,
@@ -1017,6 +1102,7 @@
     }, {
       "id" : "*/rolling/rolling/count/seals/count8",
       "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
       "track" : 1
     } ],
     "duration" : 1.0,
@@ -1034,6 +1120,7 @@
     }, {
       "id" : "*/rolling/rolling/count/seals/count9",
       "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
       "track" : 1
     } ],
     "duration" : 1.0,
@@ -1051,6 +1138,7 @@
     }, {
       "id" : "*/rolling/rolling/count/seals/count10",
       "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
       "track" : 1
     } ],
     "duration" : 1.0,
