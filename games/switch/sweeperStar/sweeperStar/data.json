@@ -10,74 +10,69 @@
     "id" : "*/and",
     "name" : "voice - and...",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 1.0,
-    "earliness" : 0.023
+    "earliness" : 0.018
   }, {
     "type" : "cue",
     "id" : "*/go1",
     "name" : "voice - go! - 1",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
-    "duration" : 0.5
+    "duration" : 0.5,
+    "earliness" : 0.004
   }, {
     "type" : "cue",
     "id" : "*/go2",
     "name" : "voice - go! - 2",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 1.0,
-    "earliness" : 0.017
+    "earliness" : 0.013
   }, {
     "type" : "cue",
     "id" : "*/brush1",
     "name" : "sweeping - sweep - 1",
     "deprecatedIDs" : [ "sweeperStar/brush" ],
-    "subtext" : "",
-    "duration" : 0.5
+    "duration" : 1.0
   }, {
     "type" : "cue",
     "id" : "*/brush2",
     "name" : "sweeping - sweep - 2",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
-    "duration" : 0.5
+    "duration" : 1.0
   }, {
     "type" : "cue",
     "id" : "*/brush3",
     "name" : "sweeping - sweep - 3",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
-    "duration" : 0.5
+    "duration" : 1.0
   }, {
     "type" : "cue",
     "id" : "*/voice1",
     "name" : "sweeping - voice - 1",
     "deprecatedIDs" : [ ],
     "subtext" : "[#BFBFBF](unused)[]",
-    "duration" : 1.0
+    "duration" : 1.0,
+    "earliness" : 0.01,
+    "randomPitchHighCents" : 79
   }, {
     "type" : "cue",
     "id" : "*/voice2",
     "name" : "sweeping - voice - 2",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
-    "duration" : 0.5,
-    "earliness" : 0.08
+    "duration" : 1.0,
+    "earliness" : 0.082,
+    "randomPitchHighCents" : 79
   }, {
     "type" : "cue",
     "id" : "*/spin1",
     "name" : "voice - spin, - 1",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 1.0,
-    "earliness" : 0.13
+    "earliness" : 0.145
   }, {
     "type" : "cue",
     "id" : "*/spin2",
     "name" : "voice - spin! - 2",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 1.0,
     "earliness" : 0.15
   }, {
@@ -85,7 +80,6 @@
     "id" : "*/spinning",
     "name" : "spin, spin! - spinning",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 1.0,
     "endingSound" : "*/pose"
   }, {
@@ -93,7 +87,6 @@
     "id" : "*/spinningTimestretched",
     "name" : "spin, spin! - spinning (timestretched)",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 1.0,
     "endingSound" : "*/pose",
     "baseBpm" : 130.0
@@ -102,32 +95,28 @@
     "id" : "*/pose",
     "name" : "spin, spin! - pose",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 1.0
   }, {
     "type" : "cue",
     "id" : "*/three",
     "name" : "voice - three",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 1.0,
-    "earliness" : 0.043
+    "earliness" : 0.052
   }, {
     "type" : "cue",
     "id" : "*/two",
     "name" : "voice - two",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 1.0,
-    "earliness" : 0.026
+    "earliness" : 0.03
   }, {
     "type" : "cue",
     "id" : "*/one",
     "name" : "voice - one",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 1.0,
-    "earliness" : 0.013
+    "earliness" : 0.012
   }, {
     "type" : "pattern",
     "id" : "*_sweepThree",
@@ -160,8 +149,7 @@
       "id" : "*/voice2",
       "beat" : 3.5,
       "track" : 1
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_spin",
@@ -176,8 +164,7 @@
     }, {
       "id" : "*/spinning",
       "beat" : 2.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_spinTimestretched",
@@ -192,8 +179,7 @@
     }, {
       "id" : "*/spinningTimestretched",
       "beat" : 2.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_sweepingStart",
@@ -205,8 +191,7 @@
     }, {
       "id" : "*/go2",
       "beat" : 1.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "keepTheBeat",
     "id" : "*_sweepingConstant",
@@ -219,8 +204,7 @@
     }, {
       "id" : "*/brush1",
       "beat" : 3.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "keepTheBeat",
     "id" : "*_sweepingConstantVoice",
@@ -304,8 +288,7 @@
     }, {
       "id" : "*/voice2",
       "beat" : 1.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_sweepingStop",
@@ -320,7 +303,6 @@
     }, {
       "id" : "*/one",
       "beat" : 2.0
-    } ],
-    "subtext" : ""
+    } ]
   } ]
 }
