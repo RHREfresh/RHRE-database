@@ -92,7 +92,7 @@
       "id" : "*/throw",
       "beat" : 1.4E-45,
       "hideWhenInternal" : true,
-      "track" : -1
+      "track" : 1
     } ],
     "duration" : 1.0,
     "height" : 1.0,
@@ -110,7 +110,7 @@
       "id" : "*/meteorExplode",
       "beat" : 1.4E-45,
       "hideWhenInternal" : true,
-      "track" : -1
+      "track" : 1
     } ],
     "duration" : 1.0,
     "height" : 1.0,
@@ -152,7 +152,7 @@
       "id" : "*/throw",
       "beat" : 1.4E-45,
       "hideWhenInternal" : true,
-      "track" : -1
+      "track" : 1
     } ],
     "duration" : 0.5,
     "height" : 1.0,
@@ -170,7 +170,7 @@
       "id" : "*/meteorExplode",
       "beat" : 1.4E-45,
       "hideWhenInternal" : true,
-      "track" : -1
+      "track" : 1
     } ],
     "duration" : 1.0,
     "height" : 1.0,
@@ -212,7 +212,7 @@
       "id" : "*/throw",
       "beat" : 1.4E-45,
       "hideWhenInternal" : true,
-      "track" : -1
+      "track" : 1
     } ],
     "duration" : 1.5,
     "height" : 1.0,
@@ -230,7 +230,7 @@
       "id" : "*/meteorExplode",
       "beat" : 1.4E-45,
       "hideWhenInternal" : true,
-      "track" : -1
+      "track" : 1
     } ],
     "duration" : 1.0,
     "height" : 1.0,
