@@ -16,17 +16,17 @@
 	"note": "Delay is written in beats. Refer to documentation for type"
   },
   {
-    "applyTo": ["bunnyHopGba_longJump2", "bunnyHop_longJump2", "bunnyHop_longJumpShort"],
+    "applyTo": ["bunnyHopGba_highJump2Hops", "bunnyHop_highJump2Practice", "bunnyHop_highJump2"],
     "sub": "0x100 2, delay",
 	"note": "Delay is written in beats"
   },
   {
-    "applyTo": ["bunnyHopGba_longJump4", "bunnyHop_longJump4", "bunnyHop_longJump"],
+    "applyTo": ["bunnyHopGba_highJump4Hops", "bunnyHop_highJump4Practice", "bunnyHop_highJump4"],
     "sub": "0x100 5, delay",
 	"note": "Delay is written in beats"
   },
   {
-    "applyTo": ["bunnyHopGba_longJump8", "bunnyHop_longJump8", "bunnyHop_longJumpLong"],
+    "applyTo": ["bunnyHopGba_highJump8Hops", "bunnyHop_highJump8Practice", "bunnyHop_highJump8"],
     "sub": "0x100 4, delay",
 	"note": "Delay is written in beats"
   }

@@ -8,11 +8,11 @@
 	"note": "In order of: RT Story, RT2"
   },
   {
-    "applyTo": ["rhythmTweezersGba_shortAppear", "rhythmTweezers_shortAppear", "rhythmTweezersGba/shortAppear", "rhythmTweezers/shortAppear"],
+    "applyTo": ["rhythmTweezersGba/hairAppear", "rhythmTweezers/hairAppear"],
     "sub": "0x100 0"
   },
   {
-    "applyTo": ["rhythmTweezersGba_longAppear", "rhythmTweezers_longAppear","rhythmTweezersGba/longAppear", "rhythmTweezers/longAppear"],
+    "applyTo": ["rhythmTweezersGba/curlyAppear", "rhythmTweezers/curlyAppear"],
     "sub": "0x100 3"
   },
   {

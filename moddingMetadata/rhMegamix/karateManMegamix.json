@@ -13,7 +13,7 @@
 	"note": "sub has a 1 beat delay"
   },
   {
-    "applyTo": ["karateManMegamixEn_lightbulb", "karateManMegamixJa_lightbulb", "karateManMegamixKo_lightbulb"],
+    "applyTo": ["karateManMegamixEn_lightbulbStandalone", "karateManMegamixJa_lightbulbStandalone", "karateManMegamixKo_lightbulbStandalone"],
     "sub": "0x67-0x71",
 	"note": "subs have a 1 beat delay, 0x67 to 0x6C are for kicks and 0x6D to 0x71 are for combos"
   },
@@ -73,7 +73,7 @@
 	"note": "sub has no delay"
   },
   {
-    "applyTo": ["karateManMegamixEn_kickSolo", "karateManMegamixJa_kickSolo", "karateManMegamixKo_kickSolo"],
+    "applyTo": ["karateManMegamixEn_kickStandalone", "karateManMegamixJa_kickStandalone", "karateManMegamixKo_kickStandalone"],
     "sub": "0x75",
 	"note": "sub has a 1 beat delay"
   },

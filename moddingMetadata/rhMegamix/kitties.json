@@ -7,16 +7,16 @@
     "index": "0x4C"
   },
   {
-    "applyTo": ["kitties_clapclap"],
+    "applyTo": ["kitties_clapTwice"],
     "sub": "0x56, 0x5A",
 	"note": "0x5A spawns mice"
   },
   {
-    "applyTo": ["kitties_roll"],
+    "applyTo": ["kitties_groupSpinSwing"],
     "sub": "0x58"
   },
   {
-    "applyTo": ["kitties_fish"],
+    "applyTo": ["kitties_getTheFishSwing"],
     "sub": "0x59"
   }
 ]
