@@ -8,59 +8,118 @@
     "id" : "*/canLand",
     "name" : "can - land",
     "deprecatedIDs" : [ "canDo/canthrow" ],
-    "subtext" : "",
     "duration" : 0.25
+  }, {
+    "type" : "cue",
+    "id" : "*/canSmash",
+    "name" : "can - smash",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/beep",
     "name" : "can - beep",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
-    "duration" : 0.5
+    "duration" : 0.5,
+    "earliness" : 0.02
   }, {
     "type" : "cue",
     "id" : "*/frogHello",
     "name" : "frog - hop",
     "deprecatedIDs" : [ "canDo/frog" ],
-    "subtext" : "",
     "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/frogBeep",
     "name" : "frog - short ay",
     "deprecatedIDs" : [ "canDo/frogayshort" ],
-    "subtext" : "",
     "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/frogAyy",
     "name" : "frog - ay",
     "deprecatedIDs" : [ "canDo/frogay" ],
-    "subtext" : "",
     "duration" : 1.0,
-    "loops" : true,
-    "loopStart" : 1.0,
-    "loopEnd" : 1.01
+    "stopAtEnd" : true,
+    "earliness" : 0.01
   }, {
     "type" : "cue",
     "id" : "*/frogYah",
     "name" : "frog - yah!",
     "deprecatedIDs" : [ "canDo/frogya" ],
-    "subtext" : "",
+    "duration" : 0.5,
+    "earliness" : 0.02
+  }, {
+    "type" : "multiCue",
+    "id" : "*_tomAyy",
+    "name" : "tom catio - ay",
+    "deprecatedIDs" : [ ],
+    "cues" : [ {
+      "id" : "*/tomAyy",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/hammerLift",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : 1
+    } ],
+    "duration" : 1.0,
+    "cuePickerBehavior" : "below",
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "multiCue",
+    "id" : "*_tomYah",
+    "name" : "tom catio - yah!",
+    "deprecatedIDs" : [ ],
+    "cues" : [ {
+      "id" : "*/tomYah",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/hammerSwing",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : 1
+    }, {
+      "id" : "*/canSmash",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : 2
+    } ],
+    "duration" : 0.5,
+    "cuePickerBehavior" : "below",
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "cue",
+    "id" : "*/hammerLift",
+    "name" : "hammer - lift",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/hammerSwing",
+    "name" : "hammer - swing",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ ],
     "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/tomAyy",
-    "name" : "tom catio - ay",
+    "name" : "tom catio - ay - voice",
+    "cuePickerBehavior" : "hide",
     "deprecatedIDs" : [ "canDo/liftup" ],
-    "subtext" : "",
     "duration" : 1.0
   }, {
     "type" : "cue",
     "id" : "*/tomYah",
-    "name" : "tom catio - yah!",
+    "name" : "tom catio - yah! - voice",
+    "cuePickerBehavior" : "hide",
     "deprecatedIDs" : [ "canDo/slam" ],
-    "subtext" : "",
     "duration" : 0.5
   }, {
     "type" : "pattern",
@@ -74,13 +133,12 @@
       "id" : "*/beep",
       "beat" : 0.5
     }, {
-      "id" : "*/tomAyy",
+      "id" : "*_tomAyy",
       "beat" : 1.5
     }, {
-      "id" : "*/tomYah",
+      "id" : "*_tomYah",
       "beat" : 2.5
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_redFrog",
@@ -93,21 +151,20 @@
       "id" : "*/beep",
       "beat" : 0.5
     }, {
-      "id" : "*/tomAyy",
+      "id" : "*_tomAyy",
       "beat" : 1.5
     }, {
       "id" : "*/frogAyy",
       "beat" : 1.5,
       "track" : 1
     }, {
-      "id" : "*/tomYah",
+      "id" : "*_tomYah",
       "beat" : 2.5
     }, {
       "id" : "*/frogYah",
       "beat" : 2.5,
       "track" : 1
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_blue",
@@ -120,13 +177,12 @@
       "id" : "*/beep",
       "beat" : 1.0
     }, {
-      "id" : "*/tomAyy",
+      "id" : "*_tomAyy",
       "beat" : 2.0
     }, {
-      "id" : "*/tomYah",
+      "id" : "*_tomYah",
       "beat" : 3.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_blueFrog",
@@ -147,20 +203,19 @@
       "beat" : 1.0,
       "track" : 1
     }, {
-      "id" : "*/tomAyy",
+      "id" : "*_tomAyy",
       "beat" : 2.0
     }, {
       "id" : "*/frogBeep",
       "beat" : 2.0,
       "track" : 1
     }, {
-      "id" : "*/tomYah",
+      "id" : "*_tomYah",
       "beat" : 3.0
     }, {
       "id" : "*/frogYah",
       "beat" : 3.0,
       "track" : 1
-    } ],
-    "subtext" : ""
+    } ]
   } ]
 }
