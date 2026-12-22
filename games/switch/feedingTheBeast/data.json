@@ -3,65 +3,62 @@
   "name" : "Feeding the Beast",
   "series" : "groove",
   "gameOrder" : 503,
+  "cuesAtBottom" : false,
   "objects" : [ {
+    "type" : "multiCue",
+    "id" : "*_yellow",
+    "name" : "[#FED900]yellow flower[]",
+    "deprecatedIDs" : [ "feedingTheBeast_yellowFlower" ],
+    "cues" : [ {
+      "id" : "*/shootYellow",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/chompYellow",
+      "beat" : 2.0
+    } ],
+    "duration" : 0.5,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "multiCue",
+    "id" : "*_purple",
+    "name" : "[#7B00B2]purple flower[]",
+    "deprecatedIDs" : [ "feedingTheBeast_purpleFlower" ],
+    "cues" : [ {
+      "id" : "*/shootPurple",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/chompPurple",
+      "beat" : 4.0
+    } ],
+    "duration" : 0.5,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
     "type" : "cue",
     "id" : "*/shootYellow",
     "name" : "[#FED900]yellow flower[] - launch",
     "deprecatedIDs" : [ "feedingTheBeast/pinkHeartShoot" ],
-    "subtext" : "",
-    "duration" : 0.5,
-    "responseIDs" : [ "*/chompYellow" ]
+    "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/chompYellow",
     "name" : "[#FED900]yellow flower[] - chomp",
     "deprecatedIDs" : [ "feedingTheBeast/munch1" ],
-    "subtext" : "",
     "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/shootPurple",
     "name" : "[#7B00B2]purple flower[] - launch",
     "deprecatedIDs" : [ "feedingTheBeast/greenHeartShoot" ],
-    "subtext" : "",
-    "duration" : 0.5,
-    "responseIDs" : [ "*/chompPurple" ]
+    "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/chompPurple",
     "name" : "[#7B00B2]purple flower[] - chomp",
     "deprecatedIDs" : [ "feedingTheBeast/munch2" ],
-    "subtext" : "",
     "duration" : 0.5
-  }, {
-    "type" : "pattern",
-    "id" : "*_yellow",
-    "name" : "[#FED900]yellow flower[]",
-    "deprecatedIDs" : [ "feedingTheBeast_yellowFlower" ],
-    "cues" : [ {
-      "id" : "*/shootYellow",
-      "beat" : 0.0,
-      "duration" : 0.5
-    }, {
-      "id" : "*/chompYellow",
-      "beat" : 2.0,
-      "duration" : 0.5
-    } ],
-    "subtext" : ""
-  }, {
-    "type" : "pattern",
-    "id" : "*_purple",
-    "name" : "[#7B00B2]purple flower[]",
-    "deprecatedIDs" : [ "feedingTheBeast_purpleFlower" ],
-    "cues" : [ {
-      "id" : "*/shootPurple",
-      "beat" : 1.4E-45,
-      "duration" : 0.5
-    }, {
-      "id" : "*/chompPurple",
-      "beat" : 4.0,
-      "duration" : 0.5
-    } ],
-    "subtext" : ""
   } ]
 }
