@@ -3,6 +3,7 @@
   "name" : "Yum-Bot Simulator",
   "series" : "groove",
   "gameOrder" : 518,
+  "cuesAtBottom" : false,
   "objects" : [ {
     "type" : "pattern",
     "id" : "*_pudding",
@@ -19,9 +20,9 @@
       "beat" : 1.333
     }, {
       "id" : "*_puddingCatch",
-      "beat" : 2.0
-    } ],
-    "subtext" : ""
+      "beat" : 2.0,
+      "ignorePitching" : true
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_puddingLong",
@@ -29,18 +30,21 @@
     "deprecatedIDs" : [ ],
     "cues" : [ {
       "id" : "*/puddingCue1",
-      "beat" : 1.4E-45
+      "beat" : 1.4E-45,
+      "duration" : 1.0
     }, {
       "id" : "*/puddingCue2",
-      "beat" : 1.0
+      "beat" : 1.0,
+      "duration" : 1.0
     }, {
       "id" : "*/puddingCue3",
-      "beat" : 2.0
+      "beat" : 2.0,
+      "duration" : 1.0
     }, {
       "id" : "*_puddingCatch",
-      "beat" : 3.0
-    } ],
-    "subtext" : ""
+      "beat" : 3.0,
+      "ignorePitching" : true
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_defectivePudding",
@@ -48,7 +52,8 @@
     "deprecatedIDs" : [ "yumBotSimulator_defect" ],
     "cues" : [ {
       "id" : "*/defectivePuddingWarning",
-      "beat" : 1.4E-45
+      "beat" : 1.4E-45,
+      "ignorePitching" : true
     }, {
       "id" : "*/defectivePuddingCue1",
       "beat" : 1.0
@@ -60,9 +65,9 @@
       "beat" : 2.333
     }, {
       "id" : "*_defectivePuddingDestroy",
-      "beat" : 3.0
-    } ],
-    "subtext" : ""
+      "beat" : 3.0,
+      "ignorePitching" : true
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_defectivePuddingLong",
@@ -70,21 +75,25 @@
     "deprecatedIDs" : [ "yumBotSimulator_defectLong" ],
     "cues" : [ {
       "id" : "*/defectivePuddingWarning",
-      "beat" : 1.4E-45
+      "beat" : 1.4E-45,
+      "ignorePitching" : true
     }, {
       "id" : "*/defectivePuddingCue1",
-      "beat" : 1.0
+      "beat" : 1.0,
+      "duration" : 1.0
     }, {
       "id" : "*/defectivePuddingCue2",
-      "beat" : 2.0
+      "beat" : 2.0,
+      "duration" : 1.0
     }, {
       "id" : "*/defectivePuddingCue3",
-      "beat" : 3.0
+      "beat" : 3.0,
+      "duration" : 1.0
     }, {
       "id" : "*_defectivePuddingDestroy",
-      "beat" : 4.0
-    } ],
-    "subtext" : ""
+      "beat" : 4.0,
+      "ignorePitching" : true
+    } ]
   }, {
     "type" : "equidistant",
     "id" : "*_puddingCueStretchable",
@@ -101,8 +110,7 @@
     }, {
       "id" : "*/puddingCue3",
       "beat" : 1.4E-45
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_puddingCatch",
@@ -123,18 +131,14 @@
     }, {
       "id" : "*/armLock",
       "beat" : 1.75
-    } ],
-    "subtext" : ""
+    } ]
   }, {
-    "type" : "pattern",
-    "id" : "*_defectivePuddingWarning",
+    "type" : "cue",
+    "id" : "*/defectivePuddingWarning",
     "name" : "defective pudding - warning",
-    "deprecatedIDs" : [ ],
-    "cues" : [ {
-      "id" : "*/defectivePuddingWarning",
-      "beat" : 1.4E-45
-    } ],
-    "subtext" : ""
+    "deprecatedIDs" : [ "yumBotSimulator/defect", "yumBotSimulator_defectivePuddingWarning" ],
+    "duration" : 1.0,
+    "earliness" : 0.012
   }, {
     "type" : "equidistant",
     "id" : "*_defectivePuddingCueStretchable",
@@ -151,8 +155,7 @@
     }, {
       "id" : "*/defectivePuddingCue3",
       "beat" : 1.4E-45
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_defectivePuddingDestroy",
@@ -164,8 +167,7 @@
     }, {
       "id" : "*/success",
       "beat" : 0.5
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_puddingPractice",
@@ -182,13 +184,14 @@
       "beat" : 1.333
     }, {
       "id" : "*_puddingCatch",
-      "beat" : 2.0
+      "beat" : 2.0,
+      "ignorePitching" : true
     }, {
       "id" : "*/down",
       "beat" : 2.0,
+      "ignorePitching" : true,
       "track" : 1
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_puddingLongPractice",
@@ -196,22 +199,26 @@
     "deprecatedIDs" : [ ],
     "cues" : [ {
       "id" : "*/puddingCue1",
-      "beat" : 1.4E-45
+      "beat" : 1.4E-45,
+      "duration" : 1.0
     }, {
       "id" : "*/puddingCue2",
-      "beat" : 1.0
+      "beat" : 1.0,
+      "duration" : 1.0
     }, {
       "id" : "*/puddingCue3",
-      "beat" : 2.0
+      "beat" : 2.0,
+      "duration" : 1.0
     }, {
       "id" : "*_puddingCatch",
-      "beat" : 3.0
+      "beat" : 3.0,
+      "ignorePitching" : true
     }, {
       "id" : "*/down",
       "beat" : 3.0,
+      "ignorePitching" : true,
       "track" : 1
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_defectivePuddingPractice",
@@ -219,7 +226,8 @@
     "deprecatedIDs" : [ ],
     "cues" : [ {
       "id" : "*/defectivePuddingWarning",
-      "beat" : 1.4E-45
+      "beat" : 1.4E-45,
+      "ignorePitching" : true
     }, {
       "id" : "*/defectivePuddingCue1",
       "beat" : 1.0
@@ -231,13 +239,14 @@
       "beat" : 2.333
     }, {
       "id" : "*_defectivePuddingDestroy",
-      "beat" : 3.0
+      "beat" : 3.0,
+      "ignorePitching" : true
     }, {
       "id" : "*/down",
       "beat" : 3.0,
+      "ignorePitching" : true,
       "track" : 1
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_defectivePuddingLongPractice",
@@ -245,22 +254,28 @@
     "deprecatedIDs" : [ ],
     "cues" : [ {
       "id" : "*/defectivePuddingWarning",
-      "beat" : 1.4E-45
+      "beat" : 1.4E-45,
+      "ignorePitching" : true
     }, {
       "id" : "*/defectivePuddingCue1",
-      "beat" : 1.0
+      "beat" : 1.0,
+      "duration" : 1.0
     }, {
       "id" : "*/defectivePuddingCue2",
-      "beat" : 2.0
+      "beat" : 2.0,
+      "duration" : 1.0
     }, {
       "id" : "*/defectivePuddingCue3",
-      "beat" : 3.0
+      "beat" : 3.0,
+      "duration" : 1.0
     }, {
       "id" : "*_defectivePuddingDestroy",
-      "beat" : 4.0
+      "beat" : 4.0,
+      "ignorePitching" : true
     }, {
       "id" : "*/down",
       "beat" : 4.0,
+      "ignorePitching" : true,
       "track" : 1
     } ],
     "subtext" : "[#BFBFBF](unused)[]"
@@ -276,124 +291,109 @@
     }, {
       "id" : "*/alarm",
       "beat" : 0.25
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "cue",
     "id" : "*/down",
     "name" : "down!",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
-    "duration" : 0.25
+    "duration" : 0.25,
+    "earliness" : 0.006
   }, {
     "type" : "cue",
     "id" : "*/puddingCue1",
     "name" : "pudding - cue - 1",
     "deprecatedIDs" : [ "yumBotSimulator/pudding1" ],
-    "subtext" : "",
-    "duration" : 0.25,
+    "duration" : 0.666,
     "repitchable" : true,
+    "earliness" : 0.037,
     "writtenPitch" : 9
   }, {
     "type" : "cue",
     "id" : "*/puddingCue2",
     "name" : "pudding - cue - 2",
     "deprecatedIDs" : [ "yumBotSimulator/pudding2" ],
-    "subtext" : "",
-    "duration" : 0.25,
+    "duration" : 0.666,
     "repitchable" : true,
+    "earliness" : 0.039,
     "writtenPitch" : 4
   }, {
     "type" : "cue",
     "id" : "*/puddingCue3",
     "name" : "pudding - cue - 3",
     "deprecatedIDs" : [ "yumBotSimulator/pudding3" ],
-    "subtext" : "",
-    "duration" : 0.25,
+    "duration" : 0.666,
     "repitchable" : true,
+    "earliness" : 0.024,
     "writtenPitch" : 9
   }, {
     "type" : "cue",
     "id" : "*/pudding_land",
     "name" : "pudding - land",
     "deprecatedIDs" : [ "yumBotSimulator/puddingland" ],
-    "subtext" : "",
     "duration" : 0.25
   }, {
     "type" : "cue",
     "id" : "*/armDown",
     "name" : "arm - down",
     "deprecatedIDs" : [ "yumBotSimulator/catch" ],
-    "subtext" : "",
     "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/armUp",
     "name" : "arm - up",
     "deprecatedIDs" : [ "yumBotSimulator/handturn" ],
-    "subtext" : "",
     "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/armLock",
     "name" : "arm - lock",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 0.25
-  }, {
-    "type" : "cue",
-    "id" : "*/defectivePuddingWarning",
-    "name" : "defective pudding - warning",
-    "deprecatedIDs" : [ "yumBotSimulator/defect" ],
-    "subtext" : "",
-    "duration" : 1.0
   }, {
     "type" : "cue",
     "id" : "*/defectivePuddingCue1",
     "name" : "defective pudding - cue - 1",
     "deprecatedIDs" : [ "yumBotSimulator/defect1" ],
-    "subtext" : "",
-    "duration" : 0.25,
+    "duration" : 0.666,
     "repitchable" : true,
+    "earliness" : 0.019,
     "writtenPitch" : 10
   }, {
     "type" : "cue",
     "id" : "*/defectivePuddingCue2",
     "name" : "defective pudding - cue - 2",
     "deprecatedIDs" : [ "yumBotSimulator/defect2" ],
-    "subtext" : "",
-    "duration" : 0.25,
+    "duration" : 0.666,
     "repitchable" : true,
+    "earliness" : 0.016,
     "writtenPitch" : 9
   }, {
     "type" : "cue",
     "id" : "*/defectivePuddingCue3",
     "name" : "defective pudding - cue - 3",
     "deprecatedIDs" : [ "yumBotSimulator/defect3" ],
-    "subtext" : "",
-    "duration" : 0.25,
+    "duration" : 0.666,
     "repitchable" : true,
+    "earliness" : 0.021,
     "writtenPitch" : 8
   }, {
     "type" : "cue",
     "id" : "*/defectivePuddingDestroy",
     "name" : "defective pudding - destroy",
     "deprecatedIDs" : [ "yumBotSimulator/laser" ],
-    "subtext" : "",
-    "duration" : 0.25
+    "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/success",
     "name" : "success",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
-    "duration" : 0.333
+    "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/alarm",
     "name" : "alarm",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 0.25
   } ]
 }
