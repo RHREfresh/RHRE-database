@@ -5,117 +5,8 @@
   "group" : "Sweeper Star",
   "groupDefault" : true,
   "gameOrder" : 521,
+  "cuesAtBottom" : false,
   "objects" : [ {
-    "type" : "cue",
-    "id" : "*/and",
-    "name" : "voice - and...",
-    "deprecatedIDs" : [ ],
-    "duration" : 1.0,
-    "earliness" : 0.018
-  }, {
-    "type" : "cue",
-    "id" : "*/go1",
-    "name" : "voice - go! - 1",
-    "deprecatedIDs" : [ ],
-    "duration" : 0.5,
-    "earliness" : 0.004
-  }, {
-    "type" : "cue",
-    "id" : "*/go2",
-    "name" : "voice - go! - 2",
-    "deprecatedIDs" : [ ],
-    "duration" : 1.0,
-    "earliness" : 0.013
-  }, {
-    "type" : "cue",
-    "id" : "*/brush1",
-    "name" : "sweeping - sweep - 1",
-    "deprecatedIDs" : [ "sweeperStar/brush" ],
-    "duration" : 1.0
-  }, {
-    "type" : "cue",
-    "id" : "*/brush2",
-    "name" : "sweeping - sweep - 2",
-    "deprecatedIDs" : [ ],
-    "duration" : 1.0
-  }, {
-    "type" : "cue",
-    "id" : "*/brush3",
-    "name" : "sweeping - sweep - 3",
-    "deprecatedIDs" : [ ],
-    "duration" : 1.0
-  }, {
-    "type" : "cue",
-    "id" : "*/voice1",
-    "name" : "sweeping - voice - 1",
-    "deprecatedIDs" : [ ],
-    "subtext" : "[#BFBFBF](unused)[]",
-    "duration" : 1.0,
-    "earliness" : 0.01,
-    "randomPitchHighCents" : 79
-  }, {
-    "type" : "cue",
-    "id" : "*/voice2",
-    "name" : "sweeping - voice - 2",
-    "deprecatedIDs" : [ ],
-    "duration" : 1.0,
-    "earliness" : 0.082,
-    "randomPitchHighCents" : 79
-  }, {
-    "type" : "cue",
-    "id" : "*/spin1",
-    "name" : "voice - spin, - 1",
-    "deprecatedIDs" : [ ],
-    "duration" : 1.0,
-    "earliness" : 0.145
-  }, {
-    "type" : "cue",
-    "id" : "*/spin2",
-    "name" : "voice - spin! - 2",
-    "deprecatedIDs" : [ ],
-    "duration" : 1.0,
-    "earliness" : 0.15
-  }, {
-    "type" : "cue",
-    "id" : "*/spinning",
-    "name" : "spin, spin! - spinning",
-    "deprecatedIDs" : [ ],
-    "duration" : 1.0
-  }, {
-    "type" : "cue",
-    "id" : "*/spinningTimestretched",
-    "name" : "spin, spin! - spinning (timestretched)",
-    "deprecatedIDs" : [ ],
-    "duration" : 1.0,
-    "baseBpm" : 130.0
-  }, {
-    "type" : "cue",
-    "id" : "*/pose",
-    "name" : "spin, spin! - pose",
-    "deprecatedIDs" : [ ],
-    "duration" : 1.0
-  }, {
-    "type" : "cue",
-    "id" : "*/three",
-    "name" : "voice - three",
-    "deprecatedIDs" : [ ],
-    "duration" : 1.0,
-    "earliness" : 0.052
-  }, {
-    "type" : "cue",
-    "id" : "*/two",
-    "name" : "voice - two",
-    "deprecatedIDs" : [ ],
-    "duration" : 1.0,
-    "earliness" : 0.03
-  }, {
-    "type" : "cue",
-    "id" : "*/one",
-    "name" : "voice - one",
-    "deprecatedIDs" : [ ],
-    "duration" : 1.0,
-    "earliness" : 0.012
-  }, {
     "type" : "pattern",
     "id" : "*_sweepThree",
     "name" : "go-go!",
@@ -149,7 +40,7 @@
       "track" : 1
     } ]
   }, {
-    "type" : "multiCue",
+    "type" : "pattern",
     "id" : "*_spin",
     "name" : "spin, spin!",
     "deprecatedIDs" : [ ],
@@ -160,18 +51,11 @@
       "id" : "*/spin2",
       "beat" : 1.0
     }, {
-      "id" : "*/spinning",
+      "id" : "*_spinning",
       "beat" : 2.0
-    }, {
-      "id" : "*/pose",
-      "beat" : 3.0
-    } ],
-    "duration" : 3.0,
-    "height" : 1.0,
-    "canSplit" : true,
-    "minLength" : 0.125
+    } ]
   }, {
-    "type" : "multiCue",
+    "type" : "pattern",
     "id" : "*_spinTimestretched",
     "name" : "spin, spin! (timestretched)",
     "deprecatedIDs" : [ ],
@@ -182,16 +66,9 @@
       "id" : "*/spin2",
       "beat" : 1.0
     }, {
-      "id" : "*/spinningTimestretched",
+      "id" : "*_spinningTimestretched",
       "beat" : 2.0
-    }, {
-      "id" : "*/pose",
-      "beat" : 3.0
-    } ],
-    "duration" : 3.0,
-    "height" : 1.0,
-    "canSplit" : true,
-    "minLength" : 0.125
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_sweepingStart",
@@ -316,5 +193,147 @@
       "id" : "*/one",
       "beat" : 2.0
     } ]
+  }, {
+    "type" : "cue",
+    "id" : "*/and",
+    "name" : "voice - and...",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "earliness" : 0.018
+  }, {
+    "type" : "cue",
+    "id" : "*/go1",
+    "name" : "voice - go! - 1",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5,
+    "earliness" : 0.004
+  }, {
+    "type" : "cue",
+    "id" : "*/go2",
+    "name" : "voice - go! - 2",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "earliness" : 0.013
+  }, {
+    "type" : "cue",
+    "id" : "*/brush1",
+    "name" : "sweeping - sweep - 1",
+    "deprecatedIDs" : [ "sweeperStar/brush" ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/brush2",
+    "name" : "sweeping - sweep - 2",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/brush3",
+    "name" : "sweeping - sweep - 3",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/voice1",
+    "name" : "sweeping - voice - 1",
+    "deprecatedIDs" : [ ],
+    "subtext" : "[#BFBFBF](unused)[]",
+    "duration" : 1.0,
+    "earliness" : 0.01,
+    "randomPitchHighCents" : 79
+  }, {
+    "type" : "cue",
+    "id" : "*/voice2",
+    "name" : "sweeping - voice - 2",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "earliness" : 0.082,
+    "randomPitchHighCents" : 79
+  }, {
+    "type" : "cue",
+    "id" : "*/spin1",
+    "name" : "spin, spin! - voice - 1",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "earliness" : 0.145
+  }, {
+    "type" : "cue",
+    "id" : "*/spin2",
+    "name" : "spin, spin! - voice - 2",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "earliness" : 0.15
+  }, {
+    "type" : "multiCue",
+    "id" : "*_spinning",
+    "name" : "spin, spin! - spinning",
+    "deprecatedIDs" : [ "sweeperStar/spinning" ],
+    "cues" : [ {
+      "id" : "*/spinningStandalone",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/pose",
+      "beat" : 1.0
+    } ],
+    "duration" : 1.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "multiCue",
+    "id" : "*_spinningTimestretched",
+    "name" : "spin, spin! - spinning (timestretched)",
+    "deprecatedIDs" : [ "sweeperStar/spinningTimestretched" ],
+    "cues" : [ {
+      "id" : "*/spinningTimestretchedStandalone",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/pose",
+      "beat" : 1.0
+    } ],
+    "duration" : 1.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "cue",
+    "id" : "*/spinningStandalone",
+    "name" : "spin, spin! - spinning - standalone",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0
+  }, {
+    "type" : "cue",
+    "id" : "*/spinningTimestretchedStandalone",
+    "name" : "spin, spin! - spinning (timestretched) - standalone",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "baseBpm" : 130.0
+  }, {
+    "type" : "cue",
+    "id" : "*/pose",
+    "name" : "spin, spin! - pose",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5
+  }, {
+    "type" : "cue",
+    "id" : "*/three",
+    "name" : "voice - three",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "earliness" : 0.052
+  }, {
+    "type" : "cue",
+    "id" : "*/two",
+    "name" : "voice - two",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "earliness" : 0.03
+  }, {
+    "type" : "cue",
+    "id" : "*/one",
+    "name" : "voice - one",
+    "deprecatedIDs" : [ ],
+    "duration" : 1.0,
+    "earliness" : 0.012
   } ]
 }
