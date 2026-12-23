@@ -3,51 +3,8 @@
   "name" : "Hop N Slide",
   "series" : "groove",
   "gameOrder" : 506,
+  "cuesAtBottom" : false,
   "objects" : [ {
-    "type" : "cue",
-    "id" : "*/hopping1",
-    "name" : "hop - 1",
-    "deprecatedIDs" : [ "hopNSlide/hop1" ],
-    "subtext" : "",
-    "duration" : 1.0
-  }, {
-    "type" : "cue",
-    "id" : "*/hopping2",
-    "name" : "hop - 2",
-    "deprecatedIDs" : [ "hopNSlide/hop3" ],
-    "subtext" : "",
-    "duration" : 1.0,
-    "earliness" : 0.083
-  }, {
-    "type" : "cue",
-    "id" : "*/hopping3",
-    "name" : "hop - 3",
-    "deprecatedIDs" : [ "hopNSlide/hop4" ],
-    "subtext" : "",
-    "duration" : 0.5
-  }, {
-    "type" : "cue",
-    "id" : "*/sliding1",
-    "name" : "slide - 1",
-    "deprecatedIDs" : [ "hopNSlide/slide1" ],
-    "subtext" : "",
-    "duration" : 0.5,
-    "earliness" : 0.066
-  }, {
-    "type" : "cue",
-    "id" : "*/sliding2",
-    "name" : "slide - 2",
-    "deprecatedIDs" : [ "hopNSlide/slide2" ],
-    "subtext" : "",
-    "duration" : 1.0
-  }, {
-    "type" : "cue",
-    "id" : "*/sliding3",
-    "name" : "slide - 3",
-    "deprecatedIDs" : [ "hopNSlide/slide3" ],
-    "subtext" : "",
-    "duration" : 0.5
-  }, {
     "type" : "pattern",
     "id" : "*_hop",
     "name" : "hop",
@@ -59,10 +16,9 @@
       "id" : "*/hopping2",
       "beat" : 1.0
     }, {
-      "id" : "*/hopping3",
+      "id" : "*_hopping3",
       "beat" : 2.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_slide",
@@ -75,9 +31,103 @@
       "id" : "*/sliding2",
       "beat" : 0.5
     }, {
-      "id" : "*/sliding3",
+      "id" : "*_sliding3",
       "beat" : 1.5
+    } ]
+  }, {
+    "type" : "cue",
+    "id" : "*/hopping1",
+    "name" : "hop - 1",
+    "deprecatedIDs" : [ "hopNSlide/hop1" ],
+    "duration" : 1.0,
+    "earliness" : 0.015
+  }, {
+    "type" : "cue",
+    "id" : "*/hopping2",
+    "name" : "hop - 2",
+    "deprecatedIDs" : [ "hopNSlide/hop3" ],
+    "duration" : 1.0,
+    "earliness" : 0.09
+  }, {
+    "type" : "cue",
+    "id" : "*/hopping3",
+    "name" : "hop - 3 - voice",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ "hopNSlide/hop4" ],
+    "duration" : 0.5,
+    "earliness" : 0.015
+  }, {
+    "type" : "cue",
+    "id" : "*/hop",
+    "name" : "hop - hop",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5
+  }, {
+    "type" : "multiCue",
+    "id" : "*_hopping3",
+    "name" : "hop - 3",
+    "deprecatedIDs" : [ ],
+    "cues" : [ {
+      "id" : "*/hopping3",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/hop",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : 1
     } ],
-    "subtext" : ""
+    "duration" : 0.5,
+    "cuePickerBehavior" : "below",
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "cue",
+    "id" : "*/sliding1",
+    "name" : "slide - 1",
+    "deprecatedIDs" : [ "hopNSlide/slide1" ],
+    "duration" : 0.5,
+    "earliness" : 0.064
+  }, {
+    "type" : "cue",
+    "id" : "*/sliding2",
+    "name" : "slide - 2",
+    "deprecatedIDs" : [ "hopNSlide/slide2" ],
+    "duration" : 1.0,
+    "earliness" : 0.01
+  }, {
+    "type" : "cue",
+    "id" : "*/sliding3",
+    "name" : "slide - 3 - voice",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ "hopNSlide/slide3" ],
+    "duration" : 0.5
+  }, {
+    "type" : "cue",
+    "id" : "*/slide",
+    "name" : "slide - slide",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5
+  }, {
+    "type" : "multiCue",
+    "id" : "*_sliding3",
+    "name" : "slide - 3",
+    "deprecatedIDs" : [ ],
+    "cues" : [ {
+      "id" : "*/sliding3",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/slide",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : 1
+    } ],
+    "duration" : 0.5,
+    "cuePickerBehavior" : "below",
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
   } ]
 }
