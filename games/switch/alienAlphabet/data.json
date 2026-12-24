@@ -3,195 +3,198 @@
   "name" : "Alien Alphabet",
   "series" : "groove",
   "gameOrder" : 513,
+  "cuesAtBottom" : false,
   "objects" : [ {
     "type" : "pattern",
     "id" : "*_cha",
-    "name" : "uh-cha-cha cha - bom bom!",
+    "name" : "uh-cha-cha cha? bom bom!",
     "deprecatedIDs" : [ ],
     "cues" : [ {
-      "id" : "*/chaAlien1",
+      "id" : "*/alien/chaAlien1",
       "beat" : 1.4E-45
     }, {
-      "id" : "*/chaAlien2",
+      "id" : "*_chaAlien2",
       "beat" : 0.5
     }, {
-      "id" : "*/chaAlien2",
-      "beat" : 1.0
+      "id" : "*_chaAlien2",
+      "beat" : 1.0,
+      "duration" : 0.75
     }, {
-      "id" : "*/chaAlien2",
-      "beat" : 1.75
+      "id" : "*_chaAlien2",
+      "beat" : 1.75,
+      "duration" : 0.75
     }, {
-      "id" : "*/bomKids",
+      "id" : "*_bomKids",
       "beat" : 2.5
     }, {
-      "id" : "*/bomKids",
+      "id" : "*_bomKids",
       "beat" : 3.0
     }, {
       "id" : "*/success",
       "beat" : 3.0,
       "track" : 1
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_bom",
-    "name" : "bom bom bom-bom - cha!",
+    "name" : "bom bom bom-bom? cha!",
     "deprecatedIDs" : [ ],
     "cues" : [ {
-      "id" : "*/bomAlien",
-      "beat" : 1.4E-45
+      "id" : "*_bomAlien",
+      "beat" : 1.4E-45,
+      "duration" : 0.75
     }, {
-      "id" : "*/bomAlien",
-      "beat" : 0.75
+      "id" : "*_bomAlien",
+      "beat" : 0.75,
+      "duration" : 0.75
     }, {
-      "id" : "*/bomAlien",
+      "id" : "*_bomAlien",
       "beat" : 1.5
     }, {
-      "id" : "*/bomAlien",
-      "beat" : 2.0
+      "id" : "*_bomAlien",
+      "beat" : 2.0,
+      "duration" : 1.0
     }, {
-      "id" : "*/chaKids",
+      "id" : "*_chaKids",
       "beat" : 3.0
     }, {
       "id" : "*/success",
       "beat" : 3.0,
       "track" : 1
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_bomCha",
-    "name" : "bom bom cha - bom cha!",
+    "name" : "bom bom cha? bom cha!",
     "deprecatedIDs" : [ "alienAlphabet_bomcha" ],
     "cues" : [ {
-      "id" : "*/bomAlien",
+      "id" : "*_bomAlien",
       "beat" : 1.4E-45
     }, {
-      "id" : "*/bomAlien",
+      "id" : "*_bomAlien",
       "beat" : 0.5
     }, {
-      "id" : "*/chaAlien2",
-      "beat" : 1.0
+      "id" : "*_chaAlien2",
+      "beat" : 1.0,
+      "duration" : 1.5
     }, {
-      "id" : "*/bomKids",
+      "id" : "*_bomKids",
       "beat" : 2.5
     }, {
-      "id" : "*/chaKids",
+      "id" : "*_chaKids",
       "beat" : 3.0
     }, {
       "id" : "*/success",
       "beat" : 3.0,
       "track" : 1
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_chaGrown",
-    "name" : "uh-cha-cha cha - bom bom! - adults",
+    "name" : "uh-cha-cha cha? bom bom! - adults",
     "deprecatedIDs" : [ ],
     "cues" : [ {
-      "id" : "*/chaAlien1",
+      "id" : "*/alien/chaAlien1",
       "beat" : 1.4E-45
     }, {
-      "id" : "*/chaAlien2",
+      "id" : "*_chaAlien2",
       "beat" : 0.5
     }, {
-      "id" : "*/chaAlien2",
-      "beat" : 1.0
+      "id" : "*_chaAlien2",
+      "beat" : 1.0,
+      "duration" : 0.75
     }, {
-      "id" : "*/chaAlien2",
-      "beat" : 1.75
+      "id" : "*_chaAlien2",
+      "beat" : 1.75,
+      "duration" : 0.75
     }, {
-      "id" : "*/bomAdults",
+      "id" : "*_bomAdults",
       "beat" : 2.5
     }, {
-      "id" : "*/bomAdults",
+      "id" : "*_bomAdults",
       "beat" : 3.0
     }, {
       "id" : "*/success",
       "beat" : 3.0,
       "track" : 1
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_bomGrown",
-    "name" : "bom bom bom-bom - cha! - adults",
+    "name" : "bom bom bom-bom? cha! - adults",
     "deprecatedIDs" : [ ],
     "cues" : [ {
-      "id" : "*/bomAlien",
-      "beat" : 1.4E-45
+      "id" : "*_bomAlien",
+      "beat" : 1.4E-45,
+      "duration" : 0.75
     }, {
-      "id" : "*/bomAlien",
-      "beat" : 0.75
+      "id" : "*_bomAlien",
+      "beat" : 0.75,
+      "duration" : 0.75
     }, {
-      "id" : "*/bomAlien",
+      "id" : "*_bomAlien",
       "beat" : 1.5
     }, {
-      "id" : "*/bomAlien",
-      "beat" : 2.0
+      "id" : "*_bomAlien",
+      "beat" : 2.0,
+      "duration" : 1.0
     }, {
-      "id" : "*/chaAdults",
+      "id" : "*_chaAdults",
       "beat" : 3.0
     }, {
       "id" : "*/success",
       "beat" : 3.0,
       "track" : 1
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_bomChaGrown",
-    "name" : "bom bom cha - bom cha! - adults",
+    "name" : "bom bom cha? bom cha! - adults",
     "deprecatedIDs" : [ "alienAlphabet_bomchaGrown" ],
     "cues" : [ {
-      "id" : "*/bomAlien",
+      "id" : "*_bomAlien",
       "beat" : 1.4E-45
     }, {
-      "id" : "*/bomAlien",
+      "id" : "*_bomAlien",
       "beat" : 0.5
     }, {
-      "id" : "*/chaAlien2",
-      "beat" : 1.0
+      "id" : "*_chaAlien2",
+      "beat" : 1.0,
+      "duration" : 1.5
     }, {
-      "id" : "*/bomAdults",
+      "id" : "*_bomAdults",
       "beat" : 2.5
     }, {
-      "id" : "*/chaAdults",
+      "id" : "*_chaAdults",
       "beat" : 3.0
     }, {
       "id" : "*/success",
       "beat" : 3.0,
       "track" : 1
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "cue",
     "id" : "*/tractorBeam",
     "name" : "warp - tractor beam",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 2.0
   }, {
     "type" : "cue",
     "id" : "*/warpPrepare",
     "name" : "warp - prepare",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/warp",
     "name" : "warp - warp",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/success",
     "name" : "success",
     "deprecatedIDs" : [ "alienAlphabet_success" ],
-    "subtext" : "",
     "duration" : 0.5
   }, {
     "type" : "cue",
@@ -209,56 +212,253 @@
     "duration" : 0.25
   }, {
     "type" : "cue",
-    "id" : "*/chaAlien1",
+    "id" : "*/alien/chaAlien1",
     "name" : "alien - cha - uh",
-    "deprecatedIDs" : [ "alienAlphabet/aliencha1" ],
-    "subtext" : "",
-    "duration" : 0.5
+    "deprecatedIDs" : [ "alienAlphabet/aliencha1", "alightAlphabet/chaAlien1" ],
+    "duration" : 0.5,
+    "earliness" : 0.01,
+    "randomPitchHighCents" : 79
   }, {
     "type" : "cue",
-    "id" : "*/chaAlien2",
+    "id" : "*/alien/chaAlien2",
     "name" : "alien - cha - cha",
-    "deprecatedIDs" : [ "alienAlphabet/aliencha2" ],
-    "subtext" : "",
-    "duration" : 0.5
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5,
+    "earliness" : 0.016,
+    "randomPitchHighCents" : 79
   }, {
     "type" : "cue",
-    "id" : "*/bomAlien",
+    "id" : "*/alien/chaLight",
+    "name" : "alien - cha - light",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5
+  }, {
+    "type" : "multiCue",
+    "id" : "*_chaAlien2",
+    "name" : "alien - cha - cha",
+    "deprecatedIDs" : [ "alienAlphabet/aliencha2", "alienAlphabet/chaAlien2" ],
+    "cues" : [ {
+      "id" : "*/alien/chaAlien2",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/alien/chaLight",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : 1
+    } ],
+    "duration" : 0.5,
+    "cuePickerBehavior" : "below",
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "cue",
+    "id" : "*/alien/bomAlien",
     "name" : "alien - bom",
-    "deprecatedIDs" : [ "alienAlphabet/alienbom" ],
-    "subtext" : "",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5,
+    "earliness" : 0.015,
+    "randomPitchHighCents" : 79
+  }, {
+    "type" : "cue",
+    "id" : "*/alien/bomLight",
+    "name" : "alien - bom - light",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5
+  }, {
+    "type" : "multiCue",
+    "id" : "*_bomAlien",
+    "name" : "alien - bom",
+    "deprecatedIDs" : [ "alienAlphabet/alienbom", "alienAlphabet/bomAlien" ],
+    "cues" : [ {
+      "id" : "*/alien/bomAlien",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/alien/bomLight",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : 1
+    } ],
+    "duration" : 0.5,
+    "cuePickerBehavior" : "below",
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "cue",
+    "id" : "*/friends/chaInput",
+    "name" : "cha - input",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ ],
     "duration" : 0.5
   }, {
     "type" : "cue",
-    "id" : "*/chaKids",
+    "id" : "*/friends/chaBoy",
+    "name" : "boy - cha",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5,
+    "earliness" : 0.055,
+    "randomPitchHighCents" : 79
+  }, {
+    "type" : "cue",
+    "id" : "*/friends/chaGirl",
+    "name" : "girl - cha",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5,
+    "randomPitchHighCents" : 79
+  }, {
+    "type" : "multiCue",
+    "id" : "*_chaKids",
     "name" : "friends - cha",
-    "deprecatedIDs" : [ "alienAlphabet/girlcha" ],
-    "subtext" : "",
+    "deprecatedIDs" : [ "alienAlphabet/chaKids", "alienAlphabet/girlcha" ],
+    "cues" : [ {
+      "id" : "*/friends/chaGirl",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/friends/chaBoy",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : 1
+    }, {
+      "id" : "*/friends/chaInput",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : 2
+    } ],
     "duration" : 0.5,
-    "earliness" : 0.035
+    "cuePickerBehavior" : "below",
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
   }, {
     "type" : "cue",
-    "id" : "*/bomKids",
+    "id" : "*/friends/bomInput",
+    "name" : "bom - input",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5
+  }, {
+    "type" : "cue",
+    "id" : "*/friends/bomBoy",
+    "name" : "boy - bom",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5,
+    "earliness" : 0.03,
+    "randomPitchHighCents" : 79
+  }, {
+    "type" : "cue",
+    "id" : "*/friends/bomGirl",
+    "name" : "girl - bom",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5,
+    "randomPitchHighCents" : 79
+  }, {
+    "type" : "multiCue",
+    "id" : "*_bomKids",
     "name" : "friends - bom",
-    "deprecatedIDs" : [ "alienAlphabet/girlbom" ],
-    "subtext" : "",
+    "deprecatedIDs" : [ "alienAlphabet/bomKids", "alienAlphabt/girlbom" ],
+    "cues" : [ {
+      "id" : "*/friends/bomGirl",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/friends/bomBoy",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : 1
+    }, {
+      "id" : "*/friends/bomInput",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : 2
+    } ],
     "duration" : 0.5,
-    "earliness" : 0.038
+    "cuePickerBehavior" : "below",
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
   }, {
     "type" : "cue",
-    "id" : "*/chaAdults",
-    "name" : "friends - cha - adults",
-    "deprecatedIDs" : [ "alienAlphabet/girlgrowncha" ],
-    "subtext" : "",
+    "id" : "*/friends/chaBoyAdult",
+    "name" : "boy - cha - adult",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ ],
     "duration" : 0.5,
     "earliness" : 0.024
   }, {
     "type" : "cue",
-    "id" : "*/bomAdults",
-    "name" : "friends - bom - adults",
-    "deprecatedIDs" : [ "alienAlphabet/girlgrownbom" ],
-    "subtext" : "",
+    "id" : "*/friends/chaGirlAdult",
+    "name" : "girl - cha - adult",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5
+  }, {
+    "type" : "multiCue",
+    "id" : "*_chaAdults",
+    "name" : "friends - cha - adults",
+    "deprecatedIDs" : [ "alienAlphabet/chaAdults", "alienAlphabet/girlgrowncha" ],
+    "cues" : [ {
+      "id" : "*/friends/chaGirlAdult",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/friends/chaBoyAdult",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : 1
+    }, {
+      "id" : "*/friends/chaInput",
+      "beat" : 1.4E-45
+    } ],
     "duration" : 0.5,
-    "earliness" : 0.02
+    "cuePickerBehavior" : "below",
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
+  }, {
+    "type" : "cue",
+    "id" : "*/friends/bomBoyAdult",
+    "name" : "boy - bom - adult",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5,
+    "earliness" : 0.012
+  }, {
+    "type" : "cue",
+    "id" : "*/friends/bomGirlAdult",
+    "name" : "girl - bom - adult",
+    "cuePickerBehavior" : "hide",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.5
+  }, {
+    "type" : "multiCue",
+    "id" : "*_bomAdults",
+    "name" : "friends - bom - adults",
+    "deprecatedIDs" : [ "alienAlphabet/bomAdults", "alienAlphabet/girlgrownbom" ],
+    "cues" : [ {
+      "id" : "*/friends/bomGirlAdult",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/friends/bomBoyAdult",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : 1
+    }, {
+      "id" : "*/friends/bomInput",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : 2
+    } ],
+    "duration" : 0.5,
+    "cuePickerBehavior" : "below",
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
   } ]
 }
