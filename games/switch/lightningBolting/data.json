@@ -142,13 +142,15 @@
     "id" : "*/cloudYellow1",
     "name" : "[#F4C00A]yellow cloud[] - wind-up - 1",
     "deprecatedIDs" : [ "lightningBolting/yellow1" ],
-    "duration" : 0.5
+    "duration" : 0.5,
+    "earliness" : 0.008
   }, {
     "type" : "cue",
     "id" : "*/cloudYellow2",
     "name" : "[#F4C00A]yellow cloud[] - wind-up - 2",
     "deprecatedIDs" : [ "lightningBolting/yellow2" ],
-    "duration" : 0.5
+    "duration" : 0.5,
+    "earliness" : 0.011
   }, {
     "type" : "multiCue",
     "id" : "*_warpYellow",
@@ -177,7 +179,8 @@
     "id" : "*/cloudYellow3",
     "name" : "[#F4C00A]yellow cloud[] - strike",
     "deprecatedIDs" : [ ],
-    "duration" : 1.0
+    "duration" : 1.0,
+    "earliness" : 0.016
   }, {
     "type" : "cue",
     "id" : "*/thunderYellow",
@@ -189,7 +192,8 @@
     "id" : "*/cloudPink1",
     "name" : "[#BF0060]pink cloud[] - wind-up",
     "deprecatedIDs" : [ "lightningBolting/magenta1", "lightningBolting/cloudMagenta", "lightningBolting/cloudPink" ],
-    "duration" : 0.5
+    "duration" : 0.5,
+    "earliness" : 0.01
   }, {
     "type" : "multiCue",
     "id" : "*_warpPink",
@@ -218,7 +222,8 @@
     "id" : "*/cloudPink2",
     "name" : "[#BF0060]pink cloud[] - strike",
     "deprecatedIDs" : [ ],
-    "duration" : 1.0
+    "duration" : 1.0,
+    "earliness" : 0.019
   }, {
     "type" : "cue",
     "id" : "*/thunderPink",
