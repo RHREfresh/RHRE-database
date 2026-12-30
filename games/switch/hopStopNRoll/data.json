@@ -3,6 +3,7 @@
   "name" : "Hop, Stop N Roll",
   "series" : "groove",
   "gameOrder" : 511,
+  "cuesAtBottom" : false,
   "objects" : [ {
     "type" : "pattern",
     "id" : "*_startHopping",
@@ -14,8 +15,7 @@
     }, {
       "id" : "*/startHopping2",
       "beat" : 1.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "keepTheBeat",
     "id" : "*_hopping",
@@ -34,8 +34,7 @@
     }, {
       "id" : "*/hop",
       "beat" : 3.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_rollingHops",
@@ -57,8 +56,7 @@
       "id" : "*/roll",
       "beat" : 2.0,
       "track" : 1
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_rolling",
@@ -73,8 +71,7 @@
     }, {
       "id" : "*/roll",
       "beat" : 2.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_rollingHopsWithPartyPopper",
@@ -104,8 +101,7 @@
       "id" : "*/partyPopper",
       "beat" : 3.0,
       "track" : 1
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_rollingWithPartyPopper",
@@ -123,8 +119,7 @@
     }, {
       "id" : "*/partyPopper",
       "beat" : 3.0
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "pattern",
     "id" : "*_stopHopping",
@@ -140,104 +135,115 @@
       "id" : "*/stopHopping1",
       "beat" : 2.0
     }, {
-      "id" : "*/stopHoppingLastHop",
+      "id" : "*_stopHoppingLastHop",
       "beat" : 3.0
-    }, {
-      "id" : "*/stopHoppingLastHopLand",
-      "beat" : 3.75
-    } ],
-    "subtext" : ""
+    } ]
   }, {
     "type" : "cue",
     "id" : "*/startHopping1",
     "name" : "start hopping - 1",
     "deprecatedIDs" : [ "hopStopNRoll/start1" ],
-    "subtext" : "",
     "duration" : 1.0,
-    "earliness" : 0.017
+    "earliness" : 0.01
   }, {
     "type" : "cue",
     "id" : "*/startHopping2",
     "name" : "start hopping - 2",
     "deprecatedIDs" : [ "hopStopNRoll/start2" ],
-    "subtext" : "",
     "duration" : 1.0,
-    "earliness" : 0.015
+    "earliness" : 0.01
   }, {
     "type" : "cue",
     "id" : "*/hop",
     "name" : "hop",
     "deprecatedIDs" : [ "hopStopNRoll/hop", "hopStopNRoll/jump" ],
-    "subtext" : "",
     "duration" : 1.0
   }, {
     "type" : "cue",
     "id" : "*/rolling1",
     "name" : "rolling - roll-",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 1.0,
-    "earliness" : 0.054
+    "earliness" : 0.048
   }, {
     "type" : "cue",
     "id" : "*/rolling2",
     "name" : "rolling - -ing!",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 1.0,
-    "earliness" : 0.013
+    "earliness" : 0.007
   }, {
     "type" : "cue",
     "id" : "*/roll",
     "name" : "roll",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 1.0
   }, {
     "type" : "cue",
     "id" : "*/partyPopper",
     "name" : "party popper",
     "deprecatedIDs" : [ "hopStopNRoll/confetti" ],
-    "subtext" : "",
     "duration" : 0.5
   }, {
     "type" : "cue",
     "id" : "*/stopHopping3",
-    "name" : "stop hopping - 3",
+    "name" : "stop hopping - three",
     "deprecatedIDs" : [ "hopStopNRoll/stop1" ],
-    "subtext" : "",
     "duration" : 1.0,
     "earliness" : 0.08
   }, {
     "type" : "cue",
     "id" : "*/stopHopping2",
-    "name" : "stop hopping - 2",
+    "name" : "stop hopping - two",
     "deprecatedIDs" : [ "hopStopNRoll/stop2" ],
-    "subtext" : "",
     "duration" : 1.0,
-    "earliness" : 0.043
+    "earliness" : 0.04
   }, {
     "type" : "cue",
     "id" : "*/stopHopping1",
-    "name" : "stop hopping - 1",
+    "name" : "stop hopping - one",
     "deprecatedIDs" : [ "hopStopNRoll/stop3" ],
-    "subtext" : "",
     "duration" : 1.0,
-    "earliness" : 0.028
+    "earliness" : 0.018
+  }, {
+    "type" : "multiCue",
+    "id" : "*_stopHoppingLastHop",
+    "name" : "stop hopping - last hop",
+    "deprecatedIDs" : [ "hopStopNRoll/stopHoppingLastHop", "hopStopNRoll/jumpstop" ],
+    "cues" : [ {
+      "id" : "*/stopHoppingLastHopHop",
+      "beat" : 1.4E-45
+    }, {
+      "id" : "*/stopHoppingLastHopVoice",
+      "beat" : 1.4E-45,
+      "hideWhenInternal" : true,
+      "track" : 1
+    }, {
+      "id" : "*/stopHoppingLastHopLand",
+      "beat" : 0.75
+    } ],
+    "duration" : 1.0,
+    "height" : 1.0,
+    "canSplit" : true,
+    "minLength" : 0.125
   }, {
     "type" : "cue",
-    "id" : "*/stopHoppingLastHop",
-    "name" : "stop hopping - last hop",
-    "deprecatedIDs" : [ "hopStopNRoll/jumpstop" ],
-    "subtext" : "",
+    "id" : "*/stopHoppingLastHopHop",
+    "name" : "stop hopping - last hop - hop",
+    "deprecatedIDs" : [ ],
+    "duration" : 0.75
+  }, {
+    "type" : "cue",
+    "id" : "*/stopHoppingLastHopVoice",
+    "name" : "stop hopping - last hop - voice",
+    "deprecatedIDs" : [ ],
     "duration" : 0.75,
-    "earliness" : 0.001
+    "earliness" : 0.013
   }, {
     "type" : "cue",
     "id" : "*/stopHoppingLastHopLand",
     "name" : "stop hopping - last hop - land",
     "deprecatedIDs" : [ ],
-    "subtext" : "",
     "duration" : 0.25
   } ]
 }
